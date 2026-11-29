@@ -55,13 +55,6 @@ const GITHUB_FETCH_INIT: RequestInit = {
 
 /** Read public repository files even when the Contents API is rate limited. */
 async function fetchRepositoryFile(path: string): Promise<string> {
-  // No dev, usa o README local para que mudanças ainda não publicadas possam
-  // ser conferidas na lista e na busca antes do commit.
-  if (process.env.NODE_ENV === "development" && path === "README.md") {
-    const { readLocalRepositoryFile } = await import("@/lib/dev-readme");
-    return readLocalRepositoryFile(path);
-  }
-
   const repository = `${GITHUB_CONFIG.REPO_OWNER}/${GITHUB_CONFIG.REPO_NAME}`;
   try {
     const response = await fetch(
@@ -172,9 +165,13 @@ function parseTableRow(
     url = url.replace(/^Link:?\s*/i, "").trim();
   }
 
-  // Check if there's a date column
-  if (parts.length >= 5) {
-    date = parts[4];
+  // Check if there's a date column. Entries submitted without the optional
+  // Date cell get the build day so the table never shows "Unknown".
+  if (parts.length >= 5 && parts[4]?.trim()) {
+    date = parts[4].trim();
+  }
+  if (!date || date === "Unknown") {
+    date = new Date().toISOString().slice(0, 10);
   }
 
   // Skip if URL is empty or invalid
@@ -293,7 +290,9 @@ export async function fetchAndParseReadme(): Promise<Resource[]> {
         description: entry.description,
         url: entry.homepage,
         category: REGISTRY_CATEGORY,
-        date: "Unknown",
+        // The official directory has no added date; use the day it enters
+        // this list so rows never show "Unknown".
+        date: new Date().toISOString().slice(0, 10),
         order: filteredResources.length + index,
       }),
     );

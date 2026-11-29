@@ -105,7 +105,9 @@ export function CategoryPageContent({
   }, []);
 
   return (
-    <div className="shell">
+    <div className="shell category-page">
+      <div className="category-page-layout">
+        <div className="category-page-content">
       <PageHeader
         title={categoryName}
         icon={<CategoryIcon category={categoryName} />}
@@ -142,9 +144,7 @@ export function CategoryPageContent({
         }
       />
 
-      <div className="category-layout">
-        <SponsorRail />
-        <div className="category-main">
+        <div className="category-page-list">
           <div className="catalog-results">
             <ItemGrid
               items={currentItems}
@@ -182,6 +182,8 @@ export function CategoryPageContent({
             <span>{categoryName}</span>
           </div>
         </div>
+        </div>
+        <SponsorRail />
       </div>
     </div>
   );
