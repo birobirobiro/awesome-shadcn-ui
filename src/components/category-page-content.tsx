@@ -5,7 +5,8 @@ import { CategoryIcon } from "@/components/category-icon";
 import { ItemGrid, SPONSOR_INTERVAL } from "@/components/item-grid";
 import { PageHeader } from "@/components/layout/page-header";
 import { PaginationControls } from "@/components/pagination-controls";
-import { SponsorRail } from "@/components/sponsor-rail";
+import { CatalogLayout } from "@/components/layout/catalog-layout";
+import { ResultsSummary } from "@/components/results-summary";
 import { Button } from "@/components/ui/button";
 import {
   InputGroup,
@@ -15,27 +16,15 @@ import {
 import { useBookmarks } from "@/hooks/use-bookmark";
 import { useDebounce } from "@/hooks/use-debounce";
 import { type Resource } from "@/hooks/use-readme";
+import {
+  pageFromSearch,
+  pageHref,
+  updateUrl,
+  useUrlSearch,
+} from "@/hooks/use-url-page";
+import { categoryDescription } from "@/lib/categories";
 import { Search } from "lucide-react";
 import { useCallback, useMemo, useState } from "react";
-
-const CATEGORY_DESCRIPTIONS: Record<string, string> = {
-  "Libs and Components":
-    "Essential libraries and reusable components built with shadcn/ui",
-  Registries: "Component registries and collections for shadcn/ui",
-  "Plugins and Extensions":
-    "Tools and extensions that enhance your shadcn/ui workflow",
-  "Colors and Customizations":
-    "Themes, color palettes, and customization utilities",
-  Animations: "Animation libraries and motion components for shadcn/ui",
-  Tools: "Development tools, generators, and utilities for shadcn/ui projects",
-  "Websites and Portfolios":
-    "Real-world examples and inspiration for your projects",
-  Platforms: "Platforms and services that integrate with shadcn/ui",
-  Ports: "Ports of shadcn/ui to other frameworks and technologies",
-  "Design System": "Complete design systems and component libraries",
-  "Boilerplates / Templates":
-    "Starter templates and boilerplates for quick project setup",
-};
 
 const ITEMS_PER_PAGE_OPTIONS = [20, 40, 60, 80];
 
@@ -56,8 +45,14 @@ export function CategoryPageContent({
   categorySlug,
 }: CategoryPageContentProps) {
   const [searchQuery, setSearchQuery] = useState("");
-  const [currentPage, setCurrentPage] = useState(1);
   const [itemsPerPage, setItemsPerPage] = useState(ITEMS_PER_PAGE_OPTIONS[1]);
+  const filterSnapshot = useUrlSearch();
+  const currentPage = pageFromSearch(filterSnapshot);
+  const hrefForPage = useCallback(
+    (page: number) =>
+      pageHref(`/categories/${categorySlug}`, filterSnapshot, page),
+    [categorySlug, filterSnapshot],
+  );
   const {
     bookmarkedItems,
     toggleBookmark,
@@ -87,34 +82,23 @@ export function CategoryPageContent({
   const indexOfLastItem = safePage * itemsPerPageActual;
   const indexOfFirstItem = indexOfLastItem - itemsPerPageActual;
   const currentItems = filteredItems.slice(indexOfFirstItem, indexOfLastItem);
-  const showingFrom = filteredItems.length === 0 ? 0 : indexOfFirstItem + 1;
-  const showingTo = Math.min(indexOfLastItem, filteredItems.length);
-
-  const handlePageChange = useCallback((pageNumber: number) => {
-    setCurrentPage(pageNumber);
-  }, []);
 
   const handleItemsPerPageChange = useCallback((value: string) => {
     setItemsPerPage(Number(value));
-    setCurrentPage(1);
+    updateUrl((params) => params.delete("page"));
   }, []);
 
   const handleSearchQueryChange = useCallback((query: string) => {
     setSearchQuery(query);
-    setCurrentPage(1);
+    updateUrl((params) => params.delete("page"));
   }, []);
 
   return (
-    <div className="shell category-page">
-      <div className="category-page-layout">
-        <div className="category-page-content">
+    <CatalogLayout>
       <PageHeader
         title={categoryName}
         icon={<CategoryIcon category={categoryName} />}
-        description={
-          CATEGORY_DESCRIPTIONS[categoryName] ||
-          "A collection of shadcn/ui related resources"
-        }
+        description={categoryDescription(categoryName)}
         breadcrumbs={[
           { label: "Categories", href: "/categories" },
           { label: categoryName, href: `/categories/${categorySlug}` },
@@ -144,47 +128,43 @@ export function CategoryPageContent({
         }
       />
 
-        <div className="category-page-list">
-          <div className="catalog-results">
-            <ItemGrid
-              items={currentItems}
-              bookmarkedItems={bookmarkedItems}
-              onBookmark={toggleBookmark}
-              isBookmarkLoading={isBookmarkLoading}
-              startIndex={indexOfFirstItem}
-              pageSize={totalPages > 1 ? itemsPerPage : undefined}
-            />
-          </div>
-
-          {filteredItems.length === 0 && debouncedSearchQuery && (
-            <div className="mt-4">
-              <Button variant="outline" onClick={() => setSearchQuery("")}>
-                Clear search
-              </Button>
-            </div>
-          )}
-
-          {filteredItems.length > 0 && (
-            <PaginationControls
-              currentPage={safePage}
-              totalPages={totalPages}
-              itemsPerPage={itemsPerPage}
-              handlePageChange={handlePageChange}
-              handleItemsPerPageChange={handleItemsPerPageChange}
-              itemsPerPageOptions={ITEMS_PER_PAGE_OPTIONS}
-            />
-          )}
-
-          <div className="catalog-foot">
-            <span className="catalog-foot__count">
-              Showing {showingFrom} to {showingTo} of {filteredItems.length}
-            </span>
-            <span>{categoryName}</span>
-          </div>
-        </div>
-        </div>
-        <SponsorRail />
+      <div className="catalog-results">
+        <ItemGrid
+          items={currentItems}
+          bookmarkedItems={bookmarkedItems}
+          onBookmark={toggleBookmark}
+          isBookmarkLoading={isBookmarkLoading}
+          startIndex={indexOfFirstItem}
+          pageSize={totalPages > 1 ? itemsPerPage : undefined}
+          isLastPage={safePage === totalPages}
+        />
       </div>
-    </div>
+
+      {filteredItems.length === 0 && debouncedSearchQuery && (
+        <div className="mt-4">
+          <Button variant="outline" onClick={() => handleSearchQueryChange("")}>
+            Clear search
+          </Button>
+        </div>
+      )}
+
+      {filteredItems.length > 0 && (
+        <PaginationControls
+          currentPage={safePage}
+          totalPages={totalPages}
+          itemsPerPage={itemsPerPage}
+          handleItemsPerPageChange={handleItemsPerPageChange}
+          itemsPerPageOptions={ITEMS_PER_PAGE_OPTIONS}
+          hrefForPage={hrefForPage}
+        />
+      )}
+
+      <ResultsSummary
+        startIndex={indexOfFirstItem}
+        visibleCount={currentItems.length}
+        total={filteredItems.length}
+        label={categoryName}
+      />
+    </CatalogLayout>
   );
 }

@@ -1,5 +1,7 @@
 import { StateMessage } from "@/components/layout/state-message";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 export default function NotFound() {
@@ -11,18 +13,36 @@ export default function NotFound() {
         </span>
       }
       title="Page not found"
-      description="Sorry, we couldn't find the page you're looking for. It might have been moved, deleted, or the URL might be incorrect."
+      description="Search the catalog for the resource you came for."
     >
-      <Button asChild size="lg">
-        <Link prefetch={false} href="/">
-          Return home
-        </Link>
-      </Button>
-      <Button asChild size="lg" variant="outline">
-        <Link prefetch={false} href="/categories">
-          Browse categories
-        </Link>
-      </Button>
+      <form
+        role="search"
+        aria-label="Resource catalog"
+        action="/"
+        method="get"
+        className="flex w-full max-w-md flex-col gap-2 sm:flex-row"
+      >
+        <label htmlFor="not-found-search" className="sr-only">
+          Search resources
+        </label>
+        <Input
+          id="not-found-search"
+          type="search"
+          name="q"
+          placeholder="Search resources…"
+          className="h-11 min-w-0"
+          required
+        />
+        <Button type="submit" className="h-11">
+          Search
+        </Button>
+      </form>
+      <Link
+        href="/categories"
+        className="inline-flex min-h-11 items-center gap-1.5 text-sm font-medium hover:underline"
+      >
+        Browse categories <ArrowRight className="size-4" aria-hidden="true" />
+      </Link>
     </StateMessage>
   );
 }

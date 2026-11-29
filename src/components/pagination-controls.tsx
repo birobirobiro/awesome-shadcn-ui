@@ -19,14 +19,17 @@ import {
   ChevronsLeft,
   ChevronsRight,
 } from "lucide-react";
+import type { ReactNode } from "react";
 
 interface PaginationControlsProps {
   currentPage: number;
   totalPages: number;
   itemsPerPage: number;
-  handlePageChange: (pageNumber: number) => void;
+  handlePageChange?: (pageNumber: number) => void;
   handleItemsPerPageChange: (value: string) => void;
   itemsPerPageOptions: number[];
+  /** When present, pages are real links that crawlers can follow. */
+  hrefForPage?: (page: number) => string;
 }
 
 function getPageNumbers(currentPage: number, totalPages: number) {
@@ -68,8 +71,60 @@ export function PaginationControls({
   handlePageChange,
   handleItemsPerPageChange,
   itemsPerPageOptions,
+  hrefForPage,
 }: PaginationControlsProps) {
   const pages = getPageNumbers(currentPage, totalPages);
+
+  const pageControl = (
+    page: number,
+    label: string,
+    children: ReactNode,
+    options: { variant?: "ghost" | "outline"; disabled?: boolean } = {},
+  ) => {
+    const { variant = "ghost", disabled = false } = options;
+    const href = hrefForPage?.(page);
+
+    if (disabled) {
+      return (
+        <Button
+          variant="ghost"
+          size="icon-sm"
+          className="page-button"
+          disabled
+          aria-label={label}
+        >
+          {children}
+        </Button>
+      );
+    }
+
+    if (href) {
+      return (
+        <Button asChild variant={variant} size="icon-sm" className="page-button">
+          <a
+            href={href}
+            aria-label={label}
+            aria-current={page === currentPage ? "page" : undefined}
+          >
+            {children}
+          </a>
+        </Button>
+      );
+    }
+
+    return (
+      <Button
+        variant={variant}
+        size="icon-sm"
+        className="page-button"
+        onClick={() => handlePageChange?.(page)}
+        aria-label={label}
+        aria-current={page === currentPage ? "page" : undefined}
+      >
+        {children}
+      </Button>
+    );
+  };
 
   return (
     <div className="pagination">
@@ -100,28 +155,17 @@ export function PaginationControls({
       <Pagination className="mx-0 w-auto" aria-label="Resource pages">
         <PaginationContent className="pagination__pages">
           <PaginationItem>
-            <Button
-              variant="ghost"
-              size="icon-sm"
-              className="page-button"
-              onClick={() => handlePageChange(1)}
-              disabled={currentPage === 1}
-              aria-label="First page"
-            >
-              <ChevronsLeft aria-hidden="true" />
-            </Button>
+            {pageControl(1, "First page", <ChevronsLeft aria-hidden="true" />, {
+              disabled: currentPage === 1,
+            })}
           </PaginationItem>
           <PaginationItem>
-            <Button
-              variant="ghost"
-              size="icon-sm"
-              className="page-button"
-              onClick={() => handlePageChange(currentPage - 1)}
-              disabled={currentPage === 1}
-              aria-label="Previous page"
-            >
-              <ChevronLeft aria-hidden="true" />
-            </Button>
+            {pageControl(
+              currentPage - 1,
+              "Previous page",
+              <ChevronLeft aria-hidden="true" />,
+              { disabled: currentPage === 1 },
+            )}
           </PaginationItem>
           {pages.map((page, index) => (
             <PaginationItem
@@ -130,42 +174,30 @@ export function PaginationControls({
               {page === "ellipsis" ? (
                 <PaginationEllipsis />
               ) : (
-                <Button
-                  variant={page === currentPage ? "outline" : "ghost"}
-                  size="icon-sm"
-                  className="page-button"
-                  onClick={() => handlePageChange(page)}
-                  aria-current={page === currentPage ? "page" : undefined}
-                  aria-label={`Page ${page}`}
-                >
-                  {page}
-                </Button>
+                pageControl(
+                  page,
+                  `Page ${page}`,
+                  page,
+                  { variant: page === currentPage ? "outline" : "ghost" },
+                )
               )}
             </PaginationItem>
           ))}
           <PaginationItem>
-            <Button
-              variant="ghost"
-              size="icon-sm"
-              className="page-button"
-              onClick={() => handlePageChange(currentPage + 1)}
-              disabled={currentPage === totalPages}
-              aria-label="Next page"
-            >
-              <ChevronRight aria-hidden="true" />
-            </Button>
+            {pageControl(
+              currentPage + 1,
+              "Next page",
+              <ChevronRight aria-hidden="true" />,
+              { disabled: currentPage === totalPages },
+            )}
           </PaginationItem>
           <PaginationItem>
-            <Button
-              variant="ghost"
-              size="icon-sm"
-              className="page-button"
-              onClick={() => handlePageChange(totalPages)}
-              disabled={currentPage === totalPages}
-              aria-label="Last page"
-            >
-              <ChevronsRight aria-hidden="true" />
-            </Button>
+            {pageControl(
+              totalPages,
+              "Last page",
+              <ChevronsRight aria-hidden="true" />,
+              { disabled: currentPage === totalPages },
+            )}
           </PaginationItem>
         </PaginationContent>
       </Pagination>

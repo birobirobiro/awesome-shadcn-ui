@@ -1,40 +1,24 @@
 "use client";
 
 import { isValid, parseISO } from "date-fns";
-import { useCallback, useMemo, useState, useSyncExternalStore } from "react";
+import { useCallback, useMemo, useState } from "react";
 
-import { SponsorRail } from "@/components/sponsor-rail";
+import { CatalogLayout } from "@/components/layout/catalog-layout";
+import { ResultsSummary } from "@/components/results-summary";
 
 import { SortOption } from "@/components/sort";
 import { useBookmarks } from "@/hooks/use-bookmark";
 import { useDebounce } from "@/hooks/use-debounce";
 import { Resource } from "@/hooks/use-readme";
+import {
+  pageFromSearch,
+  pageHref,
+  updateUrl,
+  useUrlSearch,
+} from "@/hooks/use-url-page";
 import { ItemGrid, SPONSOR_INTERVAL } from "./item-grid";
 import { PaginationControls } from "./pagination-controls";
 import { SearchFilterControls } from "./search-filter-controls";
-
-// The home page is statically rendered; read URL state after hydration.
-function subscribeToFilters(callback: () => void) {
-  window.addEventListener("popstate", callback);
-  window.addEventListener("catalog-filters", callback);
-  return () => {
-    window.removeEventListener("popstate", callback);
-    window.removeEventListener("catalog-filters", callback);
-  };
-}
-const getFilterSnapshot = () => window.location.search;
-const getServerFilterSnapshot = () => "";
-
-function updateFilters(update: (params: URLSearchParams) => void) {
-  const url = new URL(window.location.href);
-  update(url.searchParams);
-  window.history.replaceState(
-    null,
-    "",
-    `${url.pathname}${url.search}${url.hash}`,
-  );
-  window.dispatchEvent(new Event("catalog-filters"));
-}
 
 const ITEMS_PER_PAGE_OPTIONS = [20, 40, 60, 80];
 
@@ -60,15 +44,15 @@ export default function ItemList({
   items: initialItems,
   categories,
 }: ItemListProps) {
-  const [currentPage, setCurrentPage] = useState(1);
   const [itemsPerPage, setItemsPerPage] = useState(ITEMS_PER_PAGE_OPTIONS[1]);
-  const filterSnapshot = useSyncExternalStore(
-    subscribeToFilters,
-    getFilterSnapshot,
-    getServerFilterSnapshot,
-  );
+  const filterSnapshot = useUrlSearch();
   const params = useMemo(
     () => new URLSearchParams(filterSnapshot),
+    [filterSnapshot],
+  );
+  const currentPage = pageFromSearch(filterSnapshot);
+  const hrefForPage = useCallback(
+    (page: number) => pageHref("/", filterSnapshot, page),
     [filterSnapshot],
   );
   const searchQuery = params.get("q") ?? "";
@@ -190,115 +174,97 @@ export default function ItemList({
   const indexOfLastItem = safePage * itemsPerPageActual;
   const indexOfFirstItem = indexOfLastItem - itemsPerPageActual;
   const currentItems = filteredItems.slice(indexOfFirstItem, indexOfLastItem);
-  const showingFrom = filteredItems.length === 0 ? 0 : indexOfFirstItem + 1;
-  const showingTo = Math.min(indexOfLastItem, filteredItems.length);
-
-  const handlePageChange = useCallback((pageNumber: number) => {
-    setCurrentPage(pageNumber);
-  }, []);
 
   const handleItemsPerPageChange = useCallback((value: string) => {
     setItemsPerPage(Number(value));
-    setCurrentPage(1);
+    updateUrl((params) => params.delete("page"));
   }, []);
 
   const handleSortChange = useCallback((option: SortOption) => {
-    updateFilters((params) => {
+    updateUrl((params) => {
       if (option === "date-desc") params.delete("sort");
       else params.set("sort", option);
+      params.delete("page");
     });
-    setCurrentPage(1);
   }, []);
 
   const handleSearchQueryChange = useCallback((query: string) => {
-    updateFilters((params) => {
+    updateUrl((params) => {
       if (query) params.set("q", query);
       else params.delete("q");
+      params.delete("page");
     });
-    setCurrentPage(1);
   }, []);
 
   const handleCategoriesChange = useCallback((categories: string[]) => {
-    updateFilters((params) => {
+    updateUrl((params) => {
       params.delete("category");
       categories.forEach((category) => params.append("category", category));
+      params.delete("page");
     });
-    setCurrentPage(1);
   }, []);
 
   return (
-    <section id="index" className="catalog" aria-labelledby="catalog-title">
-      <div className="shell">
-        <div className="category-layout">
-          <SponsorRail />
-          <div className="category-main">
-            <div className="catalog-head">
-              <div>
-                <h1 id="catalog-title" className="text-2xl font-medium sm:text-3xl">
-                  Resources
-                </h1>
-                <p className="catalog-head__meta">
-                  Browse {initialItems.length} resources across {categories.length}{" "}
-                  categories.
-                </p>
-              </div>
-            </div>
+    <section
+      id="index"
+      className="border-t border-border"
+      aria-label="Resources"
+    >
+      <CatalogLayout contentClassName="pt-[clamp(1.25rem,2.5vw,1.5rem)]">
+        <SearchFilterControls
+          searchQuery={searchQuery}
+          setSearchQuery={handleSearchQueryChange}
+          categoryOptions={categoryOptions}
+          selectedCategories={selectedCategories}
+          setSelectedCategories={handleCategoriesChange}
+          sortOption={sortOption}
+          onValueChange={handleSortChange}
+          totalItems={searchMatchedItems.length}
+          resultCount={filteredItems.length}
+          onClearFilters={() => {
+            updateUrl((params) => {
+              params.delete("q");
+              params.delete("category");
+              params.delete("sort");
+              params.delete("page");
+            });
+          }}
+        />
 
-            <SearchFilterControls
-              searchQuery={searchQuery}
-              setSearchQuery={handleSearchQueryChange}
-              categoryOptions={categoryOptions}
-              selectedCategories={selectedCategories}
-              setSelectedCategories={handleCategoriesChange}
-              sortOption={sortOption}
-              onValueChange={handleSortChange}
-              totalItems={searchMatchedItems.length}
-              resultCount={filteredItems.length}
-              onClearFilters={() => {
-                updateFilters((params) => {
-                  params.delete("q");
-                  params.delete("category");
-                  params.delete("sort");
-                });
-                setCurrentPage(1);
-              }}
-            />
-
-            <div className="catalog-results">
-              <ItemGrid
-                items={currentItems}
-                bookmarkedItems={bookmarkedItems}
-                onBookmark={toggleBookmark}
-                isBookmarkLoading={isBookmarkLoading}
-                startIndex={indexOfFirstItem}
-                pageSize={totalPages > 1 ? itemsPerPage : undefined}
-              />
-            </div>
-
-            {filteredItems.length > 0 && (
-              <PaginationControls
-                currentPage={safePage}
-                totalPages={totalPages}
-                itemsPerPage={itemsPerPage}
-                handlePageChange={handlePageChange}
-                handleItemsPerPageChange={handleItemsPerPageChange}
-                itemsPerPageOptions={ITEMS_PER_PAGE_OPTIONS}
-              />
-            )}
-
-            <div className="catalog-foot">
-              <span className="catalog-foot__count">
-                Showing {showingFrom} to {showingTo} of {filteredItems.length}
-              </span>
-              <span>
-                {selectedCategories.length > 0
-                  ? `${selectedCategories.length} categories selected`
-                  : "All categories"}
-              </span>
-            </div>
-          </div>
+        <div className="catalog-results">
+          <ItemGrid
+            items={currentItems}
+            bookmarkedItems={bookmarkedItems}
+            onBookmark={toggleBookmark}
+            isBookmarkLoading={isBookmarkLoading}
+            startIndex={indexOfFirstItem}
+            pageSize={totalPages > 1 ? itemsPerPage : undefined}
+            isLastPage={safePage === totalPages}
+          />
         </div>
-      </div>
+
+        {filteredItems.length > 0 && (
+          <PaginationControls
+            currentPage={safePage}
+            totalPages={totalPages}
+            itemsPerPage={itemsPerPage}
+            handleItemsPerPageChange={handleItemsPerPageChange}
+            itemsPerPageOptions={ITEMS_PER_PAGE_OPTIONS}
+            hrefForPage={hrefForPage}
+          />
+        )}
+
+        <ResultsSummary
+          startIndex={indexOfFirstItem}
+          visibleCount={currentItems.length}
+          total={filteredItems.length}
+          label={
+            selectedCategories.length > 0
+              ? `${selectedCategories.length} categories selected`
+              : "All categories"
+          }
+        />
+      </CatalogLayout>
     </section>
   );
 }

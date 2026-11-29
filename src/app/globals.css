@@ -152,9 +152,10 @@
   --color-donation-bg-hover: var(--donation-bg-hover);
   --color-donation-text: var(--donation-text);
 
-  --font-sans: var(--font-sans);
-  --font-mono: var(--font-mono);
-  --font-serif: var(--font-serif);
+  --font-sans: var(--font-host-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono:
+    var(--font-atkinson-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-serif: Georgia, serif;
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -174,7 +175,7 @@
 
   --tracking-tighter: calc(var(--tracking-normal) - 0.05em);
   --tracking-tight: calc(var(--tracking-normal) - 0.025em);
-  --tracking-normal: var(--tracking-normal);
+  --tracking-normal: 0em;
   --tracking-wide: calc(var(--tracking-normal) + 0.025em);
   --tracking-wider: calc(var(--tracking-normal) + 0.05em);
   --tracking-widest: calc(var(--tracking-normal) + 0.1em);
@@ -194,6 +195,11 @@
   }
 
   body {
+    /* next/font exposes its variables on this element, so resolve the font
+       aliases here; a var() pointing at them from :root is invalid there. */
+    --font-sans: var(--font-host-grotesk), ui-sans-serif, system-ui, sans-serif;
+    --font-mono:
+      var(--font-atkinson-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
     background: var(--background);
     color: var(--foreground);
     overflow-x: clip;
@@ -678,11 +684,6 @@ html:has(body[data-scroll-locked]) {
 }
 
 /* Catalog */
-.catalog {
-  padding-block: clamp(1.25rem, 2.5vw, 1.5rem) var(--section-gap);
-  border-top: 1px solid var(--border);
-}
-
 .catalog-head {
   display: flex;
   flex-wrap: wrap;
@@ -901,80 +902,6 @@ html:has(body[data-scroll-locked]) {
 
 .catalog-results {
   min-height: 20rem;
-}
-
-/* Category directory + sponsor rail */
-.category-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 2rem;
-  align-items: start;
-}
-
-.category-main {
-  min-width: 0;
-}
-
-/* Category pages put the sponsor rail beside the page header, as on the home
-   list, instead of pushing it below the header and divider. */
-.category-page {
-  padding-bottom: var(--section-gap);
-}
-
-.category-page-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 2rem;
-  align-items: start;
-}
-
-.category-page-content,
-.category-page-list {
-  min-width: 0;
-}
-
-@media (min-width: 1280px) {
-  .category-page-layout {
-    grid-template-columns: minmax(0, 1fr) 16rem;
-    gap: 3rem;
-  }
-
-  .category-page-content {
-    grid-column: 1;
-    grid-row: 1;
-  }
-
-  .category-page-layout > .sponsor-rail {
-    grid-column: 2;
-    grid-row: 1;
-  }
-}
-
-.sponsor-rail {
-  display: none;
-  min-width: 0;
-}
-
-@media (min-width: 1280px) {
-  .category-layout {
-    grid-template-columns: minmax(0, 1fr) 16rem;
-    gap: 3rem;
-  }
-
-  .sponsor-rail {
-    display: block;
-    grid-column: 2;
-    grid-row: 1;
-    position: sticky;
-    top: var(--header-height);
-    padding-top: 1rem;
-    align-self: start;
-  }
-
-  .category-main {
-    grid-column: 1;
-    grid-row: 1;
-  }
 }
 
 .sponsor-rail__title {
@@ -1385,22 +1312,6 @@ html:has(body[data-scroll-locked]) {
   width: 5rem;
 }
 
-.catalog-foot {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: 1rem;
-  color: var(--muted-foreground);
-  font-size: var(--text-small);
-}
-
-.catalog-foot__count {
-  font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums;
-}
-
 .pagination {
   display: flex;
   flex-wrap: wrap;
@@ -1527,7 +1438,7 @@ html:has(body[data-scroll-locked]) {
 
 .page-header__meta-label {
   color: var(--muted-foreground);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
 }
 
 .page-header__meta-value {

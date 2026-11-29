@@ -31,6 +31,7 @@ interface ItemGridProps {
   isBookmarkLoading?: boolean;
   startIndex?: number;
   pageSize?: number;
+  isLastPage?: boolean;
 }
 
 export function ItemGrid({
@@ -40,6 +41,7 @@ export function ItemGrid({
   isBookmarkLoading = false,
   startIndex = 0,
   pageSize = 0,
+  isLastPage = true,
 }: ItemGridProps) {
   if (items.length === 0) {
     return (
@@ -86,7 +88,9 @@ export function ItemGrid({
     }
   });
 
-  const emptyRows = Math.max(0, pageSize - gridItems.length);
+  // Full pages keep a stable table height; the last page ends at its final
+  // resource so controls and the footer follow the content immediately.
+  const emptyRows = isLastPage ? 0 : Math.max(0, pageSize - gridItems.length);
 
   return (
     <Table className="resource-table">

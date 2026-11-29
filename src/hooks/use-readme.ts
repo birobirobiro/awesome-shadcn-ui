@@ -1,3 +1,4 @@
+import { EXCLUDED_CATEGORIES } from "@/lib/categories";
 import { GITHUB_CONFIG } from "@/lib/config";
 import {
   fetchRegistryDirectory,
@@ -5,10 +6,6 @@ import {
   registriesNotInList,
 } from "@/lib/registry-directory";
 import { titleToSlug } from "@/lib/slugs";
-
-/**
- * Categories to exclude from the resource list */
-const EXCLUDED_CATEGORIES = ["Star History", "Contributors"];
 
 /** Cache duration in milliseconds (30 minutes) */
 const CACHE_DURATION = 30 * 60 * 1000;
@@ -27,10 +24,12 @@ export interface Resource {
   description: string;
   /** Category the resource belongs to */
   category: string;
-  /** Date the resource was added (or "Unknown") */
+  /** Date the resource was added, empty when the source provides none */
   date: string;
   /** Sequential position in the README (used as date tie-breaker) */
   order: number;
+  /** Where the entry came from; the official directory has no added date */
+  source?: "readme" | "directory";
   /** GitHub star count (only for resources hosted on GitHub) */
   stars?: number;
 }
@@ -142,7 +141,7 @@ function parseTableRow(
 ): Omit<Resource, "id" | "order"> | null {
   const name = parts[1];
   let url = parts[3];
-  let date = "Unknown";
+  let date = "";
 
   // Skip separator rows and header rows
   if (
@@ -165,13 +164,10 @@ function parseTableRow(
     url = url.replace(/^Link:?\s*/i, "").trim();
   }
 
-  // Check if there's a date column. Entries submitted without the optional
-  // Date cell get the build day so the table never shows "Unknown".
-  if (parts.length >= 5 && parts[4]?.trim()) {
+  // Only use a date the source actually provides. Inventing the build day
+  // would turn the day we observed a resource into a claim about the resource.
+  if (parts.length >= 5 && parts[4]?.trim() && parts[4].trim() !== "Unknown") {
     date = parts[4].trim();
-  }
-  if (!date || date === "Unknown") {
-    date = new Date().toISOString().slice(0, 10);
   }
 
   // Skip if URL is empty or invalid
@@ -185,6 +181,7 @@ function parseTableRow(
     url,
     category,
     date,
+    source: "readme",
   };
 }
 
@@ -290,9 +287,10 @@ export async function fetchAndParseReadme(): Promise<Resource[]> {
         description: entry.description,
         url: entry.homepage,
         category: REGISTRY_CATEGORY,
-        // The official directory has no added date; use the day it enters
-        // this list so rows never show "Unknown".
-        date: new Date().toISOString().slice(0, 10),
+        // The official directory has no added date. Leave it empty instead of
+        // attributing the day we first saw the entry to the resource itself.
+        date: "",
+        source: "directory" as const,
         order: filteredResources.length + index,
       }),
     );
