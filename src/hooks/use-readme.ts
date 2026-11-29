@@ -1,4 +1,9 @@
 import { GITHUB_CONFIG } from "@/lib/config";
+import {
+  fetchRegistryDirectory,
+  REGISTRY_CATEGORY,
+  registriesNotInList,
+} from "@/lib/registry-directory";
 import { titleToSlug } from "@/lib/slugs";
 
 /**
@@ -50,6 +55,13 @@ const GITHUB_FETCH_INIT: RequestInit = {
 
 /** Read public repository files even when the Contents API is rate limited. */
 async function fetchRepositoryFile(path: string): Promise<string> {
+  // No dev, usa o README local para que mudanças ainda não publicadas possam
+  // ser conferidas na lista e na busca antes do commit.
+  if (process.env.NODE_ENV === "development" && path === "README.md") {
+    const { readLocalRepositoryFile } = await import("@/lib/dev-readme");
+    return readLocalRepositoryFile(path);
+  }
+
   const repository = `${GITHUB_CONFIG.REPO_OWNER}/${GITHUB_CONFIG.REPO_NAME}`;
   try {
     const response = await fetch(
@@ -270,11 +282,29 @@ export async function fetchAndParseReadme(): Promise<Resource[]> {
         !EXCLUDED_CATEGORIES.includes(resource.category),
     );
 
+    // The official shadcn registry directory supplements the curated README.
+    // Only entries whose name and domain are absent from the list are added,
+    // so a resource never shows up twice.
+    const directory = await fetchRegistryDirectory();
+    const additions = registriesNotInList(directory, filteredResources).map(
+      (entry, index) => ({
+        id: generateUniqueId(entry.name.replace(/^@/, ""), existingIds),
+        name: entry.name.replace(/^@/, ""),
+        description: entry.description,
+        url: entry.homepage,
+        category: REGISTRY_CATEGORY,
+        date: "Unknown",
+        order: filteredResources.length + index,
+      }),
+    );
+
+    const mergedResources = [...filteredResources, ...additions];
+
     // Update cache
-    cachedData = filteredResources;
+    cachedData = mergedResources;
     cacheTimestamp = Date.now();
 
-    return filteredResources;
+    return mergedResources;
   } catch (error) {
     console.error("Error fetching or parsing README:", error);
     throw error;

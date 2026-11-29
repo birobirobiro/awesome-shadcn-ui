@@ -39,6 +39,8 @@
   <a href="https://kerry.studio/" target="_blank"><img src="public/sponsors/readme/kerry.svg" alt="Kerry Studio" width="160" height="80"></a>
   &nbsp;
   <a href="https://www.turbostarter.dev/?utm_source=awesome-shadcn-ui&utm_medium=readme&utm_campaign=turbostarter" target="_blank"><img src="public/sponsors/readme/turbostarter.svg" alt="TurboStarter" width="160" height="80"></a>
+  &nbsp;
+  <a href="https://palmglow.dev/?utm_source=awesome-shadcn-ui&utm_medium=readme&utm_campaign=palmglow" target="_blank"><img src="public/sponsors/readme/palmglow.svg" alt="Palmglow" width="160" height="80"></a>
 </p>
 
 ## Libs and Components
@@ -153,6 +155,7 @@
 | ogimagecn | Beautiful OG images, made simple. Ready to use, customizable Open Graph image components for React. | [Link](https://github.com/shadcn-labs/ogimagecn) | 2026-06-15 |
 | origin-ui | Beautiful UI components with Tailwind CSS and Next.js. | [Link](https://originui.com/) | 2024-12-27T12:56:05.000Z |
 | otf-ui | Free MIT-licensed UI components for Next.js and Expo; paid app kits are sold separately. | [Link](https://otf-kit.dev/components) | 2026-05-14T00:00:00.000Z |
+| palmglow | GTA VI-inspired shadcn/ui library with Miami dusk themes, 81 free MIT components and a paid Pro block collection. | [Link](https://palmglow.dev/) | 2026-11-29T15:59:31.000Z |
 | password-input | shadcn/ui custom password input. | [Link](https://gist.github.com/mjbalcueva/b21f39a8787e558d4c536bf68e267398) | 2024-12-27T12:56:05.000Z |
 | payment-gateways | Integration of payment gateways with Next.js 14. | [Link](https://github.com/PremPrakashCodes/payment-gateways) | 2024-12-27T12:56:05.000Z |
 | pdfx | shadcn/ui-style PDF component library for React. Copy-paste components built on @react-pdf/renderer run pdfx add invoice and own the code. | [Link](https://github.com/akii09/pdfx) | 2026-02-28T15:25:37.000Z |

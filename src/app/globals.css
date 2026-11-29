@@ -930,9 +930,9 @@ html:has(body[data-scroll-locked]) {
     display: block;
     grid-column: 2;
     grid-row: 1;
-    padding-top: 1.5rem;
     position: sticky;
-    top: calc(var(--header-height) + 2.5rem);
+    top: var(--header-height);
+    padding-top: 1rem;
     align-self: start;
   }
 
@@ -943,7 +943,7 @@ html:has(body[data-scroll-locked]) {
 }
 
 .sponsor-rail__title {
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.5rem;
   padding-inline: 0.5rem;
   color: var(--muted-foreground);
   font-size: var(--text-small);
@@ -959,12 +959,12 @@ html:has(body[data-scroll-locked]) {
   display: flex;
   min-width: 0;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.625rem;
   border: 1px solid var(--border);
   border-radius: var(--radius-card);
   background: var(--paper);
   color: var(--ink-2);
-  padding: 1rem;
+  padding: 0.5rem 0.625rem;
   text-decoration: none;
   transition:
     border-color var(--dur-micro) var(--ease-out),
@@ -1033,7 +1033,7 @@ html:has(body[data-scroll-locked]) {
 .sponsor-rail__text {
   color: var(--muted-foreground);
   font-size: var(--text-small);
-  line-height: 1.45;
+  line-height: 1.35;
 }
 
 .sponsor-rail__cta {
@@ -1045,7 +1045,7 @@ html:has(body[data-scroll-locked]) {
   border: 1px solid var(--border);
   border-radius: var(--radius-control);
   background: var(--paper-2);
-  padding: 0.5rem 0.625rem;
+  padding: 0.125rem 0.5rem;
   color: var(--ink-2);
   font-size: var(--text-small);
   transition:
@@ -1657,12 +1657,12 @@ html:has(body[data-scroll-locked]) {
 }
 
 .item-preview__body {
-  min-height: 24rem;
+  height: 20rem;
 }
 
 @media (min-width: 1024px) {
   .item-preview__body {
-    min-height: 34rem;
+    height: 26rem;
   }
 }
 

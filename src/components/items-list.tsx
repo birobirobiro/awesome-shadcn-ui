@@ -229,41 +229,41 @@ export default function ItemList({
   return (
     <section id="index" className="catalog" aria-labelledby="catalog-title">
       <div className="shell">
-        <div className="catalog-head">
-          <div>
-            <h1 id="catalog-title" className="text-2xl font-medium sm:text-3xl">
-              Resources
-            </h1>
-            <p className="catalog-head__meta">
-              Browse {initialItems.length} resources across {categories.length}{" "}
-              categories.
-            </p>
-          </div>
-        </div>
-
-        <SearchFilterControls
-          searchQuery={searchQuery}
-          setSearchQuery={handleSearchQueryChange}
-          categoryOptions={categoryOptions}
-          selectedCategories={selectedCategories}
-          setSelectedCategories={handleCategoriesChange}
-          sortOption={sortOption}
-          onValueChange={handleSortChange}
-          totalItems={searchMatchedItems.length}
-          resultCount={filteredItems.length}
-          onClearFilters={() => {
-            updateFilters((params) => {
-              params.delete("q");
-              params.delete("category");
-              params.delete("sort");
-            });
-            setCurrentPage(1);
-          }}
-        />
-
         <div className="category-layout">
           <SponsorRail />
           <div className="category-main">
+            <div className="catalog-head">
+              <div>
+                <h1 id="catalog-title" className="text-2xl font-medium sm:text-3xl">
+                  Resources
+                </h1>
+                <p className="catalog-head__meta">
+                  Browse {initialItems.length} resources across {categories.length}{" "}
+                  categories.
+                </p>
+              </div>
+            </div>
+
+            <SearchFilterControls
+              searchQuery={searchQuery}
+              setSearchQuery={handleSearchQueryChange}
+              categoryOptions={categoryOptions}
+              selectedCategories={selectedCategories}
+              setSelectedCategories={handleCategoriesChange}
+              sortOption={sortOption}
+              onValueChange={handleSortChange}
+              totalItems={searchMatchedItems.length}
+              resultCount={filteredItems.length}
+              onClearFilters={() => {
+                updateFilters((params) => {
+                  params.delete("q");
+                  params.delete("category");
+                  params.delete("sort");
+                });
+                setCurrentPage(1);
+              }}
+            />
+
             <div className="catalog-results">
               <ItemGrid
                 items={currentItems}
