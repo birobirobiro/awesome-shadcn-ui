@@ -8,7 +8,10 @@ const SPONSORSHIP_URL = "https://buy.stripe.com/9B6cN6eZq6N136ygPm0Jq02";
 
 export function SponsorRail() {
   return (
-    <aside className="sponsor-rail" aria-label="Partners">
+    <aside
+      className="hidden min-w-0 xl:sticky xl:top-(--header-height) xl:block xl:max-h-[calc(100vh-var(--header-height)-1rem)] xl:overflow-y-auto xl:pt-4 xl:[scrollbar-width:thin]"
+      aria-label="Partners"
+    >
       <section aria-labelledby="sponsor-rail-title">
         <h2 id="sponsor-rail-title" className="sponsor-rail__title">
           Sponsors

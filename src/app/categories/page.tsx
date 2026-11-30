@@ -1,6 +1,11 @@
 import { CategoryIcon } from "@/components/category-icon";
 import { PageHeader } from "@/components/layout/page-header";
 import { fetchAndParseReadme, Resource } from "@/hooks/use-readme";
+import {
+  categoryDescription,
+  EXCLUDED_CATEGORIES,
+} from "@/lib/categories";
+import { pageMetadata } from "@/lib/seo";
 import { categoryNameToSlug } from "@/lib/slugs";
 import Link from "next/link";
 
@@ -14,29 +19,15 @@ interface Category {
 // build time and cached until the next deploy.
 export const dynamic = "force-static";
 
-const CATEGORY_DESCRIPTIONS: Record<string, string> = {
-  "Libs and Components":
-    "Essential libraries and reusable components built with shadcn/ui",
-  Registries: "Component registries and collections for shadcn/ui",
-  "Plugins and Extensions":
-    "Tools and extensions that enhance your shadcn/ui workflow",
-  "Colors and Customizations":
-    "Themes, color palettes, and customization utilities",
-  Animations: "Animation libraries and motion components for shadcn/ui",
-  Tools: "Development tools, generators, and utilities for shadcn/ui projects",
-  "Websites and Portfolios":
-    "Real-world examples and inspiration for your projects",
-  Platforms: "Platforms and services that integrate with shadcn/ui",
-  Ports: "Ports of shadcn/ui to other frameworks and technologies",
-  "Design System": "Complete design systems and component libraries",
-  "Boilerplates / Templates":
-    "Starter templates and boilerplates for quick project setup",
-};
+export const metadata = pageMetadata({
+  title: "Categories",
+  description:
+    "Browse the awesome-shadcn/ui catalog by category: components, registries, plugins, themes, tools and templates.",
+  path: "/categories",
+});
 
 export default async function CategoriesPage() {
   const fetchedResources = await fetchAndParseReadme();
-
-  const EXCLUDED_CATEGORIES = ["Star History", "Contributors"];
 
   const groupedCategories = fetchedResources.reduce(
     (acc, resource) => {
@@ -55,9 +46,7 @@ export default async function CategoriesPage() {
     ([title, items]) => ({
       title,
       items,
-      description:
-        CATEGORY_DESCRIPTIONS[title] ||
-        "A collection of shadcn/ui related resources",
+      description: categoryDescription(title),
     }),
   );
 
@@ -70,7 +59,7 @@ export default async function CategoriesPage() {
     <div className="shell">
       <PageHeader
         title="Categories"
-        description="Explore the index by category. Every category is built from the same README, so the list stays current with the repository."
+        description="Explore the index by category. The list combines the curated README with the official shadcn registry directory."
         breadcrumbs={[{ label: "Categories", href: "/categories" }]}
       />
 

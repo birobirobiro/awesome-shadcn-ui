@@ -1,5 +1,6 @@
 import { ReactNode } from "react";
 import KerryStudioLogo from "./kerry-studio-logo";
+import PalmglowLogo from "./palmglow-logo";
 import ShadcnStudioLogo from "./shadcn-studio-logo";
 import ShadcnUiKitLogo from "./shadcn-ui-kit-logo";
 import TurboStarterLogo from "./turbostarter-logo";
@@ -39,17 +40,24 @@ export const sponsors: Sponsor[] = [
     ),
   },
   {
-    name: "Kerry Studio",
-    description: "A modern SQL database manager.",
-    url: "https://kerry.studio/",
-    cta: "Explore Kerry Studio",
-    LogoComponent: <KerryStudioLogo className="h-5 w-5 shrink-0" />,
-  },
-  {
     name: "TurboStarter",
     description: "SaaS starter kits for web, mobile and browser extensions.",
     url: "https://www.turbostarter.dev/?utm_source=awesome-shadcn-ui&utm_medium=site&utm_campaign=turbostarter",
     cta: "Explore TurboStarter",
     LogoComponent: <TurboStarterLogo className="h-5 w-5 shrink-0" />,
+  },
+  {
+    name: "Palmglow",
+    description: "GTA VI-inspired shadcn UI library with Miami dusk themes.",
+    url: "https://palmglow.dev/?utm_source=awesome-shadcn-ui&utm_medium=site&utm_campaign=palmglow",
+    cta: "Explore Palmglow",
+    LogoComponent: <PalmglowLogo className="h-5 w-5 shrink-0" />,
+  },
+  {
+    name: "Kerry Studio",
+    description: "A modern SQL database manager.",
+    url: "https://kerry.studio/",
+    cta: "Explore Kerry Studio",
+    LogoComponent: <KerryStudioLogo className="h-5 w-5 shrink-0" />,
   },
 ];
