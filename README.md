@@ -368,6 +368,7 @@
 | weatheo-ui | Weather components (current-conditions card, hourly strip, daily list) in server and client versions, installable from its own shadcn registry. | [Link](https://github.com/weatheo-com/weatheo-ui) | 2026-11-18T17:38:25.233Z |
 | wensity | Free, MIT-licensed React UI primitives, components, and motion for Next.js and Tailwind CSS v4, themeable from one design token contract; a paid Pro catalog is also available. | [Link](https://ui.wensity.com) | 2026-09-19T06:32:52.017Z |
 | wick-charts | MIT-licensed shadcn registry of realtime canvas charts for React and shadcn-vue that stay smooth while data streams in and take their colors from your theme tokens. | [Link](https://wick-charts.eeff.io/integrations/shadcn/) | 2026-10-23T22:39:35.545Z |
+| wingtics | MIT-licensed shadcn registry of 35 analytics dashboard widgets for React, from charts and metric cards to funnels and cohort grids, that read from Plausible, GA4, Vercel, Umami or PostHog through one provider-agnostic interface. | [Link](https://wingtics.com) |
 
 ## Plugins and Extensions
 
