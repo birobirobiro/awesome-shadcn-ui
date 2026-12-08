@@ -442,6 +442,7 @@
 | mixcnui | Collection of animated components for Nextjs. | [Link](https://github.com/taqui-786/mixcnui) | 2024-12-27T12:56:05.000Z |
 | mizzle | Animated React components installed as source with the shadcn CLI, with a free core set and a one-time license for the remaining catalog. | [Link](https://mizzle.saddy.me) | 2026-10-23T23:13:43.570Z |
 | motion-lexicon | Open-source shadcn registry of animated React components, page blocks, and motion primitives, each with a live preview and reduced-motion support. | [Link](https://motion-lexicon.pages.dev/en/) | 2026-09-19T06:26:03.190Z |
+| motionmart | Free, MIT-licensed animated React components installed from their own shadcn registry: a command palette that shows why each result matched, AI chat parts, a navbar, editors, calculators, calendar and sleep app screens and a Three.js landing page; the larger catalog needs an All-access plan. | [Link](https://motionmart.store/guides/shadcn-cli) |
 | motionvariants | Beautiful Framer Motion Animations. | [Link](https://github.com/chrisabdo/motionvariants) | 2024-12-27T12:56:05.000Z |
 | motiq | Accessible, state-driven animated React components and workflow blocks for shadcn/ui, installed as editable source. | [Link](https://github.com/RMahammad/motiq) | 2026-08-11T14:24:58.708Z |
 | movin-design | Free animated UI components (toggles, buttons, loaders, inputs and more) installable from the @movin shadcn registry, each also available as plain HTML/CSS with no dependencies, under MIT-0. | [Link](https://movin.design/components/) | 2026-10-23T22:39:52.345Z |
