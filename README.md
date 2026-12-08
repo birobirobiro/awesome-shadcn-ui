@@ -176,7 +176,7 @@
 | react-wheel-picker | iOS-like wheel picker for React with smooth inertia scrolling and infinite loop support. | [Link](https://react-wheel-picker.chanhdai.com) | 2025-09-23T23:23:42.000Z |
 | recursive-dnd-kanban-board | Recursive drag and drop kanban board. | [Link](https://github.com/mehrdadrafiee/recursive-dnd-kanban-board) | 2024-12-27T12:56:05.000Z |
 | remocn | Build product demos, changelogs, and launch videos in React. Open source and delightfully easy | [Link](https://www.remocn.dev/) | 2026-04-14T02:06:56.000Z |
-| retro-ui | An open source component library, inspred by neo brutalism design system | [Link](https://retroui.dev) | 2025-05-13T14:14:25.000Z |
+| retro-ui | An open source component library, inspired by neo brutalism design system | [Link](https://retroui.dev) | 2025-05-13T14:14:25.000Z |
 | rivelle-ui | Rivelle is an open-source UI library for React and Next.js with editable components, interactive effects, reusable blocks, and complete templates. Install only what you need and fully own the source. | [Link](https://github.com/w3cproject/rivelle-ui) | 2026-08-11T14:27:05.834Z |
 | roadmap-ui | Components for interactive roadmaps. | [Link](https://github.com/haydenbleasel/roadmap-ui) | 2024-12-27T12:56:05.000Z |
 | scificn-ui | A retro sci-fi UI design system inspired by classic starship consoles and alien computer terminals, featuring modular HUD components, neon data grids, tactical panels, and cinematic interface elements that blend 70s–80s futurism with modern usability. | [Link](https://github.com/baxy5/scificn-ui) | 2026-03-31T13:02:21.000Z |
@@ -345,7 +345,7 @@
 | shadcn-studio | Open Source Registry of Shadcn components and blocks. | [Link](https://shadcnstudio.com/) | 2025-04-24T12:04:47.000Z |
 | shadcnship | Production-ready shadcn/ui component registry for building modern SaaS applications with Next.js, TypeScript, and Tailwind CSS. | [Link](https://github.com/arnaudvolp/shadcnship) | 2026-01-31T22:05:02.000Z |
 | signoff-ui | React components to review what an agent changed and approve what it may do, installable from its own shadcn registry or npm: multi-file diff review with per-hunk decisions and line comments, rule-based tool approvals and run telemetry, for AI SDK and AG-UI agents. | [Link](https://signoff-ui.vercel.app) | 2026-10-16T11:27:01.191Z |
-| skiper-ui | Stand out from others with this crazzy ui library built with shad-cn cli | [Link](https://skiper-ui.com/) | 2025-02-03T19:03:08.000Z |
+| skiper-ui | Stand out from others with this crazy ui library built with shad-cn cli | [Link](https://skiper-ui.com/) | 2025-02-03T19:03:08.000Z |
 | skrewww | Open-source React and TypeScript design system with a shadcn-compatible registry, token-driven Shape/Surface modes, and machine-readable contracts for coding agents; the paired Figma library is free, with an optional paid Pro tier. | [Link](https://skrewww.com) | 2026-10-16T11:32:23.275Z |
 | soldevelo | MIT-licensed shadcn registry of components, blocks and page templates from the open-source projects SolDevelo builds, starting with OpenLMIS, built on Base UI. | [Link](https://registry.soldevelo.com) | 2026-10-16T11:31:04.236Z |
 | suiss-ui | MIT-licensed shadcn registry of components, patterns, interactions, charts and blocks for React on Base UI, Radix or React Aria, React Native, SwiftUI and Jetpack Compose, in nine styles. | [Link](https://suiss.app/ui) | 2026-10-23T22:39:15.997Z |
@@ -576,7 +576,7 @@
 | wallhaven-desktop | Wallhaven Wallpaper software desktop. Create a Wallhaven API-based client, a true wallpaper software. | [Link](https://github.com/ErKeLost/wallhaven-desktop) | 2024-12-27T12:56:05.000Z |
 | xeramail | Temporary email address service built with Next.js and shadcn/ui, offering fast inbox access, modern UI, and better control over disposable emails. | [Link](https://xeramail.com) | 2026-01-23T21:22:14.000Z |
 | xquik | All-in-one X automation platform with 40+ tools, REST API, MCP server, and HMAC webhooks. Built with Next.js, shadcn/ui, and Tailwind CSS. | [Link](https://xquik.com) | 2026-04-24T19:44:11.000Z |
-| youropinion-is | Free survey platform which supports importing your exisitng shadcn/ui theme | [Link](https://youropinion.is/news/202505-match-my-style) | 2025-05-22T13:44:23.000Z |
+| youropinion-is | Free survey platform which supports importing your existing shadcn/ui theme | [Link](https://youropinion.is/news/202505-match-my-style) | 2025-05-22T13:44:23.000Z |
 
 ## Ports
 
