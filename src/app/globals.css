@@ -152,9 +152,10 @@
   --color-donation-bg-hover: var(--donation-bg-hover);
   --color-donation-text: var(--donation-text);
 
-  --font-sans: var(--font-sans);
-  --font-mono: var(--font-mono);
-  --font-serif: var(--font-serif);
+  --font-sans: var(--font-host-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono:
+    var(--font-atkinson-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-serif: Georgia, serif;
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -174,7 +175,7 @@
 
   --tracking-tighter: calc(var(--tracking-normal) - 0.05em);
   --tracking-tight: calc(var(--tracking-normal) - 0.025em);
-  --tracking-normal: var(--tracking-normal);
+  --tracking-normal: 0em;
   --tracking-wide: calc(var(--tracking-normal) + 0.025em);
   --tracking-wider: calc(var(--tracking-normal) + 0.05em);
   --tracking-widest: calc(var(--tracking-normal) + 0.1em);
@@ -194,6 +195,11 @@
   }
 
   body {
+    /* next/font exposes its variables on this element, so resolve the font
+       aliases here; a var() pointing at them from :root is invalid there. */
+    --font-sans: var(--font-host-grotesk), ui-sans-serif, system-ui, sans-serif;
+    --font-mono:
+      var(--font-atkinson-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
     background: var(--background);
     color: var(--foreground);
     overflow-x: clip;
@@ -474,7 +480,7 @@ html:has(body[data-scroll-locked]) {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.5rem 1rem;
+  gap: 0.75rem 1.5rem;
 }
 
 .sponsorship__link {
@@ -678,11 +684,6 @@ html:has(body[data-scroll-locked]) {
 }
 
 /* Catalog */
-.catalog {
-  padding-block: clamp(1.25rem, 2.5vw, 1.5rem) var(--section-gap);
-  border-top: 1px solid var(--border);
-}
-
 .catalog-head {
   display: flex;
   flex-wrap: wrap;
@@ -903,47 +904,8 @@ html:has(body[data-scroll-locked]) {
   min-height: 20rem;
 }
 
-/* Category directory + sponsor rail */
-.category-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 2rem;
-  align-items: start;
-}
-
-.category-main {
-  min-width: 0;
-}
-
-.sponsor-rail {
-  display: none;
-  min-width: 0;
-}
-
-@media (min-width: 1280px) {
-  .category-layout {
-    grid-template-columns: minmax(0, 1fr) 16rem;
-    gap: 3rem;
-  }
-
-  .sponsor-rail {
-    display: block;
-    grid-column: 2;
-    grid-row: 1;
-    padding-top: 1.5rem;
-    position: sticky;
-    top: calc(var(--header-height) + 2.5rem);
-    align-self: start;
-  }
-
-  .category-main {
-    grid-column: 1;
-    grid-row: 1;
-  }
-}
-
 .sponsor-rail__title {
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.5rem;
   padding-inline: 0.5rem;
   color: var(--muted-foreground);
   font-size: var(--text-small);
@@ -959,12 +921,12 @@ html:has(body[data-scroll-locked]) {
   display: flex;
   min-width: 0;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.625rem;
   border: 1px solid var(--border);
   border-radius: var(--radius-card);
   background: var(--paper);
   color: var(--ink-2);
-  padding: 1rem;
+  padding: 0.5rem 0.625rem;
   text-decoration: none;
   transition:
     border-color var(--dur-micro) var(--ease-out),
@@ -1033,7 +995,7 @@ html:has(body[data-scroll-locked]) {
 .sponsor-rail__text {
   color: var(--muted-foreground);
   font-size: var(--text-small);
-  line-height: 1.45;
+  line-height: 1.35;
 }
 
 .sponsor-rail__cta {
@@ -1045,7 +1007,7 @@ html:has(body[data-scroll-locked]) {
   border: 1px solid var(--border);
   border-radius: var(--radius-control);
   background: var(--paper-2);
-  padding: 0.5rem 0.625rem;
+  padding: 0.125rem 0.5rem;
   color: var(--ink-2);
   font-size: var(--text-small);
   transition:
@@ -1058,6 +1020,11 @@ html:has(body[data-scroll-locked]) {
   border-color: var(--rule-2);
   background: var(--paper-3);
   color: var(--foreground);
+}
+
+/* The CardFooter divider needs breathing room before the CTA button. */
+.sponsor-rail__card [data-slot="card-footer"] {
+  padding-top: 0.625rem;
 }
 
 .sponsor-rail__cta svg {
@@ -1345,22 +1312,6 @@ html:has(body[data-scroll-locked]) {
   width: 5rem;
 }
 
-.catalog-foot {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: 1rem;
-  color: var(--muted-foreground);
-  font-size: var(--text-small);
-}
-
-.catalog-foot__count {
-  font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums;
-}
-
 .pagination {
   display: flex;
   flex-wrap: wrap;
@@ -1487,7 +1438,7 @@ html:has(body[data-scroll-locked]) {
 
 .page-header__meta-label {
   color: var(--muted-foreground);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
 }
 
 .page-header__meta-value {
@@ -1657,12 +1608,12 @@ html:has(body[data-scroll-locked]) {
 }
 
 .item-preview__body {
-  min-height: 24rem;
+  height: 20rem;
 }
 
 @media (min-width: 1024px) {
   .item-preview__body {
-    min-height: 34rem;
+    height: 26rem;
   }
 }
 

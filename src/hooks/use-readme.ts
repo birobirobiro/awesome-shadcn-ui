@@ -1,9 +1,11 @@
+import { EXCLUDED_CATEGORIES } from "@/lib/categories";
 import { GITHUB_CONFIG } from "@/lib/config";
+import {
+  fetchRegistryDirectory,
+  REGISTRY_CATEGORY,
+  registriesNotInList,
+} from "@/lib/registry-directory";
 import { titleToSlug } from "@/lib/slugs";
-
-/**
- * Categories to exclude from the resource list */
-const EXCLUDED_CATEGORIES = ["Star History", "Contributors"];
 
 /** Cache duration in milliseconds (30 minutes) */
 const CACHE_DURATION = 30 * 60 * 1000;
@@ -22,10 +24,12 @@ export interface Resource {
   description: string;
   /** Category the resource belongs to */
   category: string;
-  /** Date the resource was added (or "Unknown") */
+  /** Date the resource was added, empty when the source provides none */
   date: string;
   /** Sequential position in the README (used as date tie-breaker) */
   order: number;
+  /** Where the entry came from; the official directory has no added date */
+  source?: "readme" | "directory";
   /** GitHub star count (only for resources hosted on GitHub) */
   stars?: number;
 }
@@ -137,7 +141,7 @@ function parseTableRow(
 ): Omit<Resource, "id" | "order"> | null {
   const name = parts[1];
   let url = parts[3];
-  let date = "Unknown";
+  let date = "";
 
   // Skip separator rows and header rows
   if (
@@ -160,9 +164,10 @@ function parseTableRow(
     url = url.replace(/^Link:?\s*/i, "").trim();
   }
 
-  // Check if there's a date column
-  if (parts.length >= 5) {
-    date = parts[4];
+  // Only use a date the source actually provides. Inventing the build day
+  // would turn the day we observed a resource into a claim about the resource.
+  if (parts.length >= 5 && parts[4]?.trim() && parts[4].trim() !== "Unknown") {
+    date = parts[4].trim();
   }
 
   // Skip if URL is empty or invalid
@@ -176,6 +181,7 @@ function parseTableRow(
     url,
     category,
     date,
+    source: "readme",
   };
 }
 
@@ -270,11 +276,32 @@ export async function fetchAndParseReadme(): Promise<Resource[]> {
         !EXCLUDED_CATEGORIES.includes(resource.category),
     );
 
+    // The official shadcn registry directory supplements the curated README.
+    // Only entries whose name and domain are absent from the list are added,
+    // so a resource never shows up twice.
+    const directory = await fetchRegistryDirectory();
+    const additions = registriesNotInList(directory, filteredResources).map(
+      (entry, index) => ({
+        id: generateUniqueId(entry.name.replace(/^@/, ""), existingIds),
+        name: entry.name.replace(/^@/, ""),
+        description: entry.description,
+        url: entry.homepage,
+        category: REGISTRY_CATEGORY,
+        // The official directory has no added date. Leave it empty instead of
+        // attributing the day we first saw the entry to the resource itself.
+        date: "",
+        source: "directory" as const,
+        order: filteredResources.length + index,
+      }),
+    );
+
+    const mergedResources = [...filteredResources, ...additions];
+
     // Update cache
-    cachedData = filteredResources;
+    cachedData = mergedResources;
     cacheTimestamp = Date.now();
 
-    return filteredResources;
+    return mergedResources;
   } catch (error) {
     console.error("Error fetching or parsing README:", error);
     throw error;

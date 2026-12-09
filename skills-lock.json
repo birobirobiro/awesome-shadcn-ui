@@ -1,11 +1,67 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
+    "craft": {
+      "source": "diego3g/craft",
+      "commit": "a61231f83f6c299663858a25369681643aa14a6e",
+      "sourceType": "github",
+      "skillPath": "skills/craft/SKILL.md",
+      "computedHash": "addba810aecd5f30b81f550dcfda49114582b498ff2740506c40a861372a822d"
+    },
+    "craft-critique": {
+      "source": "diego3g/craft",
+      "commit": "a61231f83f6c299663858a25369681643aa14a6e",
+      "sourceType": "github",
+      "skillPath": "skills/craft-critique/SKILL.md",
+      "computedHash": "82e534da90a670dd06d6e14dd8a36f28ecabfec4a1feaa25048fc4f40e5d1763"
+    },
+    "craft-explore": {
+      "source": "diego3g/craft",
+      "commit": "a61231f83f6c299663858a25369681643aa14a6e",
+      "sourceType": "github",
+      "skillPath": "skills/craft-explore/SKILL.md",
+      "computedHash": "f1239b39763de87e047a79414e4d45bbd3654ef581c0f04a6ff10da0b6810a2e"
+    },
+    "craft-setup": {
+      "source": "diego3g/craft",
+      "commit": "a61231f83f6c299663858a25369681643aa14a6e",
+      "sourceType": "github",
+      "skillPath": "skills/craft-setup/SKILL.md",
+      "computedHash": "132a8da99b519cc57f9c41326871805a604af11d532e1ce78fa306df237a28af"
+    },
+    "craft-states": {
+      "source": "diego3g/craft",
+      "commit": "a61231f83f6c299663858a25369681643aa14a6e",
+      "sourceType": "github",
+      "skillPath": "skills/craft-states/SKILL.md",
+      "computedHash": "adc8c602c977959e3b7e374dca50644270a26aac33c900e4850a4664e420aeb7"
+    },
+    "craft-sync": {
+      "source": "diego3g/craft",
+      "commit": "a61231f83f6c299663858a25369681643aa14a6e",
+      "sourceType": "github",
+      "skillPath": "skills/craft-sync/SKILL.md",
+      "computedHash": "7825785ff9907a8fe79c0c15134f10a73657fc48da519275edcfa04c2c9d53ec"
+    },
+    "craft-system": {
+      "source": "diego3g/craft",
+      "commit": "a61231f83f6c299663858a25369681643aa14a6e",
+      "sourceType": "github",
+      "skillPath": "skills/craft-system/SKILL.md",
+      "computedHash": "4d7aca90552891c39a5ea600bdb2b9eae1807f87f5bc0333cebece379cb98ce6"
+    },
     "resend": {
       "source": "resend/resend-skills",
       "sourceType": "github",
       "skillPath": "skills/resend/SKILL.md",
-      "computedHash": "e12ac96a3c05509aabf1b03f40a3112e710e1bda060161b6495f851b7ac18f34"
+      "computedHash": "326a621e5c4c915accd4b031ca910eb2dbf632d48d5f1e9690dcb985919b9bdb"
+    },
+    "using-craft": {
+      "source": "diego3g/craft",
+      "commit": "a61231f83f6c299663858a25369681643aa14a6e",
+      "sourceType": "github",
+      "skillPath": "skills/using-craft/SKILL.md",
+      "computedHash": "d7814b33b62dcdd52a3416deb6b8c584a3e29afc0dbc51c1986ba5480695044e"
     }
   }
 }

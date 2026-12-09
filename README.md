@@ -30,16 +30,21 @@
 <h3 align="center">Sponsors</h3>
 
 <p align="center">
-  <a href="https://shadcnstudio.com/?utm_source=awesome-shadcn-ui&utm_medium=readme&utm_campaign=github" target="_blank">
-    <img src="public/sponsors/shadcnstudio.svg" alt="shadcnstudio.com" width="150">
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://shadcnuikit.com/?utm_source=awesome-shadcn-ui&utm_medium=readme&utm_campaign=github" target="_blank">
-    <img src="public/sponsors/shadcnuikit.svg" alt="shadcnuikit.com" width="150">
-  </a>
+  <a href="https://shadcnstudio.com/?utm_source=awesome-shadcn-ui&utm_medium=readme&utm_campaign=github" target="_blank"><img src="public/sponsors/readme/shadcnstudio.svg" alt="shadcnstudio.com" width="160" height="80"></a>
+  &nbsp;
+  <a href="https://shadcnuikit.com/?utm_source=awesome-shadcn-ui&utm_medium=readme&utm_campaign=github" target="_blank"><img src="public/sponsors/readme/shadcnuikit.svg" alt="shadcnuikit.com" width="160" height="80"></a>
+  &nbsp;
+  <a href="https://links.codedthemes.com/cEYIF" target="_blank"><img src="public/sponsors/readme/uiable.svg" alt="UIAble" width="160" height="80"></a>
+  &nbsp;
+  <a href="https://kerry.studio/" target="_blank"><img src="public/sponsors/readme/kerry.svg" alt="Kerry Studio" width="160" height="80"></a>
+  &nbsp;
+  <a href="https://www.turbostarter.dev/?utm_source=awesome-shadcn-ui&utm_medium=readme&utm_campaign=turbostarter" target="_blank"><img src="public/sponsors/readme/turbostarter.svg" alt="TurboStarter" width="160" height="80"></a>
+  &nbsp;
+  <a href="https://palmglow.dev/?utm_source=awesome-shadcn-ui&utm_medium=readme&utm_campaign=palmglow" target="_blank"><img src="public/sponsors/readme/palmglow.svg" alt="Palmglow" width="160" height="80"></a>
 </p>
 
 ## Libs and Components
+| ergonui | Editable React components with typed, composable APIs, interactive playgrounds, and advanced data controls. Built on shadcn/ui component source and community work. | [Link](https://github.com/ganonym741/ergon-shadcn-ui) |
 
 | Name | Description | Link | Date |
 | ------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ---------- |
@@ -47,6 +52,7 @@
 | aceternity-ui | Copy paste the most trending react components without having to worry about styling and animations. | [Link](https://ui.aceternity.com/) | 2024-12-27T12:56:05.000Z |
 | adapttable | Data table for shadcn/ui in one import — URL-synced state, declarative filters with chips, column management and virtualization. Unstyled core pre-wired with the shadcn class preset. | [Link](https://github.com/orwa-mahmoud/adapttable) | 2026-07-11 |
 | agentcn | Production-ready agents, made simple. Ready to use, customizable AI agent recipes. Built on Eve and Flue. | [Link](https://agentcn.vercel.app) | 2026-06-21T12:00:00.000Z |
+| agentdeck-ui | Free React base components for data-dense apps, installable from a shadcn registry, with light and dark tokens and a Tailwind preset. | [Link](https://github.com/ravijoon/agentdeck-ui) |
 | agents-ui | Agents UI is LiveKit’s open source component library built with React and shadcn for designing voice agent interfaces. Start with production-ready defaults, then customize every detail to match your brand. | [Link](https://livekit.io/ui) | 2026-03-03T17:54:22.000Z |
 | assistant-ui | React Components for AI Chat. | [Link](https://github.com/Yonom/assistant-ui) | 2024-12-27T12:56:05.000Z |
 | async-select | Async Select component built with shadcn/ui with debounce search. | [Link](https://async.rdsx.dev) | 2024-12-27T12:56:05.000Z |
@@ -130,6 +136,7 @@
 | manfromexistence-ui | Components to build beautiful designs. | [Link](https://github.com/manfromexistence/ui) | 2024-12-27T12:56:05.000Z |
 | manifest-ui | Components for ChatGPT Apps and MCP Apps. | [Link](https://ui.manifest.build) | 2025-12-25T13:29:02.000Z |
 | marmo-ui | React components for Applications combined with MCP Server | [Link](https://marmoui.com) | 2026-07-14T12:56:05.000Z |
+| medium-zoom | Image zoom for React with keyboard controls and theme-aware styling, powered by medium-zoom. | [Link](https://medium-zoom.francoischalifour.com/react) | 2026-11-18T17:37:41.082Z |
 | mindmapcn | Beautiful mind maps, works seamlessly with shadcn/ui. | [Link](https://github.com/SSShooter/mindmapcn) | 2026-01-27T22:08:25.000Z |
 | minimal-tiptap | Minimal WYSIWYG editor with shadcn/ui and tiptap. | [Link](https://github.com/Aslam97/shadcn-minimal-tiptap) | 2024-12-27T12:56:05.000Z |
 | modal-control-query | A hook to control shadcn modal components using query params | [Link](https://shadcn.davidsling.in/hooks/use-modal-control-query) | 2025-11-02T19:17:08.000Z |
@@ -149,6 +156,7 @@
 | ogimagecn | Beautiful OG images, made simple. Ready to use, customizable Open Graph image components for React. | [Link](https://github.com/shadcn-labs/ogimagecn) | 2026-06-15 |
 | origin-ui | Beautiful UI components with Tailwind CSS and Next.js. | [Link](https://originui.com/) | 2024-12-27T12:56:05.000Z |
 | otf-ui | Free MIT-licensed UI components for Next.js and Expo; paid app kits are sold separately. | [Link](https://otf-kit.dev/components) | 2026-05-14T00:00:00.000Z |
+| palmglow | GTA VI-inspired shadcn/ui library with Miami dusk themes, 81 free MIT components and a paid Pro block collection. | [Link](https://palmglow.dev/) | 2026-11-29T15:59:31.000Z |
 | password-input | shadcn/ui custom password input. | [Link](https://gist.github.com/mjbalcueva/b21f39a8787e558d4c536bf68e267398) | 2024-12-27T12:56:05.000Z |
 | payment-gateways | Integration of payment gateways with Next.js 14. | [Link](https://github.com/PremPrakashCodes/payment-gateways) | 2024-12-27T12:56:05.000Z |
 | pdfx | shadcn/ui-style PDF component library for React. Copy-paste components built on @react-pdf/renderer run pdfx add invoice and own the code. | [Link](https://github.com/akii09/pdfx) | 2026-02-28T15:25:37.000Z |
@@ -259,10 +267,13 @@
 | vyoma-ui | Beautiful Components Made on top of Shadcn/ui with Spatial Wisdom Inside. Truly Beyond UI. | [Link](https://vyomaui.design/) | 2025-07-16T12:35:38.000Z |
 | w3-kit | A comprehensive library of accessible React components for building high-quality Web3 applications and dApps | [Link](https://github.com/w3-kit/ui) | 2026-04-24T19:41:27.000Z |
 | warcraftcn | A set of components inspired by classic Warcraft III RTS UI aesthetics | [Link](https://www.warcraftcn.com/) | 2026-02-06T17:57:41.000Z |
+| yayaw-table | Shadcn Table System | [Link](https://github.com/Yayaw-SAS/Yayaw-Table) | 2026-11-18T17:36:59.027Z |
 | zepa-ui | zepa is a growing collection of curated UI components, hero sections, and motion systems for React & Next.js. Copy & paste, fully customizable, free and open source. | [Link](https://zepa.design/) | 2026-06-28 |
 | zoom-charts | Zoomable Charts with shadcn/ui. | [Link](https://github.com/shelwinsunga/zoom-chart-demo) | 2024-12-27T12:56:05.000Z |
 
 ## Registries
+| caliper-ui | Shadcn registry of React controls, charts, and product UI blocks with an MIT-licensed free collection and paid Pro screens and app templates. | [Link](https://caliperui.site/) |
+| mebius-starter | MIT shadcn registry of 10 animated chart cards and 10 forms for React 19 and Tailwind CSS v4, designed in Figma and installable by URL with no account; 170 more items need a free account. | [Link](https://github.com/mebius-designs/mebius-starter) |
 
 | Name | Description | Link | Date |
 | ------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------ | ---------- |
@@ -273,6 +284,7 @@
 | 7ovr | Registry of shadcn/ui blocks and complete page templates built on Base UI and installable with the shadcn CLI; hundreds of the 580+ blocks are free, while the rest require a paid Pro license. | [Link](https://7ovr.com/?utm_source=awesome-shadcn-ui&utm_medium=referral&utm_campaign=directory) | 2026-07-04T01:23:53.331Z |
 | 8bit-cnlibs | Retro pixel-style take on the shadcn/ui components with notched pixel corners and borders, built on Base UI and installable from its own shadcn registry along with 40+ themes. | [Link](https://8bit.cnlibs.com/) | 2026-09-19T06:36:11.823Z |
 | 8bitcn-com | A set of retro-designed, accessible components and a code distribution platform. Open Source. Open Code. | [Link](https://www.8bitcn.com/) | 2025-04-14T16:25:49.000Z |
+| affectui | shadcn registry of React components for AI products – tool calls, thinking states, approvals, agent views and chat – with 40 free MIT items and a paid Pro license for the rest. | [Link](https://www.affectui.com) |
 | approvals-ui | Approval workflow components for React Flow: quorum gates, amount thresholds, a policy lint (segregation of duties, single approver on high value), and plain-language editing behind a human review gate. Distributed as a shadcn registry. | [Link](https://approvals-ui.vercel.app) | 2026-07-08 |
 | arc-ui | Registry of React components and blocks with motion built in, installed with the shadcn CLI from the @uiarc namespace; a free MIT-licensed set is open source and the rest of the catalog needs a paid Arc Pro license. | [Link](https://uiarc.dev) | 2026-10-16T11:27:18.323Z |
 | ascii-cnlibs | The shadcn/ui components redrawn as monospace text, with frames made of ASCII characters on a single grid, built on Base UI and installable from its own shadcn registry. | [Link](https://ascii.cnlibs.com/) | 2026-09-19T06:36:55.297Z |
@@ -282,31 +294,49 @@
 | beste-ui | shadcn/ui registry of blocks, pieces and components installable with the shadcn CLI or over MCP; pieces, components and some blocks are free under MIT, while most blocks and full pages require a paid Pro license. | [Link](https://ui.beste.co/) | 2026-09-19T06:24:41.426Z |
 | better-design | A shadcn registry of complete design systems, each installable with its own tokens and 200+ components, plus an MCP server that helps coding agents pick and install one; free, with a paid Pro plan for private brand guidelines. | [Link](https://better-design.com) | 2026-09-19T06:30:49.625Z |
 | blode-ui | An open-source registry of accessible React components built on Base UI and Tailwind CSS v4, installable with the shadcn CLI. | [Link](https://blode.co/ui) | 2026-09-19T06:29:29.076Z |
+| brio-ui | Everyday React components with the edge cases handled, installed from its own shadcn registry, one file each; 10 are free under MIT and the rest need a paid Pro licence. | [Link](https://brioui.com/) | 2026-11-18T17:36:03.945Z |
 | chanhdai-components | A collection of reusable components. Trusted registry for shadcn/ui. | [Link](https://chanhdai.com/components) | 2026-03-01T13:34:15.000Z |
+| cloudcn | MIT shadcn registry of seven React cloud components: four share one raymarched 3D cloud volume, one renders a full volumetric sky, and two are shader-based cirrus and fog, all installed with the shadcn CLI. | [Link](https://cloudcn.pages.dev) |
+| contrib-graphs | MIT shadcn registry of contribution graph heatmaps for GitHub, GitLab or any dated activity, in eleven designs such as classic, isometric, terminal and radial, with keyboard and screen reader support. | [Link](https://ingfranciscastillo.github.io/contrib-graphs/) |
 | creance | React components for supervising AI agents, such as approval prompts, tool-call timelines, diff review and a kill switch, installed as editable source from their own shadcn registry. | [Link](https://creance.pages.dev) | 2026-10-16T11:26:26.718Z |
 | dashboardblocks | Open-source dashboard blocks for shadcn/ui, including KPIs, charts, tables and full dashboards installed with the shadcn CLI for Radix UI, Base UI and React Aria. | [Link](https://github.com/LGLabGreg/dashboardblocks) | 2026-10-16T11:26:47.313Z |
+| dashral | MIT-licensed shadcn registry (`@dashral`) of 100+ accessible React components for admin dashboards, with charts in plain SVG, pickers, a data table and a sidebar, plus Motion editions and 30+ free blocks; a paid Pro edition adds full dashboards and templates. | [Link](https://dashral.com) | 2026-11-18T17:38:03.365Z |
 | data-table-filters | Data table blocks for shadcn/ui with faceted filters, sorting, infinite scroll and a row detail sheet, installed as editable source with the shadcn CLI. | [Link](https://github.com/openstatusHQ/data-table-filters) | 2026-09-19T06:39:38.747Z |
 | diarmuradi | shadcn/ui registry of UI blocks and templates with a free block collection and paid Core and Complete plans. | [Link](https://www.diarmuradi.com/) | 2026-10-16T11:29:15.310Z |
 | dominik-ui | Opinionated components and tools for building modern websites and AI interfaces. | [Link](https://dominikkoch.dev/ui) | 2026-06-21T12:00:00.000Z |
+| drift-ui | MIT-licensed shadcn registry of 48 React components that shadcn/ui does not ship, such as tags input, tree view, stepper, filter builder and recurrence editor, each with a Radix and a Base UI build. | [Link](https://drift-ui.dev) | 2026-11-18T17:37:21.072Z |
 | efferd | ready-to-use shadcn blocks that just work — modern, responsive, and built for speed. | [Link](http://efferd.com/) | 2026-03-05T23:46:18.000Z |
 | evex | Open-source shadcn registry of AI agents for Vercel's Eve framework, installable into an Eve app with the shadcn CLI. | [Link](https://evex.sh) | 2026-09-19T06:26:43.475Z |
 | facade-ui | Open-source registry of accessible sections and page templates for marketing websites — heroes, pricing tables, FAQs, footers and complete landing pages — built on Base UI and Tailwind CSS v4 and installed with the shadcn CLI. | [Link](https://facadeui.dev) | 2026-10-16T11:30:42.531Z |
+| prequelui | MIT-licensed shadcn registry of 23 animated dashboard blocks with an MCP server; complete premium dashboards are a separate paid product. | [Link](https://prequelui.terravidhal.me) |
 | glassy-ui | Open-source glass components for React and React Native, installed with shadcn; Pro is a separate paid offering. | [Link](https://glassyui.com) | 2026-10-23T22:39:52.345Z |
+| goodui | Free MIT registry of 132 animated components and 39 app blocks (scheduling, dashboards, AI chat), installable with `npx shadcn add`; an optional paid Pro tier adds more blocks and kits. | [Link](https://goodui.dev) | 2026-11-18T17:38:46.816Z |
 | hextaui | React components, hooks and AI blocks for shadcn/ui on Base UI, installed from its own registry; the components are free and MIT licensed, with paid Pro blocks. | [Link](https://hextaui.com) | 2025-05-14T18:28:21.000Z |
 | interlace-ui | Design-system registry for the Interlace docs sites: theme baseline, layout and accessibility primitives, and MDX components. Installable with the shadcn CLI. | [Link](https://ds.interlace.tools) | 2026-08-11T14:21:17.397Z |
 | jalco-ui | Polished, composable React components distributed via a shadcn-compatible registry. Install with one command or copy the source directly. | [Link](https://ui.justinlevine.me) | 2026-04-10T13:56:52.000Z |
 | keyline-icons | MIT-licensed icon set drawn on one 24×24 grid in stroke, two-tone, duotone and fill styles with rounded or sharp corners, installable icon by icon with the shadcn CLI. | [Link](https://keylineicons.com/) | 2026-09-19T06:30:09.746Z |
+| keyline-ui | MIT-licensed shadcn registry of 66 React components for dense, work-heavy screens such as toolbars, data tables, menus, inspectors and app shells, built on Base UI and installed beside stock shadcn under components/keyline. | [Link](https://keyline-ui.dev/) | 2026-11-18T17:38:46.816Z |
+| klar | MIT-licensed shadcn registry (`@klar`) of 110 React charts drawn in plain SVG with no chart library, in light and dark, including candlestick, order book, yield curve, Kaplan–Meier, Sankey and flame graph, plus 12 example dashboards. | [Link](https://klar.run) |
+| knowns-ui | Shadcn registry of React components and blocks for AI products, such as agent views, tool-call and approval states, chat and app screens, with 200+ free items installable with the shadcn CLI or MCP and a paid Pro tier of extra screens. | [Link](https://knowns-ui.com/) |
 | liquikit | MIT-licensed shadcn registry of 32 liquid glass React components built on Base UI, with physically based refraction that works in Chrome, Safari and Firefox. | [Link](https://liquikit.dev/) | 2026-10-16T11:26:26.718Z |
+| plopui | Open-source shadcn registry of hand-drawn React components and ready-made blocks (sign-up card, settings panel, empty state), built on accessible native elements to WCAG AA and installing the MIT-licensed @plop-ui/react npm package. | [Link](https://plopui.com) |
+| qrdx | shadcn registry of QR code components: a styled QR code with download buttons, a card, a share dialog, a generator, a scanner, and Wi-Fi and vCard codes. | [Link](https://qrdx.dev/docs/developers/shadcn) |
 | localmode | Local-first AI UI registry with 107 copy-owned primitives and 36 composed blocks (chat, RAG, Whisper transcription, CLIP image search) that run entirely in the browser, no servers or API keys. Installable via the shadcn CLI. | [Link](https://localmode.ai) | 2026-07-16T01:32:42.992Z |
 | logoforge | Open-source shadcn registry of 900+ brand logos as typed React components with automatic dark mode and mono variants, plus a logo cloud builder and African brands, installable with the shadcn CLI. | [Link](https://logoforge.terravidhal.me) | 2026-10-16T11:31:04.236Z |
+| minidev-ui | Free, MIT-licensed shadcn registry of 548 React and Tailwind CSS v4 components, blocks and templates for product screens such as data tables, billing, settings, dashboards and AI chat, built on Base UI. | [Link](https://ui.minidev.pro) | 2026-11-18T17:36:41.187Z |
 | mischief-ui | A playful, high-utility shadcn registry: PDF, DOCX and JSON viewers, redaction and bounding boxes, agent chat with tool calls, data tables, command palettes, OTP inputs, and shader fields. | [Link](https://ui.tinkererslabs.com) | 2026-09-19T06:32:11.927Z |
 | more-shadcn | A collection of high-quality, copy-paste components for Svelte 5, built on top of shadcn-svelte. | [Link](https://more-shadcn.noair.fun/) | 2026-01-23T21:14:57.000Z |
+| mpkcn | Terminal-style React components (boot screen, command palette, terminal window, file explorer, tmux bar) installable from a shadcn registry or with their own CLI. | [Link](https://blhasn-sehli.github.io/mpkcn/) | 2026-11-18T17:38:46.816Z |
 | nasaq | Open-source shadcn registry of React components, themes and page templates with Arabic and right-to-left layout built in, plus an MCP server. | [Link](https://nasaqui.com) | 2026-10-16T11:26:26.718Z |
 | neobrutalism-vue | A vue-based registry of neobrutalism-styled Tailwind components. | [Link](https://github.com/michaelsieminski/neobrutalism-vue) | 2025-12-04T15:20:34.000Z |
+| notchset | React components and app blocks installable with the shadcn CLI, with a free MIT-licensed set and a separate paid Pro catalog for agent workflows. | [Link](https://notchset.dev/) |
 | ns-ui | Open-source registry of React components, each built around a single interaction, from heroes and animated backgrounds to charts, loaders and form controls, installable by URL with the shadcn CLI. | [Link](https://design.helpmarq.com) | 2026-09-19T06:31:31.355Z |
+| shadcn-table | MIT-licensed React data table for shadcn/ui built on TanStack Table, a port of material-react-table with sorting, filtering, grouping, pinning, row selection and virtualization, installed as editable source from its own registry for Radix UI and Base UI. | [Link](https://www.shadcn-table.com) |
 | paceui | shadcn registry of React blocks, motion components, and templates for Next.js and TanStack Start, with free blocks and components and paid Basic and Pro licenses for the full catalog. | [Link](https://paceui.com/) | 2026-09-19T06:27:28.422Z |
+| panelo-ui | MIT-licensed shadcn registry of charts, login and profile pages and an agent kit built on Vercel's UI SDK, so AI agents can operate the dashboards they render, with a paid Pro tier of full dashboard pages and calendars. | [Link](https://www.paneloui.com) |
 | pastaui | MIT-licensed shadcn registry of 50+ React components for AI and agent interfaces, from prompt inputs and model pickers to file diffs and approval cards, with a paid Pro tier of full-page blocks. | [Link](https://pastaui.com) | 2026-10-16T11:29:15.310Z |
 | payload-components | MIT registry and CLI for installing wired Payload CMS blocks into Payload v3 and Next.js projects. | [Link](https://www.payload-components.xyz) | 2026-06-19T13:17:34.000Z |
+| prestige-ui | shadcn registry of animated React components and full-page blocks built with Tailwind CSS and Motion, with free components and a paid Pro tier for the blocks and templates. | [Link](https://prestigeui.com) | 2026-11-18T17:36:24.110Z |
 | reui | Free components stay free forever. Compare plans to unlock every block, icon, and template with a single license. | [Link](https://reui.io/) |
 | shadcn-io | Advanced Shadcn/UI components. | [Link](https://shadcn.io) | 2025-09-06T21:28:00.000Z |
 | shadcn-rjsf-form-builder | A shadcn/ui registry for react-jsonschema-form with a themed JSON Schema form renderer and a drag-and-drop visual form builder with live preview. | [Link](https://shadcn-rjsf-form-builder.noowah.dev/) | 2026-09-19T06:23:20.915Z |
@@ -320,9 +350,12 @@
 | soldevelo | MIT-licensed shadcn registry of components, blocks and page templates from the open-source projects SolDevelo builds, starting with OpenLMIS, built on Base UI. | [Link](https://registry.soldevelo.com) | 2026-10-16T11:31:04.236Z |
 | suiss-ui | MIT-licensed shadcn registry of components, patterns, interactions, charts and blocks for React on Base UI, Radix or React Aria, React Native, SwiftUI and Jetpack Compose, in nine styles. | [Link](https://suiss.app/ui) | 2026-10-23T22:39:15.997Z |
 | sureui | MIT-licensed shadcn registry of confirmation components built on Base UI, covering undo, hold to confirm, type to confirm, confirm dialogs and AI tool-call approval, installed as editable source with the shadcn CLI. | [Link](https://sureui.com) | 2026-10-16T11:27:18.323Z |
+| tealmac-ui | MIT-licensed shadcn registry of 554 free React components, hooks, charts and example blocks with 2,040 themes and a hosted MCP server for AI coding agents, installed with the shadcn CLI; a paid Pro plan adds more blocks, templates and starter apps. | [Link](https://ui.tealmac.com) |
 | tailark | Shadcn blocks for building modern marketing websites | [Link](https://tailark.com) | 2026-02-06T17:56:55.000Z |
+| tree-ui | MIT-licensed shadcn registry that adds an accessible, zero-dependency tree view with windowing for 10k+ rows, label filtering and async children. | [Link](https://github.com/Alan-donk/tree-ui) | 2026-11-18T17:38:03.365Z |
 | uai | MIT-licensed shadcn registry of 108 compound React components and page blocks with built-in motion and micro-interactions, including AI agent UI (prompt composer, thinking, approvals) and Brazilian commerce (Pix, CEP, installments). | [Link](https://uaiblocks.dev) | 2026-10-23T22:39:52.345Z |
 | ui-nference-sh | a shadcn registry of react ui components for building ai-powered applications, chatbots, and ai agent interfaces. | [Link](https://ui.inference.sh/) | 2026-02-13T17:47:21.000Z |
+| uiset | MIT-licensed shadcn registry of components, kits, templates and themes built on Vercel's UI SDK, including a data grid, chat, rich text, charts, a scheduler and five skins. | [Link](https://uiset.dev) |
 | undraw-cn | Beautiful, customizable React components for unDraw illustrations. | [Link](https://undraw-cn.vaatun.com) | 2025-12-04T15:15:06.000Z |
 | upfork | shadcn registry of animated React and Tailwind CSS components and landing pages (WebGL heroes, 3D carousels, bento grids) with live previews and an MCP server; a few are free under MIT, most of the catalog needs a paid Pro plan. | [Link](https://upfork.dev) | 2026-10-16T11:31:04.236Z |
 | uploadcn | MIT-licensed shadcn registry of file upload components and 58 blocks, with resumable S3, R2 and Cloudinary uploads, installable in every shadcn style. | [Link](https://uploadcn.dev) | 2026-10-13T13:24:36.938Z |
@@ -332,6 +365,7 @@
 | watermelon-ui | MIT-licensed shadcn registry (@watermelon) with 516 component variants, 131 animated components, 189 blocks and 12 dashboards, plus a free keyless MCP server for AI agents. | [Link](https://ui.watermelon.sh) | 2026-10-23T22:40:20.057Z |
 | wds-registry | A collection of components that you can use to build your own component library. | [Link](https://wds-shadcn-registry.netlify.app) | 2025-09-06T21:28:00.000Z |
 | we-inc-components | Free shadcn registry of 667 React and Tailwind CSS components and page sections in 35 categories, each with a live preview, the React code and a plain HTML version, installable with `npx shadcn@latest add`. | [Link](https://we.inc/components) | 2026-10-23T22:39:00.412Z |
+| weatheo-ui | Weather components (current-conditions card, hourly strip, daily list) in server and client versions, installable from its own shadcn registry. | [Link](https://github.com/weatheo-com/weatheo-ui) | 2026-11-18T17:38:25.233Z |
 | wensity | Free, MIT-licensed React UI primitives, components, and motion for Next.js and Tailwind CSS v4, themeable from one design token contract; a paid Pro catalog is also available. | [Link](https://ui.wensity.com) | 2026-09-19T06:32:52.017Z |
 | wick-charts | MIT-licensed shadcn registry of realtime canvas charts for React and shadcn-vue that stay smooth while data streams in and take their colors from your theme tokens. | [Link](https://wick-charts.eeff.io/integrations/shadcn/) | 2026-10-23T22:39:35.545Z |
 
@@ -355,6 +389,7 @@
 | Name | Description | Link | Date |
 | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ---------- |
 | 10000-themes-for-shadcn-ui | 10000+ Themes for shadcn/ui. | [Link](https://ui.jln.dev/) | 2024-12-27T12:56:05.000Z |
+| codex-design-shadcn-theme-generator | Free in-browser generator that builds a complete light and dark shadcn/ui theme from one brand color, radius and font, previews it on shadcn components, and exports globals.css or shadcn registry JSON. | [Link](https://codexdesign.io/tools/shadcn-theme-generator) | 2026-11-18T17:38:03.365Z |
 | dialectcn | A living catalog of shadcn presets — brand-inspired, community-submitted, and occasionally random. Pick one, copy the code, ship the UI. | [Link](https://dialectcn.xyz/) | 2026-04-24T20:07:56.000Z |
 | dizzy | Bootstrap a new Next or Vite project with shadcn/ui. Customize font, icons, colors, spacing, radii, and shadows. | [Link](https://dizzy.systems) | 2024-12-27T12:56:05.000Z |
 | ewgenius-ui | Create custom themes for shadcn/ui effortlessly using vibrant palettes from Radix Colors. | [Link](https://ui.ewgenius.me/shadcn-radix-colors) | 2024-12-27T12:56:05.000Z |
@@ -363,6 +398,7 @@
 | matsu-theme | Ghibli Studio inspired theme for shadcn/ui made by Matt Wierzbicki | [Link](https://matsu-theme.vercel.app/) | 2025-04-23T20:08:21.000Z |
 | navnote-rangeen | Tool that helps you to create a colour palette for your website. | [Link](https://github.com/navnote/rangeen) | 2024-12-27T12:56:05.000Z |
 | night-glass | Dark glassmorphism theme for shadcn/ui: near-black surfaces, one accent color, liquid-glass panels and buttons, with matching Tailwind v3/v4 presets. | [Link](https://github.com/lbrdev/night-glass) | 2026-10-23T22:39:35.545Z |
+| oklch-studio | Reference of all 26 shadcn/ui themes as OKLCH CSS variables with hex values, light and dark swatches, and a WCAG contrast audit of each theme's text and background pairs; free, no sign-up. | [Link](https://colorise.online/en/shadcn) | 2026-11-18T17:36:41.187Z |
 | sebas-dv-shadcn-theme-editor | In-app overlay that edits shadcn (Tailwind v4 / OKLCH) theme tokens live and writes changes straight back to your globals.css via PostCSS, with OKLCH sliders and live WCAG contrast checks. | [Link](https://github.com/Sebas-DV/shadcn-theme-editor) | 2026-09-19T06:39:00.924Z |
 | shadcn-theme-editor | Shadcn Theme Editor is a user-friendly component designed to simplify the process of managing and customizing theme colors in Shadcn-based projects. | [Link](https://github.com/programming-with-ia/shadcn-theme-editor/) | 2024-12-27T12:56:05.000Z |
 | shadcn-ui-customizer | POC - shadcn/ui themes with color pickers. | [Link](https://github.com/Railly/shadcn-ui-customizer) | 2024-12-27T12:56:05.000Z |
@@ -384,6 +420,7 @@
 | animated-header | Vercel-like animated header. | [Link](https://github.com/mehrdadrafiee/animated-header) | 2025-10-25T16:09:52.000Z |
 | animated-tabs | Vercel-like animated tabs. | [Link](https://github.com/mehrdadrafiee/animated-tabs) | 2025-04-06T14:14:05.000Z |
 | atelier-ui | A React Three Fiber and Motion component system for React and Next.js. WebGL galleries, interactive cursors, smooth scroll effects and page transitions, built on one shared canvas and one scroll loop. | [Link](https://github.com/whatisjery/atelier-ui) | 2026-08-11T14:27:05.834Z |
+| bencho | Interactive React components and micro-interactions you can tune live, installable from its own shadcn registry; 48 are free and MIT licensed, the rest need a paid Pro plan. | [Link](https://bencho.dev) | 2026-11-29T17:28:05.484Z |
 | beui | Copy-paste animated components built on Framer Motion and Tailwind. Free and open source. | [Link](https://beui.dev/) | 2026-08-11T14:27:05.834Z |
 | bundui | A collection of reusable animated components built with Tailwind CSS and Framer Motion. | [Link](https://bundui.io) | 2024-12-27T12:56:05.000Z |
 | chewypixel | Free animated components for shadcn/ui, built with Motion and installable with the shadcn CLI. | [Link](https://chewypixel.io/components) | 2026-10-23T23:15:52.460Z |
@@ -394,10 +431,13 @@
 | eldora-ui | free and open-source animated components built with React, Typescript, Tailwind CSS, and Framer Motion. | [Link](https://eldoraui.site/) | 2025-10-25T16:07:53.000Z |
 | fluid-functionalism | Refined shadcn/ui-compatible components with spring physics, proximity hover, and font weight transitions. Every animation serves a functional purpose. | [Link](https://fluid-functionalism.vercel.app) | 2026-04-24T19:38:06.000Z |
 | forgeui | Animation-first shadcn/ui registry with free motion components and WebGL backgrounds, plus a paid Pro tier that unlocks blocks, templates, and the rest of the catalog. | [Link](https://github.com/AmanShakya0018/forgeui) | 2026-09-19T06:34:50.502Z |
+| gradients-sh | Animated mesh, aurora and grain gradient backgrounds for React that pause when scrolled off screen, installable with the shadcn CLI; free MIT components plus a paid Pro collection. | [Link](https://gradients.sh) | 2026-11-18T17:36:59.027Z |
 | heroicons-animated | An open-source collection of 316 beautifully animated heroicons for your projects. | [Link](https://heroicons-animated.vercel.app/) | 2026-01-23T21:15:24.000Z |
 | hugeicons-animated | Open-source shadcn registry of hand-animated Hugeicons for React, built with Motion and installed icon by icon as editable source with the shadcn CLI. | [Link](https://hugeicons-animated.com) | 2026-09-29T14:52:15.077Z |
 | illos | Animated SVG illustrations in Shader, HUD and Isometric styles that install with the shadcn CLI; spot illustrations are free and Illos Pro adds the full set plus agent skills. | [Link](https://illos.dev/) | 2026-10-23T22:39:15.997Z |
+| keyframery | MIT-licensed shadcn registry of animated React components built on Vercel's UI SDK, with spring motion in plain CSS, four switchable motion styles, theme presets and free landing page and admin dashboard templates. | [Link](https://keyframery.com) | 2026-11-29T17:27:32.453Z |
 | loading-ui | Curated, copy-friendly spinners, loaders, and loading-state animations for the web—free and open source. | [Link](https://loading-ui.com/) | 2026-04-25T12:00:00.000Z |
+| mekai-ui | Animated React components installed from their own shadcn registry: 53 free under MIT plus a paid Pro set, with text effects, WebGL backgrounds, app UI and game UI like XP bars and health bars. | [Link](https://github.com/mekai-ui/mekai-ui) | 2026-11-18T17:37:41.082Z |
 | microkit | Copy-paste microinteractions — animated buttons, hover effects, tabs and inputs — each with a live preview and copy-ready source in both Tailwind and plain CSS, installable with the shadcn CLI. | [Link](https://microkit.co) | 2026-09-19T06:40:24.048Z |
 | mixcnui | Collection of animated components for Nextjs. | [Link](https://github.com/taqui-786/mixcnui) | 2024-12-27T12:56:05.000Z |
 | mizzle | Animated React components installed as source with the shadcn CLI, with a free core set and a one-time license for the remaining catalog. | [Link](https://mizzle.saddy.me) | 2026-10-23T23:13:43.570Z |
@@ -407,14 +447,20 @@
 | movin-design | Free animated UI components (toggles, buttons, loaders, inputs and more) installable from the @movin shadcn registry, each also available as plain HTML/CSS with no dependencies, under MIT-0. | [Link](https://movin.design/components/) | 2026-10-23T22:39:52.345Z |
 | number-flow | React component for number transitions and formatting. | [Link](https://number-flow.barvian.me/) | 2024-12-27T12:56:05.000Z |
 | nxui | Animated Vue 3 components for shadcn-vue projects: 360+ components, including text animations, WebGL backgrounds, dashboard charts and shader effects, installable from its own registry with the shadcn-vue CLI. | [Link](https://nxui.geoql.in/docs) | 2026-10-23T22:39:00.412Z |
+| oreo-doodle-icons | 200+ free, MIT-licensed hand-drawn React icons that draw themselves in and keep wiggling, installed icon by icon as source with the shadcn CLI; a paid Pro set adds more. | [Link](https://doodle.oreoui.com) | 2026-11-29T17:28:05.484Z |
 | planes | Registry of animated React components built with Motion and Tailwind, with a small free set of controls, text effects and physics interactions and a paid Pro license for most of the catalog. | [Link](https://useplanes.com) | 2026-09-19T06:42:29.539Z |
 | pqoqubbw | Open-source animated icons collection. | [Link](https://icons.pqoqubbw.dev/) | 2024-12-27T12:56:05.000Z |
 | qodesign-free | Free, MIT-licensed animated React components and two dashboards, installable with the shadcn CLI and also shipped as single HTML files; a paid catalog lives at qodesign.dev. | [Link](https://github.com/teodoravadani/qodesign-free) | 2026-10-23T22:39:35.545Z |
+| react-bits | Free animated React components, text effects and backgrounds installed as editable source through the shadcn CLI, with CSS or Tailwind CSS variants and a separate paid Pro library. | [Link](https://reactbits.dev/) | 2026-11-18T17:38:25.233Z |
+| react-motionkit | Animated components, page sections and Next.js templates for shadcn/ui, installed with the shadcn CLI. Free tier plus paid plans. | [Link](https://reactmotionkit.com/) | 2026-11-29T17:28:05.484Z |
 | reactframe | Animated React components, blocks and page sections built with Tailwind CSS and Motion, installable with the shadcn CLI; 150+ free MIT-licensed items plus a paid premium tier. | [Link](https://reactframe.com/) | 2026-10-23T23:12:17.257Z |
+| scrollfx | Scroll-drawn sections for React and Tailwind, installed with the shadcn CLI: a hero, chart, features, steps, changelog and pricing, each with a pen-plotter drawing (flow field, contour map, harmonograph) that draws itself as the reader scrolls. | [Link](https://scrollfx-ui.vercel.app) | 2026-11-18T17:38:46.816Z |
 | shadcn-animated | Collection of animated shadcn/ui components with live examples and installation documentation. | [Link](https://github.com/sopo/shadcn-animated) | 2026-10-16T11:30:42.531Z |
 | slidytabs | A tool that adds a sliding indicator animation to shadcn `<Tabs />` without changing how you use or customize the component | [Link](https://slidytabs.dev) | 2026-01-23T21:13:51.000Z |
 | smooth-ui | Highly customizable, production-ready UI blocks for building beautiful websites and apps that look and feel the way you mean it. | [Link](https://smoothui.dev/) | 2025-10-15T03:04:19.000Z |
 | sora-ui | Motion-first React component registry on the shadcn model. Install @soralabs/* primitives via the CLI, own the code in your repo. Includes scroll reveals, text effects, magnetic UI, and more, powered by Motion and GSAP with reduced-motion support built in. | [Link](https://ui.soralabs.studio/) | 2026-08-11T14:27:05.834Z |
+| tentui | Free, source-available registry of interactive React components and landing-page blocks for shadcn/ui, with motion, sound and haptic details, installable with the shadcn CLI. | [Link](https://tentui.com/) | 2026-11-18T17:41:47.485Z |
+| svg-scroll-draw | MIT shadcn registry of scroll-driven blocks (SVG signature drawing, reveal cards, counters, pinned tours, text reveal, video scrub) on the native CSS scroll timeline, installable with the shadcn, shadcn-vue and shadcn-svelte CLIs. | [Link](https://svg-scroll-draw.vercel.app/blocks) | 2026-11-18T17:38:25.233Z |
 | tailwindcss-motion | A new simple syntax animation library. Batteries included. Infinitely configurable. | [Link](https://rombo.co/tailwind/) | 2024-12-27T12:56:05.000Z |
 | ui-beats | Animated React components installable from its own registry with the shadcn CLI, each with a props table, interactive playground and reduced-motion support. | [Link](https://uibeats.com) | 2024-12-27T12:56:05.000Z |
 | uselayouts | Free premium animated React components and micro-interactions built with Framer Motion and Tailwind CSS. Modern, ready-to-use motion components for high-converting websites. | [Link](https://uselayouts.com) | 2026-01-23T21:16:05.000Z |
@@ -427,7 +473,6 @@
 | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- | ---------- |
 | 5devs | A website to get fake Brazilian data for testing purposes. | [Link](https://www.5devs.com.br/) | 2024-12-27T12:56:05.000Z |
 | bento-hub | BentoHub is an application where you can create a bento grid for your GitHub profile readme. | [Link](https://github.com/amittam104/BentoHub) | 2024-12-27T12:56:05.000Z |
-| blockdex | Item-level search across public shadcn/ui registries that shows each component's install command, dependencies, and whether it is free, paid, or no longer available. | [Link](https://blockdex.thecompound.tech) | 2026-09-19T06:37:39.430Z |
 | cheatsheet | A comprehensive, interactive reference for shadcn/ui components with live previews, code examples, and instant copy functionality. | [Link](https://shadcnstore.com/docs/cheatsheet) | 2025-09-23T23:27:50.000Z |
 | compify | Open-source CLI that packages selected React Storybook stories into reviewable shadcn registry items, with a public component registry and a hosted editor that offers paid credit-based plans. | [Link](https://compify.app) | 2026-09-19T06:25:19.361Z |
 | create-next-shadcn-kit | CLI to scaffold a production-ready Next.js app with shadcn/ui, Tailwind CSS, optional state management (Redux Toolkit/Zustand), and preconfigured tooling like Husky. | [Link](https://github.com/NikunjSonigara/create-next-shadcn-kit) | 2026-04-24T19:36:10.000Z |
@@ -440,7 +485,9 @@
 | img2m3 | A developer tool that automates the process of creating cohesive, accessible design systems. It bridges the gap between Google's Material Design 3 algorithms and the modern Tailwind CSS v4 ecosystem. | [Link](https://img2m3.vercel.app/studio) | 2026-01-23T21:22:42.000Z |
 | imgsrc | Generate beautiful Open Graph images with zero effort. | [Link](https://imgsrc.io/) | 2024-12-27T12:56:05.000Z |
 | invoify | An invoice generator app built using Next.js, TypeScript, and shadcn/ui. | [Link](https://github.com/aliabb01/invoify) | 2024-12-27T12:56:05.000Z |
+| kerry studio | A modern SQL database manager built to help developers work faster, stay organized, and get more done | [Link](https://kerry.studio/) | 2026-11-18T17:03:35.735Z |
 | keygen | KeyGen is a client-side utility suite that generates secure passwords, API keys, and framework-specific secrets (like Django or Laravel keys) directly in your browser. Because it uses native Web Crypto APIs without server-side processing, it is a secure way to create sensitive credentials for development and infrastructure configuration without exposing them to the network. | [Link](https://keygen-omega.vercel.app/) | 2026-06-16 |
+| kliv | AI web app builder that turns a chat description into a hosted React app, with the full shadcn/ui component set in the generated project as editable files; free plan plus paid plans. | [Link](https://kliv.dev) | 2026-11-29T17:27:32.453Z |
 | memi | Agent design CI for shadcn/ui and Tailwind: focused Agent Skills, UI audits, token extraction, component scaffolds, accessibility checks, and file-anchored quality gates. | [Link](https://github.com/sarveshsea/memi) | 2026-07-15 |
 | onsystem | Keeps coding agents on a shadcn/ui project's design system with zero config: an MCP server with its components, cva variants, tokens and docs, plus a linter that flags hex colors, off-scale spacing, invented components or variants and native elements in agent-written UI. | [Link](https://github.com/dgesteves/onsystem) | 2026-10-16T11:26:47.313Z |
 | open-ui | The Open Standard for Generative UI | [Link](https://www.openui.com/) | 2026-03-20T17:06:27.000Z |
@@ -506,6 +553,7 @@
 | keyzen | KeyZen is a small side project: a clean, browser-based typing speed test built for practice and fun. It is open source and free to use or fork. | [Link](https://keyzen.theshiva.xyz/) | 2026-04-24T20:24:48.000Z |
 | looot-crm | Open-source, self-hosted CRM and Pipedrive alternative with buying-intent signals per account (hiring, funding, tech stack, news), built with Next.js, Supabase and shadcn/ui; free demo mode, with live signals paid per call through looot. | [Link](https://github.com/loootai/looot-crm) | 2026-10-23T23:14:25.412Z |
 | mailmop | Gmail cleaner with a shadcn/ui interface that ranks senders by email count for bulk delete, unsubscribe and block in the browser, with a free tier and an optional paid Pro plan. | [Link](https://mailmop.com) | 2026-10-23T23:17:05.993Z |
+| manawg | Free, open-source, self-hostable app for shared flats (expenses, cleaning rota, shopping list, calendar and chat) with a mobile-first Next.js interface built on shadcn/ui components. | [Link](https://github.com/Abuarchiv/manawg) | 2026-11-18T17:37:21.072Z |
 | memergez | Quickly generate memes by entering text or an avatar URL, with support for many meme commands. | [Link](https://github.com/avalynndev/memergez) | 2024-12-27T12:56:05.000Z |
 | memfree | Open-source hybrid AI search engine, instantly get accurate answers from the internet, bookmarks, notes, and docs. Built using Next.js and shadcn/ui. | [Link](https://github.com/memfreeme/memfree) | 2024-12-27T12:56:05.000Z |
 | mini-golf-spots | Free US mini golf course finder whose shadcn/ui interface includes course sorting, a mobile filter sheet and course-action buttons. | [Link](https://minigolfspots.com/) | 2026-10-23T23:13:05.392Z |
@@ -554,6 +602,7 @@
 | solid-shadcn-solid | Solid port of shadcn/ui. | [Link](https://github.com/hngngn/shadcn-solid) | 2024-12-27T12:56:05.000Z |
 | svelte-shadcn-svelte | Svelte port of shadcn/ui. | [Link](https://github.com/huntabyte/shadcn-svelte) | 2024-12-27T12:56:05.000Z |
 | swift-swiftcn-ui | Swift port of shadcn/ui. | [Link](https://github.com/Mobilecn-UI/swiftcn-ui) | 2024-12-27T12:56:05.000Z |
+| swift-swiftui-flx | SwiftUI port of shadcn/ui for iPhone, iPad and Mac, built on native controls and installed with the shadcn CLI. | [Link](https://swiftui.flexnative.com) | 2026-11-18T17:36:24.110Z |
 | vue-shadcn-vue | Vue port of shadcn/ui. | [Link](https://github.com/radix-vue/shadcn-vue) | 2024-12-27T12:56:05.000Z |
 
 ## Design System
@@ -573,8 +622,10 @@
 | 7ovr-landing-starter | Free Next.js landing page starter whose conventions and lint rules guide coding agents, with shadcn/ui preset theming and SEO checks. | [Link](https://github.com/7ovr/shadcn-next-starter) | 2026-10-16T11:26:26.718Z |
 | a11y-starter-kit | Free WCAG 2.1 AA starter kit with accessible components, custom a11y hooks, and dark mode. Built with Next.js 16, Tailwind CSS v4, and shadcn/ui. | [Link](https://github.com/thefrontkit/a11y-starter-kit-code) | 2026-04-10T13:58:09.000Z |
 | agentic-react-nextjs-shadcn | Agent-testable SaaS starter built with Next.js 16, shadcn/ui, and Tailwind CSS. Includes accessibility-first components, semantic HTML for AI agent testing, and production-ready patterns. | [Link](https://github.com/iscale-llc/agentic-react-nextjs-shadcn) | 2026-03-03T22:35:00.000Z |
+| arcline-lite | Free MIT SaaS landing page template built on shadcn/ui and Next.js 16, with a hero product mockup, pricing toggle, FAQ and light and dark themes. | [Link](https://github.com/mohdfaizanahmed/arcline-lite) | 2026-11-29T17:27:12.334Z |
 | astro-erudite | An opinionated, unstyled static blogging template—built with Astro, Tailwind, and shadcn/ui. | [Link](https://github.com/jktrn/astro-erudite) | 2025-10-25T16:15:21.000Z |
 | browser-extension-starter-plasmo-shadcn-trpc | Browser extension starter kit featuring Plasmo, React, Shadcn, and tRPC. | [Link](https://github.com/poweroutlet2/browser-extension-starter-plasmo-shadcn-trpc) | 2024-12-27T12:56:05.000Z |
+| burntop | Full-stack starter for AI coding agents with a React 19 and TanStack Start frontend built on shadcn/ui and Tailwind 4, a FastAPI and Postgres backend, auth, CRUD and end-to-end tests. | [Link](https://github.com/agusmdev/fullstack-ai-template) | 2026-11-18T17:36:24.110Z |
 | chadnext | Quick Starter Template includes Next.js 14 App Router, shadcn/ui, LuciaAuth, Prisma, Server Actions, Stripe, Internationalization, and more. | [Link](https://github.com/moinulmoin/chadnext) | 2024-12-27T12:56:05.000Z |
 | chatdeck-shadcn-saas-landing-template | ChatDeck — Free Shadcn UI SaaS landing page template built with Next.js and Tailwind CSS. | [Link](https://github.com/ShadcnDeck/chatdeck-shadcn-saas-landing-page-template) | 2026-05-24 |
 | cloudflare-saas-stack | An opinionated, batteries-included starter kit for quickly building and deploying SaaS products on Cloudflare. | [Link](https://github.com/Dhravya/cloudflare-saas-stack) | 2024-12-27T12:56:05.000Z |
@@ -587,8 +638,10 @@
 | devstarter | Devstarter is a bold, one-page developer portfolio template with a distinctive cyberpunk aesthetic. Built with Next.js, shadcn/ui, and Tailwind CSS, it's designed to help developers showcase their work, skills, and personality in a way that stands out. | [Link](https://github.com/zippystarter/template-devstarter) | 2026-01-27T22:06:21.000Z |
 | easy-ui | 50+ High Quality Open Source Website Templates built using NextJS + shadcn/ui + Tailwind CSS + Framer Motion and more. | [Link](https://github.com/DarkInventor/easy-ui) | 2024-12-27T12:56:05.000Z |
 | ecommerce-kit | Next.js starter kit with the tools you need to quickly launch your e-commerce site. | [Link](https://ecommercekit.dev) | 2025-09-06T21:28:00.000Z |
+| electron-appstack | Electron desktop app template with its UI built on shadcn/ui and Tailwind CSS, plus a typed tRPC backend, SQLite, auto update and signed releases. | [Link](https://electron-appstack.com) | 2026-11-18T17:37:41.082Z |
 | electron-shadcn | Electron app template with shadcn/ui and a bunch of other libs and tools ready to use. | [Link](https://github.com/LuanRoger/electron-shadcn) | 2024-12-27T12:56:05.000Z |
 | extension-js-sidebar-shadcn | Browser extension side panel starter for Chrome, Edge, and Firefox from a single manifest, built with shadcn/ui, Tailwind, and Radix primitives. | [Link](https://github.com/extension-js/examples/tree/main/examples/sidebar-shadcn) | 2026-09-19T06:41:04.139Z |
+| fastapi-react-admin | Open-source admin foundation with a FastAPI backend and a React 19 frontend built on shadcn/ui, featuring row-level permissions, multi-tab pages that keep their state, approval workflows and a permission-bound AI assistant. | [Link](https://github.com/yilecoding/fastapi-react-admin) | 2026-11-18T17:36:41.187Z |
 | forjnot | Modern project starter kit: a full-stack template with Next.js and NestJS in a scalable Turborepo monorepo. | [Link](https://github.com/aman-sharma-dev/forjnot) | 2025-11-20T13:32:28.000Z |
 | full-stack-monorepo-starter | Full stack monorepo template built using shadcn/ui + Fastify + graphql + vitejs + Docker and more. | [Link](https://github.com/mnove/monorepo-starter-graphql) | 2025-06-10T16:56:50.000Z |
 | fumadocs-starter | A fully-fledged Fumadocs starter template with built-in plugins, AI features, and everything you need to build your next docs site. | [Link](https://github.com/techwithanirudh/fumadocs-starter) | 2025-11-20T13:33:22.000Z |
@@ -598,6 +651,7 @@
 | kirimase | A template and boilerplate for quickly starting your next project with shadcn/ui, Tailwind CSS, and Next.js. | [Link](https://kirimase.dev/) | 2024-12-27T12:56:05.000Z |
 | login-auth | A login authentication web app built with Vite + React, Tailwind CSS, and Shadcn UI. It uses Firebase for Google sign-in, email sign-up, and password reset. | [Link](https://shadcn-login-auth.vercel.app/) | 2026-03-15T08:16:31.000Z |
 | magicui-startup-templates | Magic UI Startup template built using shadcn/ui + TailwindCSS + Framer Motion. | [Link](https://magicui.design/docs/templates/startup) | 2024-12-27T12:56:05.000Z |
+| midnight-lite | Free MIT dark landing page for AI and SaaS products, built on shadcn/ui with a night sky and guilloche hero; its theme and sections install with npx shadcn add from the @vilqor registry, and a paid full version adds more sections. | [Link](https://github.com/vilqor/midnight-lite) | 2026-11-18T17:36:59.027Z |
 | next-js-boilerplate | Next.js starter with TypeScript, NextAuth.js, PostgreSQL, Prisma, Sentry, Tailwind CSS, shadcn/ui, Zod, Zustand, nuqs, ESLint, Husky and Prettier. | [Link](https://github.com/AbhishekSharma55/next-js-boilerplate) | 2025-09-08T13:07:36.000Z |
 | next-js-views-template | An open-source collection of reusable view components like Calendar, Table, etc., built with Next.js and ShadCN. Easily copy and paste these pre-built UI elements into your project for fast, responsive, and customizable layouts. | [Link](https://next-js-views-template.vercel.app) | 2024-12-27T12:56:05.000Z |
 | next-motion | Webdev portfolio template with Nodemailer integrated for easy contact form setup. Uses shadcn/ui + TailwindCSS + Framer Motion. | [Link](https://github.com/yoyocharlie/nextMotion) | 2024-12-27T12:56:05.000Z |

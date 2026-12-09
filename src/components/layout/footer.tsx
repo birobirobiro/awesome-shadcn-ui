@@ -29,23 +29,23 @@ export function Footer() {
       <div className="shell">
         <div className="footer-mast">
           <div className="footer-brand">
-            <Link prefetch={false} href="/" className="brand">
-              <img
-                src="/logo.svg"
-                alt="awesome-shadcn/ui"
-                className="footer-wordmark"
-                width={510}
-                height={343}
-              />
-              <span className="brand__word">awesome-shadcn/ui</span>
-            </Link>
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+              <Link prefetch={false} href="/" className="brand">
+                <img
+                  src="/logo.svg"
+                  alt="awesome-shadcn/ui"
+                  className="footer-wordmark"
+                  width={510}
+                  height={343}
+                />
+                <span className="brand__word">awesome-shadcn/ui</span>
+              </Link>
+              <GitHubStars />
+            </div>
             <p className="footer-tagline">
               A curated list of awesome things related to shadcn/ui. Discover,
               contribute, and grow the community.
             </p>
-            <div className="mt-4">
-              <GitHubStars />
-            </div>
 
             <div className="sponsorship mt-6 border-t-0 pt-0">
               <span className="sponsorship__label">Sponsored by</span>

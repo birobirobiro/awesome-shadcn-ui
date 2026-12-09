@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="4" x2="54" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#181A2E" />
+      <stop offset="1" stop-color="#0B0D18" />
+    </linearGradient>
+    <linearGradient id="sun" x1="36" y1="12" x2="48" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD56A" />
+      <stop offset="1" stop-color="#F4717C" />
+    </linearGradient>
+    <linearGradient id="palm" x1="18" y1="44" x2="50" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF9EC0" />
+      <stop offset="1" stop-color="#E85EC8" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)" />
+  <circle cx="42" cy="21" r="8" fill="url(#sun)" />
+  <g stroke="url(#palm)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 54c-1-9 0-16 4-23" />
+    <path d="M36 30c-5-5-11-6-17-3" />
+    <path d="M36 30c5-5 11-5 15-1" />
+    <path d="M36 30c-6 0-11 3-13 9" />
+    <path d="M36 30c6 0 10 4 12 9" />
+    <path d="M36 30c-1-5 1-9 4-12" />
+  </g>
+  <path d="M20 55h24" stroke="#E85EC8" stroke-width="2" stroke-linecap="round" opacity=".35" />
+</svg>

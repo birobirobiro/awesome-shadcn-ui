@@ -390,9 +390,7 @@ export function PRSubmissionDialog({ trigger }: PRSubmissionDialogProps) {
           </DialogTitle>
           <DialogDescription className="text-sm">
             {step === "form"
-              ? authState.isAuthenticated
-                ? "Add a resource to the awesome shadcn/ui list."
-                : "Sign in with GitHub to add a resource to the list."
+              ? "Add a resource to the awesome shadcn/ui list."
               : "Your pull request is ready for review."}
           </DialogDescription>
         </DialogHeader>

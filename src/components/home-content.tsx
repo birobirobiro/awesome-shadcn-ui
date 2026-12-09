@@ -14,5 +14,10 @@ interface HomeContentProps {
 }
 
 export function HomeContent({ categories, items }: HomeContentProps) {
-  return <ItemList items={items} categories={categories} />;
+  return (
+    <>
+      <h1 className="sr-only">Curated shadcn/ui resources</h1>
+      <ItemList items={items} categories={categories} />
+    </>
+  );
 }

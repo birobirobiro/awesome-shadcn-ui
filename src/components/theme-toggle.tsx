@@ -2,7 +2,7 @@
 
 import { useRef, useCallback, memo } from "react";
 import { flushSync } from "react-dom";
-import { useTheme } from "next-themes";
+import { useTheme } from "@/providers/theme-provider";
 
 import { Moon, Sun } from "lucide-react";
 
