@@ -415,6 +415,7 @@
 | Name | Description | Link | Date |
 | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- | ---------- |
 | aicanvas | Animated React and Tailwind components and blocks installable via the shadcn CLI, with an MIT-licensed free library (CLI installs need a free account) and a paid Premium tier for design systems and templates. | [Link](https://aicanvas.me) | 2026-09-19T06:21:21.332Z |
+| alphenex-lab | Free MIT shadcn registry of motion components for marketing sites in plain React and CSS, including a magnetic button, sticky stacking cards, odometer pricing and 3D image reels. | [Link](https://alphenex.com/lab) |
 | animata | Hand-crafted ✍️ interaction animations and effects from around the internet 🛜 to copy and paste into your project. | [Link](https://animata.design) | 2024-12-27T12:56:05.000Z |
 | animate-ui | A fully animated, open-source React component distribution. Browse a list of animated primitives, components and icons you can install and use in your projects. | [Link](https://animate-ui.com/) | 2025-10-15T02:52:46.000Z |
 | animated-header | Vercel-like animated header. | [Link](https://github.com/mehrdadrafiee/animated-header) | 2025-10-25T16:09:52.000Z |
