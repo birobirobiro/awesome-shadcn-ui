@@ -312,6 +312,7 @@
 | prequelui | MIT-licensed shadcn registry of 23 animated dashboard blocks with an MCP server; complete premium dashboards are a separate paid product. | [Link](https://prequelui.terravidhal.me) |
 | glassy-ui | Open-source glass components for React and React Native, installed with shadcn; Pro is a separate paid offering. | [Link](https://glassyui.com) | 2026-10-23T22:39:52.345Z |
 | goodui | Free MIT registry of 132 animated components and 39 app blocks (scheduling, dashboards, AI chat), installable with `npx shadcn add`; an optional paid Pro tier adds more blocks and kits. | [Link](https://goodui.dev) | 2026-11-18T17:38:46.816Z |
+| gooseui | MIT-licensed shadcn registry of components that ship as little JavaScript as possible, installable with `npx shadcn@latest add @gooseui/{name}`. | [Link](https://gooseui.pro) |
 | hextaui | React components, hooks and AI blocks for shadcn/ui on Base UI, installed from its own registry; the components are free and MIT licensed, with paid Pro blocks. | [Link](https://hextaui.com) | 2025-05-14T18:28:21.000Z |
 | interlace-ui | Design-system registry for the Interlace docs sites: theme baseline, layout and accessibility primitives, and MDX components. Installable with the shadcn CLI. | [Link](https://ds.interlace.tools) | 2026-08-11T14:21:17.397Z |
 | jalco-ui | Polished, composable React components distributed via a shadcn-compatible registry. Install with one command or copy the source directly. | [Link](https://ui.justinlevine.me) | 2026-04-10T13:56:52.000Z |
