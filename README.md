@@ -478,6 +478,7 @@
 | create-next-shadcn-kit | CLI to scaffold a production-ready Next.js app with shadcn/ui, Tailwind CSS, optional state management (Redux Toolkit/Zustand), and preconfigured tooling like Husky. | [Link](https://github.com/NikunjSonigara/create-next-shadcn-kit) | 2026-04-24T19:36:10.000Z |
 | create-react-shadcn-kit | CLI to scaffold a production-ready React (Vite) app with shadcn/ui, Tailwind CSS v4, optional Redux Toolkit/Zustand, and preconfigured tooling like Husky and TypeScript. | [Link](https://github.com/NikunjSonigara/create-react-shadcn-kit) | 2026-04-24T19:36:10.000Z |
 | cv-forge | Resume builder built with @shadcn/ui, react-hook-form, and react-pdf. | [Link](https://cvforge.app) | 2024-12-27T12:56:05.000Z |
+| design-guard | Open-source AST linter, LSP, and MCP guardrail built for shadcn/ui projects—auto-discovers `components.json`, enforces `--preset shadcn` primitives over raw HTML, and catches arbitrary Tailwind values in agent-generated UI. | [Link](https://github.com/madhav669/design-guard) |
 | envin | Framework-agnostic, type-safe tool to validate and preview your environment variables - powered by your favorite schema validator. | [Link](https://envin.turbostarter.dev) | 2025-07-07T12:17:37.000Z |
 | form-builder | UI-based codegen tool to easily create beautiful and type-safe @shadcn/ui forms. | [Link](https://github.com/AlandSleman/FormBuilder) | 2024-12-27T12:56:05.000Z |
 | form-builder-fast | Shadcn Form Builder - Build forms in minutes for free. | [Link](https://ui.indie-starter.dev/form-builder) | 2024-12-27T12:56:05.000Z |
