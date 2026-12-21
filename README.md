@@ -329,6 +329,7 @@
 | more-shadcn | A collection of high-quality, copy-paste components for Svelte 5, built on top of shadcn-svelte. | [Link](https://more-shadcn.noair.fun/) | 2026-01-23T21:14:57.000Z |
 | mpkcn | Terminal-style React components (boot screen, command palette, terminal window, file explorer, tmux bar) installable from a shadcn registry or with their own CLI. | [Link](https://blhasn-sehli.github.io/mpkcn/) | 2026-11-18T17:38:46.816Z |
 | nasaq | Open-source shadcn registry of React components, themes and page templates with Arabic and right-to-left layout built in, plus an MCP server. | [Link](https://nasaqui.com) | 2026-10-16T11:26:26.718Z |
+| neo-ui | Free, MIT-licensed shadcn registry of 448 React components and 269 blocks for dashboards and admin panels, including charts, maps, diagrams, tables and forms. | [Link](https://neoui.si) |
 | neobrutalism-vue | A vue-based registry of neobrutalism-styled Tailwind components. | [Link](https://github.com/michaelsieminski/neobrutalism-vue) | 2025-12-04T15:20:34.000Z |
 | notchset | React components and app blocks installable with the shadcn CLI, with a free MIT-licensed set and a separate paid Pro catalog for agent workflows. | [Link](https://notchset.dev/) |
 | ns-ui | Open-source registry of React components, each built around a single interaction, from heroes and animated backgrounds to charts, loaders and form controls, installable by URL with the shadcn CLI. | [Link](https://design.helpmarq.com) | 2026-09-19T06:31:31.355Z |
