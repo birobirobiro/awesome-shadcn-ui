@@ -153,6 +153,7 @@
 | nexus-ui | Open-source component library of composable, copy-paste primitives for building AI interfaces (chat, voice, agents) | [Link](https://nexus-ui.dev/) | 2026-04-05T17:01:04.000Z |
 | niko-table | Composable data table for shadcn/ui built on TanStack Table. Multi-column sort, AND/OR filters, virtualization for 10k+ rows, column pinning/resizing, row/column drag-and-drop, and CSV export, plus an editable DataGrid variant with inline cell editing. Copy only the registry pieces you need. | [Link](https://niko-table.com/) | 2026-07-15 |
 | novel | Notion-style WYSIWYG editor with AI-powered autocompletion. | [Link](https://github.com/steven-tey/novel) | 2024-12-27T12:56:05.000Z |
+| ofluent | Copyable React components inspired by WinUI 3 for web, Electron, and Tauri apps. | [Link](https://ofluent.oimmi.com/) |
 | ogimagecn | Beautiful OG images, made simple. Ready to use, customizable Open Graph image components for React. | [Link](https://github.com/shadcn-labs/ogimagecn) | 2026-06-15 |
 | origin-ui | Beautiful UI components with Tailwind CSS and Next.js. | [Link](https://originui.com/) | 2024-12-27T12:56:05.000Z |
 | otf-ui | Free MIT-licensed UI components for Next.js and Expo; paid app kits are sold separately. | [Link](https://otf-kit.dev/components) | 2026-05-14T00:00:00.000Z |
