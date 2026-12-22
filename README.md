@@ -309,6 +309,7 @@
 | efferd | ready-to-use shadcn blocks that just work — modern, responsive, and built for speed. | [Link](http://efferd.com/) | 2026-03-05T23:46:18.000Z |
 | evex | Open-source shadcn registry of AI agents for Vercel's Eve framework, installable into an Eve app with the shadcn CLI. | [Link](https://evex.sh) | 2026-09-19T06:26:43.475Z |
 | facade-ui | Open-source registry of accessible sections and page templates for marketing websites — heroes, pricing tables, FAQs, footers and complete landing pages — built on Base UI and Tailwind CSS v4 and installed with the shadcn CLI. | [Link](https://facadeui.dev) | 2026-10-16T11:30:42.531Z |
+| ingot-ui | Eleven dashboard design systems installable with the shadcn CLI: charts, KPI cards, tables and full pages in React + Tailwind CSS v4, with Figma layers. Loopo is free; the other systems are paid. | [Link](https://ingotui.com/) |
 | prequelui | MIT-licensed shadcn registry of 23 animated dashboard blocks with an MCP server; complete premium dashboards are a separate paid product. | [Link](https://prequelui.terravidhal.me) |
 | glassy-ui | Open-source glass components for React and React Native, installed with shadcn; Pro is a separate paid offering. | [Link](https://glassyui.com) | 2026-10-23T22:39:52.345Z |
 | goodui | Free MIT registry of 132 animated components and 39 app blocks (scheduling, dashboards, AI chat), installable with `npx shadcn add`; an optional paid Pro tier adds more blocks and kits. | [Link](https://goodui.dev) | 2026-11-18T17:38:46.816Z |
