@@ -598,6 +598,7 @@
 | react-native-react-native-reusables | React Native port of shadcn/ui (recommended). | [Link](https://github.com/mrzachnugent/react-native-reusables) | 2024-12-27T12:56:05.000Z |
 | react-native-tetra-ui | Delightful components for a clean, accessible and modern component library for React Native. | [Link](https://github.com/Liamandrew/tetra-ui) | 2026-06-22 |
 | ruby-shadcn-rails | Ruby port of shadcn/ui. | [Link](https://github.com/aviflombaum/shadcn-rails) | 2024-12-27T12:56:05.000Z |
+| rust-nsh-shadcn | Rust port of shadcn/ui's new-york-v4 components on NSH, with shadcn's own classes and variants, drawn with native views on macOS, iOS, Android, Windows, Linux and the web; usable from Rust and TSX. | [Link](https://caoxing9.github.io/nsh-shadcn/) |
 | rust-ouroboros-ui | Native Rust/egui port of the shadcn/ui design language. Token-first, with governance tests that fail the build on raw values. Live wasm storybook. | [Link](https://github.com/Type-zero-labs/ouroboros-ui) | 2026-07-07 |
 | solid-shadcn-solid | Solid port of shadcn/ui. | [Link](https://github.com/hngngn/shadcn-solid) | 2024-12-27T12:56:05.000Z |
 | svelte-shadcn-svelte | Svelte port of shadcn/ui. | [Link](https://github.com/huntabyte/shadcn-svelte) | 2024-12-27T12:56:05.000Z |
