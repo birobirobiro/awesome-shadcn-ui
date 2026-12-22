@@ -509,6 +509,7 @@
 | tancn | Build powerful forms and tables with ease using TanStack technologies | [Link](https://tancn.dev/) | 2025-11-02T20:24:53.000Z |
 | ui-builder | A React component editor that provides a no-code, visual way to create UIs, fully compatible with shadcn/ui and custom components. | [Link](https://github.com/olliethedev/ui-builder) | 2024-12-27T12:56:05.000Z |
 | ui-fonts | Test and preview fonts in real-time for all your design needs. Choose the perfect typeface with ease. | [Link](https://www.uifonts.app/) | 2024-12-27T12:56:05.000Z |
+| UIPin | Searches components from 11 shadcn/ui registries side by side, with live previews and the shadcn CLI command to install each one. | [Link](https://uipin.dev/) |
 | v0 | Vercel's generative UI system, built on shadcn/ui and TailwindCSS, allows effortless UI generation from text prompts and/or images. | [Link](https://v0.dev/) | 2024-12-27T12:56:05.000Z |
 
 ## Websites and Portfolios
