@@ -544,6 +544,7 @@
 | codeotter | Open-source, self-hosted AI pull request reviewer for GitHub, Forgejo and Gitea that scores PRs and enforces merge gates, with a React dashboard built on shadcn/ui. | [Link](https://codeotter.io) | 2026-10-16T11:26:47.313Z |
 | country-data-in-charts | Globe Graph is a web app that visualizes countries' data like GDP, GDP per capita, and population in different years using many charts. | [Link](https://globe-graph.vercel.app/) | 2024-12-27T12:56:05.000Z |
 | cut-it | Link shortener built using Next.js App Router, Server Actions, Drizzle ORM, Turso, and styled with shadcn/ui. | [Link](https://github.com/mehrabmp/cut-it) | 2024-12-27T12:56:05.000Z |
+| fixercv | CV and resume checker with a shadcn/ui interface that scores a CV against a job ad and lists the missing keywords, free with no sign-up and an optional paid AI rewrite. | [Link](https://www.fixercv.com) |
 | focus-brew | A free productivity toolkit that combines essential tools to help you stay focused, organized, and efficient throughout your workday. | [Link](https://github.com/yaakovcarioca/focus-brew) | 2025-05-14T13:31:07.000Z |
 | gooseforum | Self-hosted forum with shadcn/ui-based discussion pages, an admin console, and a light/dark theme workbench, deployed as a single Go executable. | [Link](https://github.com/leancodebox/GooseForum) | 2026-10-16T11:30:42.531Z |
 | grade-calculator | A grade calculator/dashboard for students, aiming to provide a better overview of academic performance. | [Link](https://grades.nstr.dev/) | 2024-12-27T12:56:05.000Z |
