@@ -479,6 +479,7 @@
 | create-react-shadcn-kit | CLI to scaffold a production-ready React (Vite) app with shadcn/ui, Tailwind CSS v4, optional Redux Toolkit/Zustand, and preconfigured tooling like Husky and TypeScript. | [Link](https://github.com/NikunjSonigara/create-react-shadcn-kit) | 2026-04-24T19:36:10.000Z |
 | cv-forge | Resume builder built with @shadcn/ui, react-hook-form, and react-pdf. | [Link](https://cvforge.app) | 2024-12-27T12:56:05.000Z |
 | envin | Framework-agnostic, type-safe tool to validate and preview your environment variables - powered by your favorite schema validator. | [Link](https://envin.turbostarter.dev) | 2025-07-07T12:17:37.000Z |
+| finesse | Agent skill pack for Claude Code, Cursor and Codex that makes coding agents build shadcn/ui interfaces with loading and error states, semantic tokens, motion and native RTL support. | [Link](https://github.com/delevski/finesse) |
 | form-builder | UI-based codegen tool to easily create beautiful and type-safe @shadcn/ui forms. | [Link](https://github.com/AlandSleman/FormBuilder) | 2024-12-27T12:56:05.000Z |
 | form-builder-fast | Shadcn Form Builder - Build forms in minutes for free. | [Link](https://ui.indie-starter.dev/form-builder) | 2024-12-27T12:56:05.000Z |
 | graphitup | Create free downloadable Shadcn-themed chart images. Supports PNG, JPEG, WEBP, and even WEBM videos. Upload your own data for more realistic designs. | [Link](https://graphitup.com/tools) | 2025-12-26T22:40:15.000Z |
