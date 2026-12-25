@@ -395,6 +395,7 @@
 | ewgenius-ui | Create custom themes for shadcn/ui effortlessly using vibrant palettes from Radix Colors. | [Link](https://ui.ewgenius.me/shadcn-radix-colors) | 2024-12-27T12:56:05.000Z |
 | gradient-picker | Fancy Gradient Picker built with shadcn/ui, Radix UI, and Tailwind CSS. | [Link](https://github.com/Illyism/gradient-picker) | 2024-12-27T12:56:05.000Z |
 | identity-forge | Registry of shadcn/ui theme kits that install with the shadcn CLI, each setting a font pairing plus light and dark color tokens, with most kits free and premium kits on a paid Pro plan. | [Link](https://identityforge.io/kits) | 2026-09-19T06:22:38.803Z |
+| kitfold-extract | Reads the colors, fonts and corner radii of a public web page and exports them as shadcn/ui CSS variables or a Tailwind CSS v4 theme; free, no sign-up (the same site also sells website templates). | [Link](https://kitfold.dev/extract) |
 | matsu-theme | Ghibli Studio inspired theme for shadcn/ui made by Matt Wierzbicki | [Link](https://matsu-theme.vercel.app/) | 2025-04-23T20:08:21.000Z |
 | navnote-rangeen | Tool that helps you to create a colour palette for your website. | [Link](https://github.com/navnote/rangeen) | 2024-12-27T12:56:05.000Z |
 | night-glass | Dark glassmorphism theme for shadcn/ui: near-black surfaces, one accent color, liquid-glass panels and buttons, with matching Tailwind v3/v4 presets. | [Link](https://github.com/lbrdev/night-glass) | 2026-10-23T22:39:35.545Z |
