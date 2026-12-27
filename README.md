@@ -336,6 +336,7 @@
 | paceui | shadcn registry of React blocks, motion components, and templates for Next.js and TanStack Start, with free blocks and components and paid Basic and Pro licenses for the full catalog. | [Link](https://paceui.com/) | 2026-09-19T06:27:28.422Z |
 | panelo-ui | MIT-licensed shadcn registry of charts, login and profile pages and an agent kit built on Vercel's UI SDK, so AI agents can operate the dashboards they render, with a paid Pro tier of full dashboard pages and calendars. | [Link](https://www.paneloui.com) |
 | pastaui | MIT-licensed shadcn registry of 50+ React components for AI and agent interfaces, from prompt inputs and model pickers to file diffs and approval cards, with a paid Pro tier of full-page blocks. | [Link](https://pastaui.com) | 2026-10-16T11:29:15.310Z |
+| patine | React Native components for iOS, Android and web with shadcn-style names; four pieces install free with `npx shadcn add`, the rest of the registry is paid. | [Link](https://patine.dev) |
 | payload-components | MIT registry and CLI for installing wired Payload CMS blocks into Payload v3 and Next.js projects. | [Link](https://www.payload-components.xyz) | 2026-06-19T13:17:34.000Z |
 | prestige-ui | shadcn registry of animated React components and full-page blocks built with Tailwind CSS and Motion, with free components and a paid Pro tier for the blocks and templates. | [Link](https://prestigeui.com) | 2026-11-18T17:36:24.110Z |
 | shadcn-io | Advanced Shadcn/UI components. | [Link](https://shadcn.io) | 2025-09-06T21:28:00.000Z |
