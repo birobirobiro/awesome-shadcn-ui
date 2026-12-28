@@ -39,13 +39,16 @@ for (let i = 0; i < lines.length; i++) {
   const currentValue = parts[dateColumnIndex].trim();
   if (!currentValue || currentValue === 'Unknown') continue;
 
-  // Skip day-only dates — we don't fabricate time precision we don't have.
-  if (!currentValue.includes('T')) {
+  // Day-only dates are normalized to UTC midnight instead of dropped.
+  let date;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(currentValue)) {
+    date = new Date(`${currentValue}T00:00:00.000Z`);
+  } else if (currentValue.includes('T')) {
+    date = new Date(currentValue);
+  } else {
     skipped++;
     continue;
   }
-
-  const date = new Date(currentValue);
   if (isNaN(date.getTime())) {
     skipped++;
     continue;
@@ -61,4 +64,4 @@ for (let i = 0; i < lines.length; i++) {
 
 fs.writeFileSync('README.md', lines.join('\n'));
 console.log(`Normalized ${updates} dates to UTC ISO 8601 (Z suffix).`);
-if (skipped > 0) console.log(`Skipped ${skipped} entries (day-only or invalid).`);
+if (skipped > 0) console.log(`Skipped ${skipped} invalid dates.`);
