@@ -422,6 +422,7 @@
 | wick-charts | MIT-licensed shadcn registry of realtime canvas charts for React and shadcn-vue that stay smooth while data streams in and take their colors from your theme tokens. | [Link](https://wick-charts.eeff.io/integrations/shadcn/) | 2026-10-23T22:39:35.545Z |
 | wingtics | MIT-licensed shadcn registry of 35 analytics dashboard widgets for React, from charts and metric cards to funnels and cohort grids, that read from Plausible, GA4, Vercel, Umami or PostHog through one provider-agnostic interface. | [Link](https://wingtics.com) | 2026-12-28T19:49:26.000Z |
 | winkset | shadcn registry of animated React components for AI products, such as agent faces, tool calls, approvals and chat, with 185 free MIT items and a paid Pro library. | [Link](https://winkset.dev/) | 2026-12-28T19:34:59.500Z |
+| yolkui | Open source registry of accessible React components built on Base UI and Tailwind CSS v4. Installs with the shadcn CLI and works with shadcn/ui themes. | [Link](https://yolkui.com) | 2026-12-28T19:55:02.000Z |
 
 ## Plugins and Extensions
 
