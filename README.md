@@ -617,6 +617,7 @@
 | autoflow | Open-source conversational knowledge-base application using GraphRAG, TiDB vector storage, LlamaIndex and DSPy. | [Link](https://github.com/pingcap/autoflow) | 2024-12-27T12:56:05.000Z |
 | big-calendar | A modern, feature-rich calendar application with multiple viewing options built using Next.js, TypeScript, and Tailwind CSS. | [Link](https://github.com/lramos33/big-calendar) | 2025-03-08T12:16:18.000Z |
 | carejobs-now | Free US healthcare job board with 170,000+ open jobs and posted pay, with its interface built on shadcn/ui components. | [Link](https://carejobs.now) | 2026-10-23T23:05:03.431Z |
+| ceramic-coating-near-me | Free ceramic-coating shop finder with shadcn/ui filter sheets and sorting controls. | [Link](https://ceramiccoatingshopsnearme.com/) | 2026-12-28T20:08:22.000Z |
 | citeme | AI-powered academic citation generator. Searches 11+ databases and formats in 40+ styles (APA, ABNT, MLA, etc.). Web app, Chrome extension, Google Docs add-on, and Word add-in. | [Link](https://citeme.app) | 2026-03-03T14:07:11.000Z |
 | codeotter | Open-source, self-hosted AI pull request reviewer for GitHub, Forgejo and Gitea that scores PRs and enforces merge gates, with a React dashboard built on shadcn/ui. | [Link](https://codeotter.io) | 2026-10-16T11:26:47.313Z |
 | country-data-in-charts | Globe Graph is a web app that visualizes countries' data like GDP, GDP per capita, and population in different years using many charts. | [Link](https://globe-graph.vercel.app/) | 2024-12-27T12:56:05.000Z |
