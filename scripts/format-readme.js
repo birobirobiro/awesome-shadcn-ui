@@ -60,11 +60,25 @@ try {
 
 const malformed = findMalformedRows(updatedLines);
 if (malformed.length > 0) {
-  console.error('\nRows without a usable link in README.md:');
+  console.error('\nMalformed rows in README.md:');
   for (const row of malformed) {
     console.error(`  - ${row.section} → "${row.name}": ${row.reason}`);
   }
-  console.error('\nEvery entry needs a third column of the form [Link](https://...).');
+  console.error(
+    '\nEvery entry needs a third column of the form [Link](https://...), and an existing Date cell must use UTC ISO 8601 (YYYY-MM-DDTHH:MM:SS.sssZ).',
+  );
+  process.exit(1);
+}
+
+const malformedTables = findMalformedTables(updatedLines);
+if (malformedTables.length > 0) {
+  console.error('\nMalformed tables in README.md:');
+  for (const issue of malformedTables) {
+    console.error(`  - ${issue.section} → line ${issue.line}: ${issue.reason}`);
+  }
+  console.error(
+    '\nEvery table must start with "| Name | Description | Link | Date |" followed by a separator row; no rows may appear before the header.',
+  );
   process.exit(1);
 }
 
@@ -117,7 +131,120 @@ function findMalformedRows(allLines) {
         name,
         reason: `the Link cell is not a link: "${linkCell.slice(0, 60)}"`,
       });
+      continue;
     }
+
+    if (cellCount === 4) {
+      const dateCell = parts[4] ?? '';
+      if (!dateCell) {
+        results.push({
+          section: currentSection,
+          name,
+          reason: 'the Date cell is empty; omit the column instead of leaving a trailing | |',
+        });
+        continue;
+      }
+      if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(dateCell)) {
+        results.push({
+          section: currentSection,
+          name,
+          reason: `the Date "${dateCell}" is not UTC ISO 8601 (YYYY-MM-DDTHH:MM:SS.sssZ)`,
+        });
+      }
+    }
+  }
+
+  return results;
+}
+
+function findMalformedTables(allLines) {
+  const results = [];
+  let currentSection = '(before first section)';
+  let inTable = false;
+  let expectingSeparator = false;
+  let headerColumns = 0;
+
+  for (let i = 0; i < allLines.length; i++) {
+    const line = allLines[i];
+
+    if (line.startsWith('## ')) {
+      currentSection = line.replace(/^##\s+/, '').trim();
+      inTable = false;
+      expectingSeparator = false;
+      headerColumns = 0;
+      continue;
+    }
+
+    if (line.startsWith('|')) {
+      const cells = line
+        .split('|')
+        .map((part) => part.trim())
+        .slice(1, -1);
+
+      if (!inTable) {
+        const isHeader =
+          line.endsWith('|') &&
+          cells.length === 4 &&
+          cells[0].toLowerCase() === 'name' &&
+          cells[1].toLowerCase() === 'description' &&
+          cells[2].toLowerCase() === 'link' &&
+          cells[3].toLowerCase() === 'date';
+
+        if (!isHeader) {
+          results.push({
+            section: currentSection,
+            line: i + 1,
+            reason:
+              'table row appears before a valid "| Name | Description | Link | Date |" header',
+          });
+          continue;
+        }
+
+        inTable = true;
+        expectingSeparator = true;
+        headerColumns = cells.length;
+        continue;
+      }
+
+      if (expectingSeparator) {
+        if (!/^\|[\s:|-]+\|$/.test(line.trim())) {
+          results.push({
+            section: currentSection,
+            line: i + 1,
+            reason: 'missing table separator row after the header',
+          });
+        } else if (cells.length !== headerColumns) {
+          results.push({
+            section: currentSection,
+            line: i + 1,
+            reason: `separator has ${cells.length} columns, expected ${headerColumns}`,
+          });
+        }
+        expectingSeparator = false;
+      }
+      continue;
+    }
+
+    if (inTable) {
+      if (expectingSeparator) {
+        results.push({
+          section: currentSection,
+          line: i + 1,
+          reason: 'missing table separator row after the header',
+        });
+      }
+      inTable = false;
+      expectingSeparator = false;
+      headerColumns = 0;
+    }
+  }
+
+  if (inTable && expectingSeparator) {
+    results.push({
+      section: currentSection,
+      line: allLines.length,
+      reason: 'missing table separator row after the header',
+    });
   }
 
   return results;
