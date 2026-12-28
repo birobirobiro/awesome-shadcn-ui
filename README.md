@@ -622,7 +622,7 @@
 | react-native-react-native-reusables | React Native port of shadcn/ui (recommended). | [Link](https://github.com/mrzachnugent/react-native-reusables) | 2024-12-27T12:56:05.000Z |
 | react-native-tetra-ui | Delightful components for a clean, accessible and modern component library for React Native. | [Link](https://github.com/Liamandrew/tetra-ui) | 2026-06-22 |
 | ruby-shadcn-rails | Ruby port of shadcn/ui. | [Link](https://github.com/aviflombaum/shadcn-rails) | 2024-12-27T12:56:05.000Z |
-| rust-nsh-shadcn | Rust port of shadcn/ui's new-york-v4 components on NSH, with shadcn's own classes and variants, drawn with native views on macOS, iOS, Android, Windows, Linux and the web; usable from Rust and TSX. | [Link](https://caoxing9.github.io/nsh-shadcn/) |
+| rust-nsh-shadcn | Rust port of shadcn/ui's new-york-v4 components on NSH, with shadcn's own classes and variants, drawn with native views on macOS, iOS, Android, Windows, Linux and the web; usable from Rust and TSX. | [Link](https://caoxing9.github.io/nsh-shadcn/) | 2026-12-28T19:27:55.660Z |
 | rust-ouroboros-ui | Native Rust/egui port of the shadcn/ui design language. Token-first, with governance tests that fail the build on raw values. Live wasm storybook. | [Link](https://github.com/Type-zero-labs/ouroboros-ui) | 2026-07-07 |
 | solid-shadcn-solid | Solid port of shadcn/ui. | [Link](https://github.com/hngngn/shadcn-solid) | 2024-12-27T12:56:05.000Z |
 | svelte-shadcn-svelte | Svelte port of shadcn/ui. | [Link](https://github.com/huntabyte/shadcn-svelte) | 2024-12-27T12:56:05.000Z |
@@ -712,7 +712,7 @@
 | shadcn-vite-starter | Vite and React starter whose conventions, agent skills and shadcn/ui lint rules keep coding agents on pattern, with routing, data fetching, forms and tables already wired on shadcn/ui and Base UI. | [Link](https://github.com/7ovr/shadcn-vite-starter) | 2026-10-16T11:29:15.310Z |
 | shadcn-vue-landing-page | Landing page template using Vue, shadcn-vue, TypeScript, and Tailwind CSS. | [Link](https://github.com/leoMirandaa/shadcn-vue-landing-page) | 2024-12-27T12:56:05.000Z |
 | shadcndashboard | Build admin panel faster with the open source complete shadcn dashboard kit | [Link](https://github.com/shadcndashboard/shadcndashboard) | 2026-08-11T14:27:05.834Z |
-| sicily | Free MIT restaurant website template for Next.js and shadcn/ui, with every page and block installable from its own shadcn registry. | [Link](https://github.com/mesbahismail/Sicily) |
+| sicily | Free MIT restaurant website template for Next.js and shadcn/ui, with every page and block installable from its own shadcn registry. | [Link](https://github.com/mesbahismail/Sicily) | 2026-12-28T19:27:55.660Z |
 | startercn | A shadcn/ui registry template with built-in landing page, docs, AI agent ready, and baked-in web haptics, audio, and animations. | [Link](https://github.com/shadcn-labs/startercn) | 2026-06-15 |
 | startx | Production-ready Turborepo starter featuring Next.js, React Router,  shadcn/ui, Tailwind CSS v4, TypeScript, shared packages, authentication, rolldown and scalable project architecture. | [Link](https://github.com/avinashid/startx) | 2026-07-14 |
 | supa-next-shad-auth | A fully responsive, fully type-safe, secure server actions, user-friendly customizable UI with best practices. Tech used: NextJS + Supabase + TypeScript + Server Actions + Zod + shadcn/ui. | [Link](https://github.com/Sahil-Sharma-23/supa-next-shad-auth) | 2024-12-27T12:56:05.000Z |
