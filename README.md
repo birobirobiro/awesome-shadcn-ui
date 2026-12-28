@@ -625,6 +625,7 @@
 | react-native-nativecn-ui | React Native port of shadcn/ui. | [Link](https://github.com/Mobilecn-UI/nativecn-ui) | 2024-12-27T12:56:05.000Z |
 | react-native-react-native-reusables | React Native port of shadcn/ui (recommended). | [Link](https://github.com/mrzachnugent/react-native-reusables) | 2024-12-27T12:56:05.000Z |
 | react-native-tetra-ui | Delightful components for a clean, accessible and modern component library for React Native. | [Link](https://github.com/Liamandrew/tetra-ui) | 2026-06-22 |
+| remix-remixcn | Remix 3.3 port of shadcn/ui with components, recipes, AI Elements patterns and Sidebar blocks that install with the shadcn CLI and need only remix. | [Link](https://remixcn.com/) |
 | ruby-shadcn-rails | Ruby port of shadcn/ui. | [Link](https://github.com/aviflombaum/shadcn-rails) | 2024-12-27T12:56:05.000Z |
 | rust-nsh-shadcn | Rust port of shadcn/ui's new-york-v4 components on NSH, with shadcn's own classes and variants, drawn with native views on macOS, iOS, Android, Windows, Linux and the web; usable from Rust and TSX. | [Link](https://caoxing9.github.io/nsh-shadcn/) | 2026-12-28T19:27:55.660Z |
 | rust-ouroboros-ui | Native Rust/egui port of the shadcn/ui design language. Token-first, with governance tests that fail the build on raw values. Live wasm storybook. | [Link](https://github.com/Type-zero-labs/ouroboros-ui) | 2026-07-07 |
