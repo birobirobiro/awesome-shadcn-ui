@@ -345,6 +345,7 @@
 | movekit-muscle-map | Interactive front and back anatomical SVG muscle picker for React and shadcn/ui, installable via the shadcn CLI from its own registry and aligned with 16 canonical exercise muscles. | [Link](https://github.com/movekit-dev/muscle-map) |
 | mpkcn | Terminal-style React components (boot screen, command palette, terminal window, file explorer, tmux bar) installable from a shadcn registry or with their own CLI. | [Link](https://blhasn-sehli.github.io/mpkcn/) | 2026-11-18T17:38:46.816Z |
 | nasaq | Open-source shadcn registry of React components, themes and page templates with Arabic and right-to-left layout built in, plus an MCP server. | [Link](https://nasaqui.com) | 2026-10-16T11:26:26.718Z |
+| ndekoui | MIT-licensed shadcn registry of 685 React components, 66 blocks and 10 templates on Base UI, motion and Tailwind CSS 4, each animating its changes of state, with an MCP server. | [Link](https://ui.ndekocode.dev) |
 | neobrutalism-vue | A vue-based registry of neobrutalism-styled Tailwind components. | [Link](https://github.com/michaelsieminski/neobrutalism-vue) | 2025-12-04T15:20:34.000Z |
 | nostalgia-ui | MIT-licensed shadcn registry of 86 Mac OS 9 styled React components and 13 full-screen blocks, built on UI SDK and Tailwind CSS v4. | [Link](https://nostalgia-ui.com) |
 | notchset | React components and app blocks installable with the shadcn CLI, with a free MIT-licensed set and a separate paid Pro catalog for agent workflows. | [Link](https://notchset.dev/) |
