@@ -675,6 +675,7 @@
 | Name | Description | Link | Date |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ---------- |
 | coven | Free shadcn/ui kit for Figma with 59 components and 10 blocks in light and dark, named to match the code; a paid version adds more blocks, themes and code. | [Link](https://www.figma.com/community/file/1718677103094691372) | 2026-12-28T19:24:52.020Z |
+| goop-ui-kit | Two free Figma design systems, Trail and Meadow, light and dark, drawn to match their React and Tailwind components, which install with the shadcn CLI. | [Link](https://goop.so/figma) | 2026-12-28T19:49:53.000Z |
 | obra-shadcn-ui | This file replicates all 51 shadcn/ui v4 components in a composable way as a reusable Figma library.. | [Link](https://www.figma.com/community/file/1514746685758799870/obra-shadcn-ui) | 2025-06-16T11:48:04.000Z |
 | settings-kit-for-shadcn-ui | Free Figma kit of SaaS settings screens (team members, profile, notifications) and core components, with Figma variables named after the shadcn/ui tokens; a paid version adds 22 more screens and dark mode. | [Link](https://www.figma.com/community/file/1715486787778675873) | 2026-12-28T19:26:17.272Z |
 | shadcn-storybook-registry | Registry of stories for the shadcn components. Quickly get the atomic level components documented in Storybook. | [Link](https://registry.lloydrichards.dev/) | 2025-02-07T19:37:06.000Z |
