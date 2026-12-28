@@ -1,4 +1,4 @@
-import { ArrowUpRight, Bookmark, ExternalLink } from "lucide-react";
+import { Bookmark, ExternalLink } from "lucide-react";
 import Link from "next/link";
 import React from "react";
 
@@ -38,7 +38,7 @@ const ItemCard: React.FC<ItemCardProps> = ({
 }) => {
   const detailHref = `/categories/${categoryNameToSlug(category)}/${id}`;
 
-  const addedDate = date ? formatResourceDate(date) : "Unknown";
+  const addedDate = formatResourceDate(date ?? "");
   const starCount = stars !== undefined ? formatStarCount(stars) : "—";
 
   return (
@@ -63,7 +63,7 @@ const ItemCard: React.FC<ItemCardProps> = ({
         <div className="resource-row__mobile-meta">
           <span className="resource-row__mobile-category">{category}</span>
           <span className="resource-row__mobile-figures">
-            <span>{addedDate}</span>
+            {addedDate && <span>{addedDate}</span>}
             <span aria-label={`${starCount} stars`}>Stars {starCount}</span>
           </span>
         </div>
@@ -116,20 +116,6 @@ const ItemCard: React.FC<ItemCardProps> = ({
             </a>
           </Button>
 
-          <Button
-            asChild
-            variant="ghost"
-            size="icon-sm"
-            className="resource-row__action"
-          >
-            <Link
-              prefetch={false}
-              href={detailHref}
-              aria-label={`View details for ${title}`}
-            >
-              <ArrowUpRight aria-hidden="true" />
-            </Link>
-          </Button>
         </div>
       </TableCell>
     </TableRow>
