@@ -7,9 +7,9 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export function formatResourceDate(dateString: string): string {
-  if (!dateString || dateString === "Unknown") return "Unknown";
+  if (!dateString || dateString === "Unknown") return "";
   const date = parseISO(dateString);
-  return isValid(date) ? format(date, "MMMM d, yyyy") : "Unknown";
+  return isValid(date) ? format(date, "MMMM d, yyyy") : "";
 }
 
 export function formatStarCount(stars: number): string {
