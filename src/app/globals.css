@@ -904,17 +904,67 @@ html:has(body[data-scroll-locked]) {
   min-height: 20rem;
 }
 
+.sponsor-rail {
+  overscroll-behavior: contain;
+  scroll-padding-block: 0.75rem;
+  padding-right: 0.25rem;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .sponsor-rail {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in oklch, var(--muted-ink) 38%, transparent) transparent;
+  }
+
+  .sponsor-rail:hover,
+  .sponsor-rail:focus-within {
+    scrollbar-color: color-mix(in oklch, var(--muted-ink) 60%, transparent) transparent;
+  }
+}
+
+.sponsor-rail::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sponsor-rail::-webkit-scrollbar-track {
+  background: transparent;
+  margin-block: 0.75rem;
+}
+
+.sponsor-rail::-webkit-scrollbar-thumb {
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+  background-color: color-mix(in oklch, var(--muted-ink) 32%, transparent);
+}
+
+.sponsor-rail:hover::-webkit-scrollbar-thumb,
+.sponsor-rail:focus-within::-webkit-scrollbar-thumb {
+  background-color: color-mix(in oklch, var(--muted-ink) 52%, transparent);
+}
+
+.sponsor-rail::-webkit-scrollbar-thumb:hover {
+  background-color: var(--muted-ink);
+}
+
 .sponsor-rail__title {
-  margin-bottom: 0.5rem;
-  padding-inline: 0.5rem;
+  margin-bottom: 0.625rem;
+  padding-inline: 0.75rem;
   color: var(--muted-foreground);
-  font-size: var(--text-small);
-  font-weight: 500;
+  font-size: var(--text-meta);
+  font-weight: 600;
+  letter-spacing: 0.01em;
 }
 
 .sponsor-rail__list {
   display: grid;
   gap: 0.75rem;
+}
+
+.sponsor-rail__affiliates {
+  margin-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1.25rem;
 }
 
 .sponsor-rail__card {
@@ -926,7 +976,7 @@ html:has(body[data-scroll-locked]) {
   border-radius: var(--radius-card);
   background: var(--paper);
   color: var(--ink-2);
-  padding: 0.5rem 0.625rem;
+  padding: 0.625rem 0.75rem;
   text-decoration: none;
   transition:
     border-color var(--dur-micro) var(--ease-out),
@@ -938,9 +988,10 @@ html:has(body[data-scroll-locked]) {
   background: var(--paper-2);
 }
 
-.sponsor-rail__card:focus-visible {
+.sponsor-rail__card:focus-visible,
+.sponsor-rail__card:has(a:focus-visible) {
   outline: 2px solid var(--focus);
-  outline-offset: 3px;
+  outline-offset: 2px;
 }
 
 .sponsor-rail__card:active {
