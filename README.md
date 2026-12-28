@@ -34,8 +34,6 @@
   &nbsp;
   <a href="https://shadcnuikit.com/?utm_source=awesome-shadcn-ui&utm_medium=readme&utm_campaign=github" target="_blank"><img src="public/sponsors/readme/shadcnuikit.svg" alt="shadcnuikit.com" width="160" height="80"></a>
   &nbsp;
-  <a href="https://links.codedthemes.com/cEYIF" target="_blank"><img src="public/sponsors/readme/uiable.svg" alt="UIAble" width="160" height="80"></a>
-  &nbsp;
   <a href="https://kerry.studio/" target="_blank"><img src="public/sponsors/readme/kerry.svg" alt="Kerry Studio" width="160" height="80"></a>
   &nbsp;
   <a href="https://www.turbostarter.dev/?utm_source=awesome-shadcn-ui&utm_medium=readme&utm_campaign=turbostarter" target="_blank"><img src="public/sponsors/readme/turbostarter.svg" alt="TurboStarter" width="160" height="80"></a>
@@ -97,7 +95,6 @@
 | emblor | Customizable, accessible tag input component with shadcn/ui. | [Link](https://github.com/JaleelB/emblor) | 2024-12-27T12:56:05.000Z |
 | enhanced-button | Enhanced version of the default shadcn-button component. | [Link](https://github.com/jakobhoeg/enhanced-button) | 2024-12-27T12:56:05.000Z |
 | eo-n-ui | Enhanced UI components built on shadcn’s robust foundation, integrated with Base UI and Tailwind CSS for a modern and customizable design system. | [Link](https://github.com/aeonzz/eo-n) | 2025-04-03T20:12:06.000Z |
-| extend-ui | Reusable components built on shadcn/ui for web applications. | [Link](https://www.extend-ui.com/) | 2024-12-27T12:56:05.000Z |
 | fancy-area | Textarea with @mention support inspired by GitHub's PR comment section. | [Link](https://craft.mxkaske.dev/post/fancy-area) | 2024-12-27T12:56:05.000Z |
 | fancy-box | GitHub PR label selector-inspired Combobox with radix-ui components. | [Link](https://craft.mxkaske.dev/post/fancy-box) | 2024-12-27T12:56:05.000Z |
 | fancy-multi-select | Multi Select Component inspired by campsite.design and cal.com. | [Link](https://craft.mxkaske.dev/post/fancy-multi-select) | 2024-12-27T12:56:05.000Z |
@@ -135,7 +132,6 @@
 | maily-to | Notion-like powerful email editor. | [Link](https://github.com/arikchakma/maily.to) | 2024-12-27T12:56:05.000Z |
 | manfromexistence-ui | Components to build beautiful designs. | [Link](https://github.com/manfromexistence/ui) | 2024-12-27T12:56:05.000Z |
 | manifest-ui | Components for ChatGPT Apps and MCP Apps. | [Link](https://ui.manifest.build) | 2025-12-25T13:29:02.000Z |
-| marmo-ui | React components for Applications combined with MCP Server | [Link](https://marmoui.com) | 2026-07-14T12:56:05.000Z |
 | medium-zoom | Image zoom for React with keyboard controls and theme-aware styling, powered by medium-zoom. | [Link](https://medium-zoom.francoischalifour.com/react) | 2026-11-18T17:37:41.082Z |
 | mindmapcn | Beautiful mind maps, works seamlessly with shadcn/ui. | [Link](https://github.com/SSShooter/mindmapcn) | 2026-01-27T22:08:25.000Z |
 | minimal-tiptap | Minimal WYSIWYG editor with shadcn/ui and tiptap. | [Link](https://github.com/Aslam97/shadcn-minimal-tiptap) | 2024-12-27T12:56:05.000Z |
@@ -298,7 +294,6 @@
 | brio-ui | Everyday React components with the edge cases handled, installed from its own shadcn registry, one file each; 10 are free under MIT and the rest need a paid Pro licence. | [Link](https://brioui.com/) | 2026-11-18T17:36:03.945Z |
 | chanhdai-components | A collection of reusable components. Trusted registry for shadcn/ui. | [Link](https://chanhdai.com/components) | 2026-03-01T13:34:15.000Z |
 | cloudcn | MIT shadcn registry of seven React cloud components: four share one raymarched 3D cloud volume, one renders a full volumetric sky, and two are shader-based cirrus and fog, all installed with the shadcn CLI. | [Link](https://cloudcn.pages.dev) |
-| contrib-graphs | MIT shadcn registry of contribution graph heatmaps for GitHub, GitLab or any dated activity, in eleven designs such as classic, isometric, terminal and radial, with keyboard and screen reader support. | [Link](https://ingfranciscastillo.github.io/contrib-graphs/) |
 | creance | React components for supervising AI agents, such as approval prompts, tool-call timelines, diff review and a kill switch, installed as editable source from their own shadcn registry. | [Link](https://creance.pages.dev) | 2026-10-16T11:26:26.718Z |
 | dashboardblocks | Open-source dashboard blocks for shadcn/ui, including KPIs, charts, tables and full dashboards installed with the shadcn CLI for Radix UI, Base UI and React Aria. | [Link](https://github.com/LGLabGreg/dashboardblocks) | 2026-10-16T11:26:47.313Z |
 | dashral | MIT-licensed shadcn registry (`@dashral`) of 100+ accessible React components for admin dashboards, with charts in plain SVG, pickers, a data table and a sidebar, plus Motion editions and 30+ free blocks; a paid Pro edition adds full dashboards and templates. | [Link](https://dashral.com) | 2026-11-18T17:38:03.365Z |
@@ -307,7 +302,6 @@
 | dominik-ui | Opinionated components and tools for building modern websites and AI interfaces. | [Link](https://dominikkoch.dev/ui) | 2026-06-21T12:00:00.000Z |
 | drift-ui | MIT-licensed shadcn registry of 48 React components that shadcn/ui does not ship, such as tags input, tree view, stepper, filter builder and recurrence editor, each with a Radix and a Base UI build. | [Link](https://drift-ui.dev) | 2026-11-18T17:37:21.072Z |
 | efferd | ready-to-use shadcn blocks that just work — modern, responsive, and built for speed. | [Link](http://efferd.com/) | 2026-03-05T23:46:18.000Z |
-| evex | Open-source shadcn registry of AI agents for Vercel's Eve framework, installable into an Eve app with the shadcn CLI. | [Link](https://evex.sh) | 2026-09-19T06:26:43.475Z |
 | facade-ui | Open-source registry of accessible sections and page templates for marketing websites — heroes, pricing tables, FAQs, footers and complete landing pages — built on Base UI and Tailwind CSS v4 and installed with the shadcn CLI. | [Link](https://facadeui.dev) | 2026-10-16T11:30:42.531Z |
 | prequelui | MIT-licensed shadcn registry of 23 animated dashboard blocks with an MCP server; complete premium dashboards are a separate paid product. | [Link](https://prequelui.terravidhal.me) |
 | glassy-ui | Open-source glass components for React and React Native, installed with shadcn; Pro is a separate paid offering. | [Link](https://glassyui.com) | 2026-10-23T22:39:52.345Z |
@@ -390,7 +384,6 @@
 | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ---------- |
 | 10000-themes-for-shadcn-ui | 10000+ Themes for shadcn/ui. | [Link](https://ui.jln.dev/) | 2024-12-27T12:56:05.000Z |
 | codex-design-shadcn-theme-generator | Free in-browser generator that builds a complete light and dark shadcn/ui theme from one brand color, radius and font, previews it on shadcn components, and exports globals.css or shadcn registry JSON. | [Link](https://codexdesign.io/tools/shadcn-theme-generator) | 2026-11-18T17:38:03.365Z |
-| dialectcn | A living catalog of shadcn presets — brand-inspired, community-submitted, and occasionally random. Pick one, copy the code, ship the UI. | [Link](https://dialectcn.xyz/) | 2026-04-24T20:07:56.000Z |
 | dizzy | Bootstrap a new Next or Vite project with shadcn/ui. Customize font, icons, colors, spacing, radii, and shadows. | [Link](https://dizzy.systems) | 2024-12-27T12:56:05.000Z |
 | ewgenius-ui | Create custom themes for shadcn/ui effortlessly using vibrant palettes from Radix Colors. | [Link](https://ui.ewgenius.me/shadcn-radix-colors) | 2024-12-27T12:56:05.000Z |
 | gradient-picker | Fancy Gradient Picker built with shadcn/ui, Radix UI, and Tailwind CSS. | [Link](https://github.com/Illyism/gradient-picker) | 2024-12-27T12:56:05.000Z |
@@ -398,7 +391,6 @@
 | matsu-theme | Ghibli Studio inspired theme for shadcn/ui made by Matt Wierzbicki | [Link](https://matsu-theme.vercel.app/) | 2025-04-23T20:08:21.000Z |
 | navnote-rangeen | Tool that helps you to create a colour palette for your website. | [Link](https://github.com/navnote/rangeen) | 2024-12-27T12:56:05.000Z |
 | night-glass | Dark glassmorphism theme for shadcn/ui: near-black surfaces, one accent color, liquid-glass panels and buttons, with matching Tailwind v3/v4 presets. | [Link](https://github.com/lbrdev/night-glass) | 2026-10-23T22:39:35.545Z |
-| oklch-studio | Reference of all 26 shadcn/ui themes as OKLCH CSS variables with hex values, light and dark swatches, and a WCAG contrast audit of each theme's text and background pairs; free, no sign-up. | [Link](https://colorise.online/en/shadcn) | 2026-11-18T17:36:41.187Z |
 | sebas-dv-shadcn-theme-editor | In-app overlay that edits shadcn (Tailwind v4 / OKLCH) theme tokens live and writes changes straight back to your globals.css via PostCSS, with OKLCH sliders and live WCAG contrast checks. | [Link](https://github.com/Sebas-DV/shadcn-theme-editor) | 2026-09-19T06:39:00.924Z |
 | shadcn-theme-editor | Shadcn Theme Editor is a user-friendly component designed to simplify the process of managing and customizing theme colors in Shadcn-based projects. | [Link](https://github.com/programming-with-ia/shadcn-theme-editor/) | 2024-12-27T12:56:05.000Z |
 | shadcn-ui-customizer | POC - shadcn/ui themes with color pickers. | [Link](https://github.com/Railly/shadcn-ui-customizer) | 2024-12-27T12:56:05.000Z |
@@ -497,7 +489,6 @@
 | registry-directory | A curated directory to discover, preview, and copy shadcn/ui registries. | [Link](https://github.com/rbadillap/registry.directory) | 2025-09-23T23:29:49.000Z |
 | shadcn-builder | Create beautiful, responsive forms with the easy-to-use form builder and generate React code using shadcn/ui components. | [Link](https://www.shadcn-builder.com/?utm_source=github&utm_content=awesome-shadcn-ui) | 2025-04-03T20:07:06.000Z |
 | shadcn-easy-install | Install all shadcn components easily. One-click to install all selected components. | [Link](https://shadcn-easy-install.vercel.app/) | 2025-06-10T16:58:44.000Z |
-| shadcn-exchange | Free search engine for public shadcn/ui registries, with 3,500+ blocks from 100+ registries, each shown with a live light and dark preview, its source code and a one-line install command that serves the block unchanged from its author's registry. | [Link](https://shadcn.exchange/) | 2026-10-23T22:39:00.412Z |
 | shadcn-play | A playground for building and previewing shadcn/ui components with a live editor. | [Link](https://github.com/ephraimduncan/shadcn-play) | 2026-02-13T12:46:03.000Z |
 | shadcn-pricing-page-generator | The easiest way to get a React pricing page with shadcn/ui, Radix UI, and/or Tailwind CSS. | [Link](https://shipixen.com/shadcn-pricing-page) | 2024-12-27T12:56:05.000Z |
 | shadcn-table-maker | Tool for creating dynamic tables. | [Link](https://shadcn-table-maker.vercel.app/) | 2024-12-27T12:56:05.000Z |
