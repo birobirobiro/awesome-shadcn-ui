@@ -559,6 +559,7 @@
 | Name | Description | Link | Date |
 | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- | ---------- |
 | 5devs | A website to get fake Brazilian data for testing purposes. | [Link](https://www.5devs.com.br/) | 2024-12-27T12:56:05.000Z |
+| admigo | Open-source CLI and admin panel kit built on shadcn/ui: a coding agent uses it to add an admin panel to an app with an existing REST, OpenAPI, PostgREST or GraphQL API. | [Link](https://github.com/blaxxi/admigo) | 2026-12-28T20:12:57.000Z |
 | bento-hub | BentoHub is an application where you can create a bento grid for your GitHub profile readme. | [Link](https://github.com/amittam104/BentoHub) | 2024-12-27T12:56:05.000Z |
 | browsable-dev | Search 51,000 UI components from 313 shadcn registries by describing what you need; every result says what its code is built with before you install it. | [Link](https://browsable.dev) | 2026-12-28T19:46:32.000Z |
 | cheatsheet | A comprehensive, interactive reference for shadcn/ui components with live previews, code examples, and instant copy functionality. | [Link](https://shadcnstore.com/docs/cheatsheet) | 2025-09-23T23:27:50.000Z |
