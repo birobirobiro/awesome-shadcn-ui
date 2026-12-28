@@ -32,7 +32,7 @@ export function PartnerCard({
   return (
     <Card
       className={cn(
-        "sponsor-rail__card relative focus-within:ring-2 focus-within:ring-ring",
+        "sponsor-rail__card relative",
         open && "sponsor-rail__card--open",
       )}
     >
