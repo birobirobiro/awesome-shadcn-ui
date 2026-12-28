@@ -164,7 +164,6 @@
 | plate-select-editor | Rich multi-select editor. | [Link](https://platejs.org/docs/multi-select) | 2024-12-27T12:56:05.000Z |
 | pricing-page-shadcn | Customizable pricing page with Next.js 14. | [Link](https://github.com/m4nute/pricing-page-shadcn) | 2024-12-27T12:56:05.000Z |
 | progress-button | Extended button component with progress UX. | [Link](https://github.com/tomredman/ProgressButton) | 2024-12-27T12:56:05.000Z |
-| re-ui | Open-source collection of UI components and animated effects built with React, Typescript, Tailwind CSS, and Motion. Pairs beautifully with shadcn/ui | [Link](https://reui.io/) | 2025-09-06T21:36:24.000Z |
 | react-dnd-kit-tailwind-shadcn-ui | Accessible kanban board with dnd-kit. | [Link](https://github.com/Georgegriff/react-dnd-kit-tailwind-shadcn-ui) | 2024-12-27T12:56:05.000Z |
 | react-highlight-popover | Headless component for text selection popovers. | [Link](https://react-highlight-popover.omsimos.com) | 2024-12-27T12:56:05.000Z |
 | react-pdf-flipbook-viewer | PDF flipbook viewer with zoom and fullscreen. | [Link](https://github.com/mohitkumawat310/react-pdf-flipbook-viewer) | 2024-12-27T12:56:05.000Z |
@@ -377,6 +376,7 @@
 | nostalgia-ui | MIT-licensed shadcn registry of 86 Mac OS 9 styled React components and 13 full-screen blocks, built on UI SDK and Tailwind CSS v4. | [Link](https://nostalgia-ui.com) | 2026-12-28T19:34:59.500Z |
 | notchset | React components and app blocks installable with the shadcn CLI, with a free MIT-licensed set and a separate paid Pro catalog for agent workflows. | [Link](https://notchset.dev/) | 2026-12-28T19:34:59.500Z |
 | ns-ui | Open-source registry of React components, each built around a single interaction, from heroes and animated backgrounds to charts, loaders and form controls, installable by URL with the shadcn CLI. | [Link](https://design.helpmarq.com) | 2026-09-19T06:31:31.355Z |
+| reui | Open-source collection of shadcn/ui components, blocks, icons and templates for React and Tailwind CSS, with free components and a paid All-Access plan. | [Link](https://reui.io/) | 2025-09-06T21:36:24.000Z |
 | satin | MIT-licensed shadcn-style registry of React 19 components built on Radix, covering 94 components and 21 AI agent patterns; a paid Satin Pro tier is in development. | [Link](https://uisatin.dev) | 2026-12-28T19:52:20.000Z |
 | shadcn-table | MIT-licensed React data table for shadcn/ui built on TanStack Table, a port of material-react-table with sorting, filtering, grouping, pinning, row selection and virtualization, installed as editable source from its own registry for Radix UI and Base UI. | [Link](https://www.shadcn-table.com) | 2026-12-28T19:34:59.500Z |
 | paceui | shadcn registry of React blocks, motion components, and templates for Next.js and TanStack Start, with free blocks and components and paid Basic and Pro licenses for the full catalog. | [Link](https://paceui.com/) | 2026-09-19T06:27:28.422Z |
