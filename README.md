@@ -124,6 +124,7 @@
 | kibo-ui | Kibo UI is designed to be a more comprehensive library of components that can be used to build more complex applications. | [Link](https://www.kibo-ui.com/overview) | 2025-04-03T20:05:04.000Z |
 | kokonut-ui | Open-source shadcn/ui registry of 100+ React components for AI chat and agents, plus inputs, cards and buttons; a paid Pro tier adds blocks and templates. | [Link](https://kokonutui.com/) | 2024-12-27T12:56:05.000Z |
 | ktui | Open-source collection of customizable UI components for Tailwind CSS and vanilla JavaScript | [Link](https://github.com/keenthemes/ktui) | 2025-06-10T16:47:36.000Z |
+| kui | Compose Multiplatform components and starter that bring shadcn/ui colors and the copy-and-own model to Android apps, installed by copying Kotlin source with one command. | [Link](https://kui.tszones.com) | 2026-12-28T20:12:57.000Z |
 | launch-ui | Landing page components with React, Shadcn/ui and Tailwind. | [Link](https://www.launchuicomponents.com/) | 2024-12-27T12:56:05.000Z |
 | lingua-time | Smart datetime picker with natural language input. | [Link](https://github.com/nainglinnkhant/lingua-time) | 2024-12-27T12:56:05.000Z |
 | linked-chart | Chart component linked with data-table. | [Link](https://github.com/ardasisbot/linked-chart) | 2025-02-03T19:05:16.000Z |
