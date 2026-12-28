@@ -1,13 +1,12 @@
 import { HomeContent } from "@/components/home-content";
 import { fetchAndParseReadme, type Resource } from "@/hooks/use-readme";
+import { EXCLUDED_CATEGORIES } from "@/lib/categories";
 import { isValid, parseISO } from "date-fns";
 
 interface Category {
   title: string;
   items: Resource[];
 }
-
-const EXCLUDED_CATEGORIES = ["Star History", "Contributors"];
 
 // The site content only changes when the README changes (weekly bot commits),
 // so the page is prerendered at build time and cached until the next deploy.
