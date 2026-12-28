@@ -30,7 +30,7 @@ function PreviewFallback({
   hostname: string;
 }) {
   return (
-    <Empty className="h-full min-h-[20rem]">
+    <Empty className="h-full">
       <EmptyHeader>
         <EmptyMedia variant="icon">
           <Globe aria-hidden="true" />
@@ -75,7 +75,7 @@ function Screenshot({
     <img
       src={screenshotUrl}
       alt={`${name} preview`}
-      className="h-full min-h-[20rem] w-full object-cover object-top"
+      className="h-full w-full object-cover object-top"
       onError={() => setScreenshotFailed(true)}
     />
   );
@@ -97,7 +97,7 @@ export function WebsitePreview({ url, name }: WebsitePreviewProps) {
   ) {
     return (
       <div
-        className="flex h-full min-h-[20rem] flex-col justify-center gap-3 p-6"
+        className="flex h-full flex-col justify-center gap-3 p-6"
         aria-live="polite"
         aria-busy="true"
       >
@@ -106,7 +106,6 @@ export function WebsitePreview({ url, name }: WebsitePreviewProps) {
         <Skeleton className="h-3 w-full" />
         <Skeleton className="h-3 w-5/6" />
         <Skeleton className="mt-3 h-32 w-full" />
-        <span className="text-xs text-muted-foreground">Loading preview…</span>
       </div>
     );
   }

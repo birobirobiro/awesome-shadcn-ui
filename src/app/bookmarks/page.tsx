@@ -3,6 +3,7 @@
 import { Skeleton } from "@/components/ui/skeleton";
 
 import { ItemGrid, SPONSOR_INTERVAL } from "@/components/item-grid";
+import { ResultsSummary } from "@/components/results-summary";
 import { PageHeader } from "@/components/layout/page-header";
 import { PaginationControls } from "@/components/pagination-controls";
 import {
@@ -32,6 +33,12 @@ import {
 import { useBookmarks } from "@/hooks/use-bookmark";
 import { useDebounce } from "@/hooks/use-debounce";
 import { fetchAndParseReadme, type Resource } from "@/hooks/use-readme";
+import {
+  pageFromSearch,
+  pageHref,
+  updateUrl,
+  useUrlSearch,
+} from "@/hooks/use-url-page";
 import { Bookmark, Search } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
@@ -63,8 +70,13 @@ function BookmarksSkeleton() {
 export default function BookmarksPage() {
   const [items, setItems] = useState<Resource[]>([]);
   const [searchQuery, setSearchQuery] = useState("");
-  const [currentPage, setCurrentPage] = useState(1);
   const [itemsPerPage, setItemsPerPage] = useState(ITEMS_PER_PAGE_OPTIONS[0]);
+  const filterSnapshot = useUrlSearch();
+  const currentPage = pageFromSearch(filterSnapshot);
+  const hrefForPage = useCallback(
+    (page: number) => pageHref("/bookmarks", filterSnapshot, page),
+    [filterSnapshot],
+  );
   const [isLoading, setIsLoading] = useState(true);
   const [showClearDialog, setShowClearDialog] = useState(false);
   const {
@@ -87,7 +99,6 @@ export default function BookmarksPage() {
         );
 
         setItems(bookmarkedResources);
-        setCurrentPage(1);
       } catch (error) {
         console.error("Error fetching bookmarked items:", error);
       } finally {
@@ -115,16 +126,10 @@ export default function BookmarksPage() {
   const indexOfLastItem = currentPage * itemsPerPageActual;
   const indexOfFirstItem = indexOfLastItem - itemsPerPageActual;
   const currentItems = filteredItems.slice(indexOfFirstItem, indexOfLastItem);
-  const showingFrom = filteredItems.length === 0 ? 0 : indexOfFirstItem + 1;
-  const showingTo = Math.min(indexOfLastItem, filteredItems.length);
-
-  const handlePageChange = useCallback((pageNumber: number) => {
-    setCurrentPage(pageNumber);
-  }, []);
 
   const handleItemsPerPageChange = useCallback((value: string) => {
     setItemsPerPage(Number(value));
-    setCurrentPage(1);
+    updateUrl((params) => params.delete("page"));
   }, []);
 
   const handleClearBookmarks = useCallback(() => {
@@ -168,7 +173,7 @@ export default function BookmarksPage() {
                     value={searchQuery}
                     onChange={(event) => {
                       setSearchQuery(event.target.value);
-                      setCurrentPage(1);
+                      updateUrl((params) => params.delete("page"));
                     }}
                     aria-label="Search bookmarks"
                     className="w-full"
@@ -231,7 +236,10 @@ export default function BookmarksPage() {
             <Button
               variant="outline"
               className="mt-2"
-              onClick={() => setSearchQuery("")}
+              onClick={() => {
+                setSearchQuery("");
+                updateUrl((params) => params.delete("page"));
+              }}
             >
               Clear search
             </Button>
@@ -246,6 +254,7 @@ export default function BookmarksPage() {
             isBookmarkLoading={isBookmarkLoading}
             startIndex={indexOfFirstItem}
             pageSize={totalPages > 1 ? itemsPerPage : undefined}
+            isLastPage={currentPage >= totalPages}
           />
         </div>
       )}
@@ -255,19 +264,19 @@ export default function BookmarksPage() {
           currentPage={currentPage}
           totalPages={totalPages}
           itemsPerPage={itemsPerPage}
-          handlePageChange={handlePageChange}
           handleItemsPerPageChange={handleItemsPerPageChange}
           itemsPerPageOptions={ITEMS_PER_PAGE_OPTIONS}
+          hrefForPage={hrefForPage}
         />
       )}
 
       {filteredItems.length > 0 && (
-        <div className="catalog-foot">
-          <span className="catalog-foot__count">
-            Showing {showingFrom} to {showingTo} of {filteredItems.length}
-          </span>
-          <span>{filteredItems.length === 1 ? "bookmark" : "bookmarks"}</span>
-        </div>
+        <ResultsSummary
+          startIndex={indexOfFirstItem}
+          visibleCount={currentItems.length}
+          total={filteredItems.length}
+          label={filteredItems.length === 1 ? "bookmark" : "bookmarks"}
+        />
       )}
 
       <AlertDialog open={showClearDialog} onOpenChange={setShowClearDialog}>
