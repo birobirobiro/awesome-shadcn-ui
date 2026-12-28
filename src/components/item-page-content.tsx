@@ -6,30 +6,13 @@ import { PageHeader } from "@/components/layout/page-header";
 import { WebsitePreview } from "@/components/website-preview";
 import { Button } from "@/components/ui/button";
 import { type Resource } from "@/hooks/use-readme";
+import { categoryDescription } from "@/lib/categories";
+import { GITHUB_CONFIG } from "@/lib/config";
 import { categoryNameToSlug } from "@/lib/slugs";
 import { formatResourceDate, formatStarCount } from "@/lib/utils";
 import { ArrowRight, ExternalLink, Globe } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
-
-const CATEGORY_DESCRIPTIONS: Record<string, string> = {
-  "Libs and Components":
-    "Essential libraries and reusable components built with shadcn/ui",
-  Registries: "Component registries and collections for shadcn/ui",
-  "Plugins and Extensions":
-    "Tools and extensions that enhance your shadcn/ui workflow",
-  "Colors and Customizations":
-    "Themes, color palettes, and customization utilities",
-  Animations: "Animation libraries and motion components for shadcn/ui",
-  Tools: "Development tools, generators, and utilities for shadcn/ui projects",
-  "Websites and Portfolios":
-    "Real-world examples and inspiration for your projects",
-  Platforms: "Platforms and services that integrate with shadcn/ui",
-  Ports: "Ports of shadcn/ui to other frameworks and technologies",
-  "Design System": "Complete design systems and component libraries",
-  "Boilerplates / Templates":
-    "Starter templates and boilerplates for quick project setup",
-};
 
 interface ItemPageContentProps {
   item: Resource;
@@ -51,6 +34,11 @@ export function ItemPageContent({
 
   const isGitHubUrl = (url: string) => url.includes("github.com");
   const domain = new URL(item.url).hostname.replace(/^www\./, "");
+  const addedDate = formatResourceDate(item.date);
+  const fromDirectory = item.source === "directory";
+  const sourceUrl = fromDirectory
+    ? "https://github.com/shadcn-ui/ui/blob/main/apps/v4/registry/directory.json"
+    : `https://github.com/${GITHUB_CONFIG.REPO_OWNER}/${GITHUB_CONFIG.REPO_NAME}`;
 
   return (
     <div className="shell">
@@ -80,15 +68,28 @@ export function ItemPageContent({
         actions={
           <div className="flex w-full flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="page-header__meta mt-0">
-              <span className="page-header__meta-item">
-                <span className="page-header__meta-label">Added</span>
-                <span className="page-header__meta-value">
-                  {formatResourceDate(item.date)}
+              {addedDate && (
+                <span className="page-header__meta-item">
+                  <span className="page-header__meta-label">Added</span>
+                  <span className="page-header__meta-value">{addedDate}</span>
                 </span>
-              </span>
+              )}
               <span className="page-header__meta-item">
                 <span className="page-header__meta-label">Category</span>
                 <span className="page-header__meta-value">{item.category}</span>
+              </span>
+              <span className="page-header__meta-item">
+                <span className="page-header__meta-label">Source</span>
+                <a
+                  href={sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="page-header__meta-value inline-flex items-center gap-1 hover:underline"
+                  aria-label={`Source: ${fromDirectory ? "official shadcn registry directory" : "curated README"}`}
+                >
+                  {fromDirectory ? "Registry directory" : "Curated README"}
+                  <ExternalLink className="size-3" aria-hidden="true" />
+                </a>
               </span>
               {item.stars !== undefined && (
                 <span className="page-header__meta-item">
@@ -145,8 +146,7 @@ export function ItemPageContent({
           <div className="side-panel">
             <h2 className="side-panel__title">Category</h2>
             <p className="side-panel__text">
-              {CATEGORY_DESCRIPTIONS[item.category] ||
-                "A collection of shadcn/ui related resources"}
+              {categoryDescription(item.category)}
             </p>
             <div className="mt-4">
               <Button
