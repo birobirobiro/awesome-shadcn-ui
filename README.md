@@ -680,6 +680,7 @@
 | net-shadui | Avalonia port of shadcn/ui. Based on SukiUI | [Link](https://github.com/accntech/shad-ui/) | 2025-10-13T13:42:09.000Z |
 | phoenix-liveview-salad-ui | Phoenix LiveView port of shadcn/ui. | [Link](https://github.com/bluzky/salad_ui) | 2024-12-27T12:56:05.000Z |
 | react-aria-jolly-ui | shadcn/ui compatible react aria components. | [Link](https://github.com/jolbol1/jolly-ui) | 2024-12-27T12:56:05.000Z |
+| react-native-expokit | Animated, shadcn-style components, charts and screens for Expo and React Native, added to your app with a CLI; free and open source, with a paid Pro tier. | [Link](https://expokit.in/) | 2026-12-28T20:08:22.000Z |
 | react-native-nativecn-ui | React Native port of shadcn/ui. | [Link](https://github.com/Mobilecn-UI/nativecn-ui) | 2024-12-27T12:56:05.000Z |
 | react-native-react-native-reusables | React Native port of shadcn/ui (recommended). | [Link](https://github.com/mrzachnugent/react-native-reusables) | 2024-12-27T12:56:05.000Z |
 | react-native-tetra-ui | Delightful components for a clean, accessible and modern component library for React Native. | [Link](https://github.com/Liamandrew/tetra-ui) | 2026-06-22T00:00:00.000Z |
