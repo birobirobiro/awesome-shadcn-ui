@@ -526,7 +526,6 @@
 | list-swajp-me | It has never been easier to find the right projects or designs by inspiring successful people. | [Link](https://list.swajp.me) | 2024-12-27T12:56:05.000Z |
 | nathans-ai | An AI Chatbot acting as a portfolio, built with shadcn/ui components. | [Link](https://chat.brodin.dev) | 2025-06-10T16:50:50.000Z |
 | shubhporwal-me | An eye-catching developer portfolio, built on NextJS, GSAP, Tailwind, and React. | [Link](https://www.shubhporwal.me/) | 2024-12-27T12:56:05.000Z |
-| sphpnp-com | A free Indian stock research site whose stock pages, screener and data tables are built on shadcn/ui components, with open source code. | [Link](https://www.sphpnp.com/) |
 | swajp-me | A visually appealing portfolio and resource hub. | [Link](https://swajp.me) | 2024-12-27T12:56:05.000Z |
 | windows-11-clone | A sleek Windows 11 clone built with React, Next.js, Tailwind CSS, ShadCN, and Framer-Motion, featuring smooth animations, draggable windows, and a modern design system. | [Link](https://win11.oimmi.com/) | 2025-06-10T16:50:50.000Z |
 
@@ -568,6 +567,7 @@
 | s5arc-ecommerce-platform | S5ARC is an open-source, multi-tenant e-commerce SaaS platform designed to help non-technical founders launch online stores quickly built with shadcn & nextjs etc. | [Link](https://github.com/S5SAJID/next-dashcommerce) | 2026-04-24T19:39:08.000Z |
 | solidping | AGPL-3.0 self-hosted uptime monitoring app with a shadcn/ui dashboard for checks, incidents and status pages, plus an optional paid hosted version. | [Link](https://github.com/fclairamb/solidping) | 2026-10-23T22:38:43.242Z |
 | someday | Free to host and open-source Cal.com/Calendly alternative built on Google Apps Script for Gmail users. | [Link](https://github.com/rbbydotdev/someday) | 2024-12-27T12:56:05.000Z |
+| sphpnp-com | A free Indian stock research site whose stock pages, screener and data tables are built on shadcn/ui components, with open source code. | [Link](https://www.sphpnp.com/) |
 | stock-expert-ai | A free US-stock research app demonstrating shadcn/ui cards, badges, buttons, dropdowns, and accordions across stock screening and company research interfaces. | [Link](https://www.stockexpertai.com/) | 2026-10-23T23:11:27.591Z |
 | stocks | Stock Picker with Next.js charts. | [Link](https://github.com/aryanvichare/stocks) | 2024-12-27T12:56:05.000Z |
 | translate-app | Translate App using TypeScript, Tailwind CSS, NextJS, Bun, shadcn/ui, AI SDK/OpenAI, and Zod. | [Link](https://github.com/developaul/translate-app) | 2024-12-27T12:56:05.000Z |
