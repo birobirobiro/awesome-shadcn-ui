@@ -5,6 +5,8 @@ import { EXCLUDED_CATEGORIES } from "@/lib/categories";
 import { SITE_URL } from "@/lib/seo";
 import { categoryNameToSlug } from "@/lib/slugs";
 
+export const dynamic = "force-static";
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const resources = await fetchAndParseReadme();
 
