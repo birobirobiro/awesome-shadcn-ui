@@ -37,13 +37,15 @@ export interface Resource {
 /**
  * Default fetch options for the GitHub API.
  *
- * `force-cache` makes the data fetch once at build time and be served from
- * the incremental cache afterwards, so request-time invocations don't
- * re-download the README on every page render. Without it, fetches are never
- * cached by default (Next.js 16) and every SSR pass would hit the API again.
+ * Server-side (build-time prerender) fetches must not use Next's Data Cache:
+ * Workers Builds restores `.next/cache` between builds, so a `force-cache`
+ * entry would keep serving the README/stars snapshot from the first build
+ * forever. The pages are fully static, so fetching fresh on every build is
+ * cheap and ensures a new deployment reflects the current README.
+ * In the browser (`/bookmarks` fetches at runtime) keep `force-cache`.
  */
 const GITHUB_FETCH_INIT: RequestInit = {
-  cache: "force-cache",
+  cache: typeof window === "undefined" ? "no-store" : "force-cache",
   headers: {
     Accept: "application/vnd.github+json",
     "User-Agent":
@@ -70,7 +72,7 @@ async function fetchRepositoryFile(path: string): Promise<string> {
 
   const response = await fetch(
     `https://raw.githubusercontent.com/${repository}/main/${path}`,
-    { cache: "force-cache" },
+    { cache: typeof window === "undefined" ? "no-store" : "force-cache" },
   );
   if (!response.ok) {
     throw new Error(
