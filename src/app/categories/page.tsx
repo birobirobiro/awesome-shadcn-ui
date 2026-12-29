@@ -1,15 +1,12 @@
+import { CategoryIcon } from "@/components/category-icon";
 import { PageHeader } from "@/components/layout/page-header";
-import { Badge } from "@/components/ui/badge";
-import {
-  Card,
-  CardContent,
-  CardFooter,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
 import { fetchAndParseReadme, Resource } from "@/hooks/use-readme";
+import {
+  categoryDescription,
+  EXCLUDED_CATEGORIES,
+} from "@/lib/categories";
+import { pageMetadata } from "@/lib/seo";
 import { categoryNameToSlug } from "@/lib/slugs";
-import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 interface Category {
@@ -22,29 +19,15 @@ interface Category {
 // build time and cached until the next deploy.
 export const dynamic = "force-static";
 
-const CATEGORY_DESCRIPTIONS: Record<string, string> = {
-  "Libs and Components":
-    "Essential libraries and reusable components built with shadcn/ui",
-  Registries: "Component registries and collections for shadcn/ui",
-  "Plugins and Extensions":
-    "Tools and extensions that enhance your shadcn/ui workflow",
-  "Colors and Customizations":
-    "Themes, color palettes, and customization utilities",
-  Animations: "Animation libraries and motion components for shadcn/ui",
-  Tools: "Development tools, generators, and utilities for shadcn/ui projects",
-  "Websites and Portfolios":
-    "Real-world examples and inspiration for your projects",
-  Platforms: "Platforms and services that integrate with shadcn/ui",
-  Ports: "Ports of shadcn/ui to other frameworks and technologies",
-  "Design System": "Complete design systems and component libraries",
-  "Boilerplates / Templates":
-    "Starter templates and boilerplates for quick project setup",
-};
+export const metadata = pageMetadata({
+  title: "Categories",
+  description:
+    "Browse the awesome-shadcn/ui catalog by category: components, registries, plugins, themes, tools and templates.",
+  path: "/categories",
+});
 
 export default async function CategoriesPage() {
   const fetchedResources = await fetchAndParseReadme();
-
-  const EXCLUDED_CATEGORIES = ["Star History", "Contributors"];
 
   const groupedCategories = fetchedResources.reduce(
     (acc, resource) => {
@@ -63,59 +46,75 @@ export default async function CategoriesPage() {
     ([title, items]) => ({
       title,
       items,
-      description:
-        CATEGORY_DESCRIPTIONS[title] ||
-        "A collection of shadcn/ui related resources",
+      description: categoryDescription(title),
     }),
   );
 
+  const totalItems = categories.reduce(
+    (sum, category) => sum + category.items.length,
+    0,
+  );
+
   return (
-    <div className="container mx-auto max-w-7xl px-3 sm:px-4 py-4 sm:py-8">
+    <div className="shell">
       <PageHeader
         title="Categories"
-        description="Explore our curated collection of shadcn/ui resources organized by category"
+        description="Explore the index by category. The list combines the curated README with the official shadcn registry directory."
         breadcrumbs={[{ label: "Categories", href: "/categories" }]}
       />
 
-      <div className="grid gap-4 sm:gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <div className="category-index">
         {categories.map((category) => (
           <Link
             prefetch={false}
             key={category.title}
             href={`/categories/${categoryNameToSlug(category.title)}`}
+            className="category-card"
           >
-            <Card className="h-[280px] group hover:border-primary/40 hover:shadow-lg transition-all duration-200 overflow-hidden cursor-pointer flex flex-col">
-              <CardHeader className="p-4 pb-3">
-                <div className="flex items-start justify-between gap-2 mb-2">
-                  <span className="text-[10px] font-mono uppercase tracking-wider text-primary border border-primary/30 bg-primary/5 px-2 py-0.5">
-                    [{category.title}]
-                  </span>
-                  <ArrowRight className="h-4 w-4 text-muted-foreground group-hover:text-primary group-hover:translate-x-0.5 transition-all flex-shrink-0" />
-                </div>
-                <CardTitle className="text-base font-bold group-hover:text-primary transition-colors duration-200 line-clamp-2 leading-snug">
-                  {category.title}
-                </CardTitle>
-              </CardHeader>
+            <div className="category-card__top">
+              <h2 className="category-card__title">
+                <CategoryIcon category={category.title} />
+                <span>{category.title}</span>
+              </h2>
+              <span className="category-card__count">
+                {category.items.length}{" "}
+                {category.items.length === 1 ? "resource" : "resources"}
+              </span>
+            </div>
 
-              <div className="h-px bg-border mx-4" />
+            <p className="category-card__description">{category.description}</p>
 
-              <CardContent className="px-4 py-3 flex-1 flex flex-col gap-3">
-                <p className="text-sm text-muted-foreground line-clamp-3 flex-1 leading-relaxed overflow-hidden">
-                  {category.description}
-                </p>
-              </CardContent>
-
-              <div className="h-px bg-border mx-4" />
-
-              <CardFooter className="flex gap-3 items-center p-4 pt-3">
-                <Badge variant="secondary" className="text-xs flex-shrink-0">
-                  {category.items.length}{" "}
-                  {category.items.length === 1 ? "item" : "items"}
-                </Badge>
-              </CardFooter>
-            </Card>
+            <p className="category-card__preview">
+              {category.items
+                .slice(0, 3)
+                .map((item) => item.name)
+                .join(" · ")}
+            </p>
           </Link>
         ))}
+
+        <Link
+          prefetch={false}
+          href="/#index"
+          className="category-card category-card--all"
+        >
+          <div className="category-card__top">
+            <h2 className="category-card__title">
+              <CategoryIcon category="All resources" />
+              <span>All resources</span>
+            </h2>
+            <span className="category-card__count">{totalItems} resources</span>
+          </div>
+
+          <p className="category-card__description">
+            Browse the full index across every category.
+          </p>
+
+          <p className="category-card__preview">
+            <span className="text-foreground">Complete:</span> all {totalItems}{" "}
+            resources in one index
+          </p>
+        </Link>
       </div>
     </div>
   );
