@@ -703,7 +703,7 @@
 | react-aria-jolly-ui | shadcn/ui compatible react aria components. | [Link](https://github.com/jolbol1/jolly-ui) | 2024-12-27T12:56:05.000Z |
 | react-native-expokit | Animated, shadcn-style components, charts and screens for Expo and React Native, added to your app with a CLI; free and open source, with a paid Pro tier. | [Link](https://expokit.in/) | 2026-12-28T20:08:22.000Z |
 | react-native-nativecn-ui | React Native port of shadcn/ui. | [Link](https://github.com/Mobilecn-UI/nativecn-ui) | 2024-12-27T12:56:05.000Z |
-| react-native-patine | React Native components for iOS, Android and web with an API modelled on shadcn/ui: 73 free MIT components, plus a paid Pro tier of animated pieces, blocks and app screens. | [Link](https://patine.dev) |
+| react-native-patine | React Native components for iOS, Android and web with an API modelled on shadcn/ui: 76 free MIT components, plus a paid Pro tier of animated pieces, blocks and app screens. | [Link](https://patine.dev) |
 | react-native-react-native-reusables | React Native port of shadcn/ui (recommended). | [Link](https://github.com/mrzachnugent/react-native-reusables) | 2024-12-27T12:56:05.000Z |
 | react-native-tetra-ui | Delightful components for a clean, accessible and modern component library for React Native. | [Link](https://github.com/Liamandrew/tetra-ui) | 2026-06-22T00:00:00.000Z |
 | remix-remixcn | Remix 3.3 port of shadcn/ui with components, recipes, AI Elements patterns and Sidebar blocks that install with the shadcn CLI and need only remix. | [Link](https://remixcn.com/) | 2026-12-28T19:29:22.984Z |
