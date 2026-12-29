@@ -45,7 +45,11 @@ export async function fetchRegistryDirectory(): Promise<
         Accept: "application/json",
         "User-Agent": GITHUB_CONFIG.API_HEADERS["User-Agent"],
       },
-      next: { revalidate: 60 * 60 },
+      // Build-time prerenders must bypass the restored `.next/cache` entry;
+      // browser consumers (`/bookmarks`) keep the existing HTTP caching.
+      ...(typeof window === "undefined"
+        ? { cache: "no-store" as const }
+        : { next: { revalidate: 60 * 60 } }),
     });
     if (!response.ok) return [];
 
