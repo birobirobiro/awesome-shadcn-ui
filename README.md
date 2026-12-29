@@ -353,6 +353,7 @@
 | kumo-shadcn | Kumo UI packaged as a shadcn/ui registry. | [Link](https://kumo-shadcn.thomasricci.dev/) | 2026-12-28T19:48:15.000Z |
 | neo-ui | Free, MIT-licensed shadcn registry of 448 React components and 269 blocks for dashboards and admin panels, including charts, maps, diagrams, tables and forms. | [Link](https://neoui.si) | 2026-12-28T19:48:42.000Z |
 | orvain-ui | shadcn registry of 34 free React components, with a paid Pro library of 600+ blocks and a hosted MCP server. | [Link](https://orvain.dev/) | 2026-12-28T20:11:28.000Z |
+| pidstack | P&ID, electrical, automation and gauge symbols for operator screens, installable with shadcn; 60 free, the rest of the 798 need a paid license. | [Link](https://pidstack.com) | 2026-12-29T14:33:06.000Z |
 | prequelui | MIT-licensed shadcn registry of 23 animated dashboard blocks with an MCP server; complete premium dashboards are a separate paid product. | [Link](https://prequelui.terravidhal.me) | 2026-12-28T19:34:59.500Z |
 | galley-ui | Zero-dependency React 19 motion, ASCII, canvas and agent-status components paired with coding prompts, installed from its own shadcn registry; 23 core effects are free and MIT-licensed while agent widgets and site templates require a one-time paid tier. | [Link](https://github.com/501servenot/galley-ui) | 2026-12-28T19:34:59.500Z |
 | glassy-ui | Open-source glass components for React and React Native, installed with shadcn; Pro is a separate paid offering. | [Link](https://glassyui.com) | 2026-10-23T22:39:52.345Z |
