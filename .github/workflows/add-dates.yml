@@ -7,6 +7,15 @@ on:
     paths:
       - 'README.md'
 
+permissions:
+  contents: write
+
+# Serialize date stamping. Rapid merges can queue several runs at once; letting
+# them race causes rejected pushes and rebase conflicts on README.md.
+concurrency:
+  group: add-dates-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   add-dates:
     runs-on: ubuntu-latest
@@ -38,7 +47,11 @@ jobs:
               exit 0
             fi
             echo "Push rejected (attempt $attempt). Rebasing on latest main and retrying..."
-            git pull --rebase origin main
+            if ! git pull --rebase origin main; then
+              git rebase --abort 2>/dev/null || true
+              echo "Rebase conflict while updating README.md; a new run will retry on the latest main."
+              exit 1
+            fi
           done
           echo "Push still failing after 5 attempts."
           exit 1
