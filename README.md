@@ -403,6 +403,7 @@
 | panelo-ui | MIT-licensed shadcn registry of charts, login and profile pages and an agent kit built on Vercel's UI SDK, so AI agents can operate the dashboards they render, with a paid Pro tier of full dashboard pages and calendars. | [Link](https://www.paneloui.com) | 2026-12-28T19:34:59.500Z |
 | pastaui | MIT-licensed shadcn registry of 50+ React components for AI and agent interfaces, from prompt inputs and model pickers to file diffs and approval cards, with a paid Pro tier of full-page blocks. | [Link](https://pastaui.com) | 2026-10-16T11:29:15.310Z |
 | payload-components | MIT registry and CLI for installing wired Payload CMS blocks into Payload v3 and Next.js projects. | [Link](https://www.payload-components.xyz) | 2026-06-19T13:17:34.000Z |
+| podie | A free shadcn registry with live React previews, source credits and install commands for inputs, navigation and motion effects. | [Link](https://podie.dev/) |
 | prestige-ui | shadcn registry of animated React components and full-page blocks built with Tailwind CSS and Motion, with free components and a paid Pro tier for the blocks and templates. | [Link](https://prestigeui.com) | 2026-11-18T17:36:24.110Z |
 | radix-shadcn | MIT-licensed shadcn/ui registry rebuilding Radix Themes' visual language and 12-step Radix Colors on Base UI and Tailwind CSS v4, with zero @radix-ui/react-* dependencies. | [Link](https://radix-shadcn.dev/#create) | 2026-12-28T19:34:59.500Z |
 | shadcn-io | Advanced Shadcn/UI components. | [Link](https://shadcn.io) | 2025-09-06T21:28:00.000Z |
