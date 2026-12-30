@@ -6,6 +6,9 @@ on:
       - "README.md"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   format-readme:
     runs-on: ubuntu-latest
@@ -25,10 +28,30 @@ jobs:
         run: node scripts/format-readme.js
 
       - name: Commit changes (if any)
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_REPO: ${{ github.repository }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
         run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md is already formatted."
+            exit 0
+          fi
+
+          if [ "$EVENT_NAME" = "pull_request" ] && [ "$HEAD_REPO" != "$BASE_REPO" ]; then
+            echo "::error::README.md formatting changes are needed. Run 'node scripts/format-readme.js' locally and push the result; the workflow cannot push to a fork branch."
+            git --no-pager diff -- README.md | head -n 100
+            exit 1
+          fi
+
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add README.md
-          git diff --quiet && git diff --staged --quiet || git commit -m "Format README.md"
-          # Empurra para a branch do PR
-          git push origin HEAD:${{ github.head_ref }}
+          git commit -m "Format README.md"
+
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            git push origin "HEAD:$HEAD_REF"
+          else
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
