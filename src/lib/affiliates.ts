@@ -8,6 +8,14 @@ export interface Affiliate {
 
 export const affiliates: Affiliate[] = [
   {
+    name: "Muse",
+    description:
+      "Your personal AI agent. Redeem code 6U8M7U in Settings within 48 hours of joining and we'll earn 1B Muse tokens.",
+    url: "https://muse.ai/join",
+    cta: "Try Muse",
+    logo: { light: "/affiliates/muse.svg", dark: "/affiliates/muse.svg" },
+  },
+  {
     name: "Hostinger",
     description: "VPS hosting for your projects.",
     url: "https://www.hostinger.com/br/cart?product=vps%3Avps_kvm_2&period=12&referral_type=cart_link&REFERRALCODE=BIROBIROBIRO&referral_id=01a16ee0-3dd8-70c8-9539-b3bf71ad19cb",
