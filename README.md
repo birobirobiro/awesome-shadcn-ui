@@ -498,6 +498,7 @@
 | the-gridcn | Tron inspired shadcn/ui theme | [Link](https://thegridcn.com/) | 2026-02-06T17:57:20.000Z |
 | tinte | An opinionated VS Code Theme Generator 🎨. | [Link](https://tinte.railly.dev/) | 2024-12-27T12:56:05.000Z |
 | tweakcn | powerful theme editor for shadcn/ui components, offering beautifully designed themes and seamless Tailwind CSS V4 integration | [Link](https://tweakcn.com/) | 2025-04-03T20:05:56.000Z |
+| uxtaste | Swappable design token sets for shadcn/ui components, previewed instantly on your own site and installed with the shadcn CLI; free plan includes 119 components and free tastes, paid plans add more. | [Link](https://uxtaste.dev) |
 | zippy-starters-shadcn-ui-theme-generator | Easily create custom themes from a single colour that you can copy and paste into your apps. | [Link](https://zippystarter.com/tools/shadcn-ui-theme-generator) | 2024-12-27T12:56:05.000Z |
 
 ## Animations
