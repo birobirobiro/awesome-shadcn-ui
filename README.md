@@ -188,6 +188,7 @@
 | shadcn-carousel-testimonials | Carousel Testimonials component. | [Link](https://github.com/johanguse/shadcn-carousel-testimonials) | 2024-12-27T12:56:05.000Z |
 | shadcn-chat | Customizable chat component. | [Link](https://github.com/jakobhoeg/shadcn-chat) | 2024-12-27T12:56:05.000Z |
 | shadcn-chatbot-kit | Customizable chatbot components. | [Link](https://shadcn-chatbot-kit.vercel.app/) | 2024-12-27T12:56:05.000Z |
+| shadcn-clock-time-picker | Analog clock time picker for shadcn/ui with 24-hour and 12-hour dials, drag selection, typing and keyboard support, for both Radix and Base UI projects. | [Link](https://github.com/llvasconcellos2/shadcn-clock-time-picker) |
 | shadcn-color-picker | Color picker with react-color. | [Link](https://shadcn-color-picker.vercel.app/) | 2024-12-27T12:56:05.000Z |
 | shadcn-cookie-consent | Customizable cookie consent component. | [Link](https://github.com/r2hu1/shadcn-cookie-consent) | 2024-12-27T12:56:05.000Z |
 | shadcn-country-dropdown | ISO 3166 country selector dropdown. | [Link](https://shadcn-country-dropdown.vercel.app/) | 2024-12-27T12:56:05.000Z |
