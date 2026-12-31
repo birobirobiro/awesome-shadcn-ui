@@ -34,16 +34,16 @@ import { useBookmarks } from "@/hooks/use-bookmark";
 import { useDebounce } from "@/hooks/use-debounce";
 import { fetchAndParseReadme, type Resource } from "@/hooks/use-readme";
 import {
+  ITEMS_PER_PAGE_OPTIONS,
   pageFromSearch,
   pageHref,
   updateUrl,
+  usePageSize,
   useUrlSearch,
 } from "@/hooks/use-url-page";
 import { Bookmark, Search } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
-
-const ITEMS_PER_PAGE_OPTIONS = [20, 40, 60, 80];
 
 function itemSlotsFor(itemsPerPage: number) {
   const sponsorsPerPage = Math.ceil(itemsPerPage / (SPONSOR_INTERVAL + 1));
@@ -70,8 +70,11 @@ function BookmarksSkeleton() {
 export default function BookmarksPage() {
   const [items, setItems] = useState<Resource[]>([]);
   const [searchQuery, setSearchQuery] = useState("");
-  const [itemsPerPage, setItemsPerPage] = useState(ITEMS_PER_PAGE_OPTIONS[0]);
   const filterSnapshot = useUrlSearch();
+  const [itemsPerPage, handleItemsPerPageChange] = usePageSize(
+    filterSnapshot,
+    ITEMS_PER_PAGE_OPTIONS[0],
+  );
   const currentPage = pageFromSearch(filterSnapshot);
   const hrefForPage = useCallback(
     (page: number) => pageHref("/bookmarks", filterSnapshot, page),
@@ -126,11 +129,6 @@ export default function BookmarksPage() {
   const indexOfLastItem = currentPage * itemsPerPageActual;
   const indexOfFirstItem = indexOfLastItem - itemsPerPageActual;
   const currentItems = filteredItems.slice(indexOfFirstItem, indexOfLastItem);
-
-  const handleItemsPerPageChange = useCallback((value: string) => {
-    setItemsPerPage(Number(value));
-    updateUrl((params) => params.delete("page"));
-  }, []);
 
   const handleClearBookmarks = useCallback(() => {
     clearBookmarks();

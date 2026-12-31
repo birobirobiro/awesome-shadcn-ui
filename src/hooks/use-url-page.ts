@@ -1,6 +1,6 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useCallback, useSyncExternalStore } from "react";
 
 /** Keeps client components in sync with URL state after static rendering. */
 export function subscribeToUrl(callback: () => void) {
@@ -26,6 +26,28 @@ export function useUrlSearch() {
     getUrlSnapshot,
     getServerUrlSnapshot,
   );
+}
+
+export const ITEMS_PER_PAGE_OPTIONS = [20, 40, 60, 80];
+
+export function usePageSize(search: string, defaultSize: number) {
+  const value = new URLSearchParams(search).get("size");
+  const size =
+    ITEMS_PER_PAGE_OPTIONS.find((option) => String(option) === value) ??
+    defaultSize;
+
+  const changeSize = useCallback(
+    (next: string) => {
+      updateUrl((params) => {
+        if (next === String(defaultSize)) params.delete("size");
+        else params.set("size", next);
+        params.delete("page");
+      });
+    },
+    [defaultSize],
+  );
+
+  return [size, changeSize] as const;
 }
 
 export function pageFromSearch(search: string) {

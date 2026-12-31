@@ -17,16 +17,16 @@ import { useBookmarks } from "@/hooks/use-bookmark";
 import { useDebounce } from "@/hooks/use-debounce";
 import { type Resource } from "@/hooks/use-readme";
 import {
+  ITEMS_PER_PAGE_OPTIONS,
   pageFromSearch,
   pageHref,
   updateUrl,
+  usePageSize,
   useUrlSearch,
 } from "@/hooks/use-url-page";
 import { categoryDescription } from "@/lib/categories";
 import { Search } from "lucide-react";
 import { useCallback, useMemo, useState } from "react";
-
-const ITEMS_PER_PAGE_OPTIONS = [20, 40, 60, 80];
 
 function itemSlotsFor(itemsPerPage: number) {
   const sponsorsPerPage = Math.ceil(itemsPerPage / (SPONSOR_INTERVAL + 1));
@@ -45,8 +45,11 @@ export function CategoryPageContent({
   categorySlug,
 }: CategoryPageContentProps) {
   const [searchQuery, setSearchQuery] = useState("");
-  const [itemsPerPage, setItemsPerPage] = useState(ITEMS_PER_PAGE_OPTIONS[1]);
   const filterSnapshot = useUrlSearch();
+  const [itemsPerPage, handleItemsPerPageChange] = usePageSize(
+    filterSnapshot,
+    ITEMS_PER_PAGE_OPTIONS[1],
+  );
   const currentPage = pageFromSearch(filterSnapshot);
   const hrefForPage = useCallback(
     (page: number) =>
@@ -82,11 +85,6 @@ export function CategoryPageContent({
   const indexOfLastItem = safePage * itemsPerPageActual;
   const indexOfFirstItem = indexOfLastItem - itemsPerPageActual;
   const currentItems = filteredItems.slice(indexOfFirstItem, indexOfLastItem);
-
-  const handleItemsPerPageChange = useCallback((value: string) => {
-    setItemsPerPage(Number(value));
-    updateUrl((params) => params.delete("page"));
-  }, []);
 
   const handleSearchQueryChange = useCallback((query: string) => {
     setSearchQuery(query);

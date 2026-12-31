@@ -1,7 +1,7 @@
 "use client";
 
 import { isValid, parseISO } from "date-fns";
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useMemo } from "react";
 
 import { CatalogLayout } from "@/components/layout/catalog-layout";
 import { ResultsSummary } from "@/components/results-summary";
@@ -11,16 +11,16 @@ import { useBookmarks } from "@/hooks/use-bookmark";
 import { useDebounce } from "@/hooks/use-debounce";
 import { Resource } from "@/hooks/use-readme";
 import {
+  ITEMS_PER_PAGE_OPTIONS,
   pageFromSearch,
   pageHref,
   updateUrl,
+  usePageSize,
   useUrlSearch,
 } from "@/hooks/use-url-page";
 import { ItemGrid, SPONSOR_INTERVAL } from "./item-grid";
 import { PaginationControls } from "./pagination-controls";
 import { SearchFilterControls } from "./search-filter-controls";
-
-const ITEMS_PER_PAGE_OPTIONS = [20, 40, 60, 80];
 
 // Each page renders `itemsPerPage` cards total. Sponsors appear at item index
 // 0, SPONSOR_INTERVAL, 2*SPONSOR_INTERVAL, ... so each full block of
@@ -44,8 +44,11 @@ export default function ItemList({
   items: initialItems,
   categories,
 }: ItemListProps) {
-  const [itemsPerPage, setItemsPerPage] = useState(ITEMS_PER_PAGE_OPTIONS[1]);
   const filterSnapshot = useUrlSearch();
+  const [itemsPerPage, handleItemsPerPageChange] = usePageSize(
+    filterSnapshot,
+    ITEMS_PER_PAGE_OPTIONS[1],
+  );
   const params = useMemo(
     () => new URLSearchParams(filterSnapshot),
     [filterSnapshot],
@@ -174,11 +177,6 @@ export default function ItemList({
   const indexOfLastItem = safePage * itemsPerPageActual;
   const indexOfFirstItem = indexOfLastItem - itemsPerPageActual;
   const currentItems = filteredItems.slice(indexOfFirstItem, indexOfLastItem);
-
-  const handleItemsPerPageChange = useCallback((value: string) => {
-    setItemsPerPage(Number(value));
-    updateUrl((params) => params.delete("page"));
-  }, []);
 
   const handleSortChange = useCallback((option: SortOption) => {
     updateUrl((params) => {
