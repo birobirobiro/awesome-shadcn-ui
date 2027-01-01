@@ -719,6 +719,7 @@
 | react-native-nativecn-ui | React Native port of shadcn/ui. | [Link](https://github.com/Mobilecn-UI/nativecn-ui) | 2024-12-27T12:56:05.000Z |
 | react-native-patine | React Native components for iOS, Android and web with an API modelled on shadcn/ui: 76 free MIT components, plus a paid Pro tier of animated pieces, blocks and app screens. | [Link](https://patine.dev) | 2026-12-29T13:05:09.382Z |
 | react-native-react-native-reusables | React Native port of shadcn/ui (recommended). | [Link](https://github.com/mrzachnugent/react-native-reusables) | 2024-12-27T12:56:05.000Z |
+| react-native-swipeui | React Native and Expo components with motion built in, shipped as source in shadcn registry format and added with a CLI; free MIT components, plus a paid Pro tier of components and app kits. | [Link](https://swipeui.app) |
 | react-native-tetra-ui | Delightful components for a clean, accessible and modern component library for React Native. | [Link](https://github.com/Liamandrew/tetra-ui) | 2026-06-22T00:00:00.000Z |
 | remix-remixcn | Remix 3.3 port of shadcn/ui with components, recipes, AI Elements patterns and Sidebar blocks that install with the shadcn CLI and need only remix. | [Link](https://remixcn.com/) | 2026-12-28T19:29:22.984Z |
 | ruby-shadcn-rails | Ruby port of shadcn/ui. | [Link](https://github.com/aviflombaum/shadcn-rails) | 2024-12-27T12:56:05.000Z |
