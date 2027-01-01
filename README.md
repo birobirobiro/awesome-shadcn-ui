@@ -237,7 +237,7 @@
 | simplekit | Wallet and account component for Wagmi. | [Link](https://github.com/vaunblu/SimpleKit) | 2024-12-27T12:56:05.000Z |
 | snapcn | Video components that look like software, for Remotion. AI answer streams, terminal sessions, device frames, captions and full scenes. | [Link](https://snapcn.dev) | 2026-08-11T14:27:05.834Z |
 | snapicon | 1,692 micro-animated SVG icons and 28 UI font suites for React and Next.js, with 250 icons free and the full set under a one-time paid license, available as SVG, PNG or GIF or via the Shadcn CLI. | [Link](https://snapicon.dev) | 2026-12-28T20:11:28.000Z |
-| snug-ui | Components for shadcn/ui projects that understand people, like a date field where you just type "next friday" and a disabled button that tells you why it's disabled; 137 are free under MIT, and a paid Pro has more. | [Link](https://snugui.com/) | 2026-12-28T19:34:59.500Z |
+| snug-ui | Components for shadcn/ui projects that understand people, like a date field where you just type "next friday" and a disabled button that tells you why it's disabled; 140 are free under MIT, and a paid Pro has more. | [Link](https://snugui.com/) | 2026-12-28T19:34:59.500Z |
 | solanauth | Solana wallet authentication modal. | [Link](https://solanauth.vercel.app/) | 2024-12-27T12:56:05.000Z |
 | sortable | Sortable component with dnd-kit. | [Link](https://github.com/sadmann7/sortable) | 2024-12-27T12:56:05.000Z |
 | spectrum-ui | Collection using Aceternity UI Magic UI. | [Link](https://github.com/arihantcodes/spectrum-ui) | 2024-12-27T12:56:05.000Z |
