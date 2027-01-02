@@ -494,6 +494,7 @@
 | shadcn-ui-customizer | POC - shadcn/ui themes with color pickers. | [Link](https://github.com/Railly/shadcn-ui-customizer) | 2024-12-27T12:56:05.000Z |
 | shadcnpreset | Compare shadcn presets on real components and browse free shadcn themes taken from community presets, with font pairing, copyable CSS and a shadcn CLI command; open source and free. | [Link](https://shadcnpreset.com) | 2026-05-03T14:17:12.478Z |
 | shadesigner-com | A shadcn/ui Palette Generator & Theme Designer with a beautiful interface. | [Link](https://shadesigner.com) | 2024-12-27T12:56:05.000Z |
+| shads-app | Connect your AI agent via MCP at mcp.shads.app and ask it to restyle shadcn/ui with any of 122 light or dark themes across 34 design systems without editing components; free tier and paid Pro plan. | [Link](https://shads.app) |
 | smui | Nord-inspired terminal theme for shadcn/ui with monospace typography, zero border radius, and frost-blue accents. | [Link](https://smui.statico.io) | 2026-02-27T22:10:44.000Z |
 | the-gridcn | Tron inspired shadcn/ui theme | [Link](https://thegridcn.com/) | 2026-02-06T17:57:20.000Z |
 | tinte | An opinionated VS Code Theme Generator 🎨. | [Link](https://tinte.railly.dev/) | 2024-12-27T12:56:05.000Z |
