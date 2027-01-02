@@ -133,6 +133,7 @@
 | maily-to | Notion-like powerful email editor. | [Link](https://github.com/arikchakma/maily.to) | 2024-12-27T12:56:05.000Z |
 | manfromexistence-ui | Components to build beautiful designs. | [Link](https://github.com/manfromexistence/ui) | 2024-12-27T12:56:05.000Z |
 | manifest-ui | Components for ChatGPT Apps and MCP Apps. | [Link](https://ui.manifest.build) | 2025-12-25T13:29:02.000Z |
+| Mauvi UI | Agent UI React components | [Link](https://github.com/JZDKG/mauvi-ui) |
 | medium-zoom | Image zoom for React with keyboard controls and theme-aware styling, powered by medium-zoom. | [Link](https://medium-zoom.francoischalifour.com/react) | 2026-11-18T17:37:41.082Z |
 | mindmapcn | Beautiful mind maps, works seamlessly with shadcn/ui. | [Link](https://github.com/SSShooter/mindmapcn) | 2026-01-27T22:08:25.000Z |
 | minimal-tiptap | Minimal WYSIWYG editor with shadcn/ui and tiptap. | [Link](https://github.com/Aslam97/shadcn-minimal-tiptap) | 2024-12-27T12:56:05.000Z |
